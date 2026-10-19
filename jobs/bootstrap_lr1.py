@@ -27,6 +27,11 @@ def main():
     plan_path = state / "lr1-plan.json"
     if plan_path.exists():
         plan = json.loads(plan_path.read_text(encoding="utf-8"))
+        if plan.get("status") == "record_started":
+            subprocess.run(["docker", "compose", "--profile", "lab1", "up", "-d", "collector"],
+                           cwd=root, check=True)
+            print(json.dumps(plan, indent=2))
+            return
     else:
         end = datetime.now(timezone.utc).replace(microsecond=0)
         plan = dict(history_from=(end-timedelta(days=7)).isoformat().replace("+00:00", "Z"),
