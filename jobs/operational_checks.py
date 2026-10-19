@@ -8,6 +8,8 @@ import subprocess
 import time
 from urllib.request import urlopen
 
+from acceptance import network_check_passed, restart_check_passed
+
 ROOT = Path(__file__).resolve().parents[1]
 EVIDENCE = ROOT / "data" / "evidence"
 
@@ -30,10 +32,14 @@ def main():
     maintenance = (ROOT / "data" / "raw" / "state" / "maintenance.lock").open("a+")
     fcntl.flock(maintenance, fcntl.LOCK_EX | fcntl.LOCK_NB)
     path = EVIDENCE / "network-outage.json"
-    if path.exists() and json.loads(path.read_text()).get("passed"):
+    previous = json.loads(path.read_text()) if path.exists() else {}
+    restart_path = EVIDENCE / "restart-audit.json"
+    if (network_check_passed(previous) and restart_path.exists() and
+            restart_check_passed(json.loads(restart_path.read_text()), previous)):
         return
     before = metrics()
-    result = dict(started_at=datetime.now(timezone.utc).isoformat(), before=before, phase="disconnecting")
+    result = dict(schema_version=2, started_at=datetime.now(timezone.utc).isoformat(),
+                  before=before, phase="disconnecting")
     path.write_text(json.dumps(result, indent=2))
     connected = False
     try:
@@ -49,15 +55,16 @@ def main():
         networks = json.loads(command("docker", "inspect", "--format", '{{json .NetworkSettings.Networks}}', "collector"))
         connected = "bigdata-stand" in networks
         result["phase"] = "reconnected"
+        result["reconnected"] = metrics()
         path.write_text(json.dumps(result, indent=2))
     for _ in range(90):
         after = metrics()
-        if after["events"] > before["events"]:
+        if after["events"] > result["reconnected"]["events"]:
             break
         time.sleep(1)
     result.update(after=after, finished_at=datetime.now(timezone.utc).isoformat(),
-                  passed=bool(connected and result["disconnected_seconds"] >= 60 and
-                              result["during"]["errors"] > before["errors"] and after["events"] > before["events"]))
+                  passed=bool(connected))
+    result["passed"] = network_check_passed(result)
     path.write_text(json.dumps(result, indent=2))
     if not result["passed"]:
         raise RuntimeError("network experiment did not meet acceptance; inspect saved evidence")

@@ -7,6 +7,7 @@ from pathlib import Path
 import subprocess
 
 from measure_lr1 import measure
+from acceptance import network_check_passed, restart_check_passed
 
 ROOT = Path(__file__).resolve().parents[1]
 EVIDENCE = ROOT / "data" / "evidence"
@@ -35,8 +36,8 @@ def main():
             raise ValueError("24 hours, raw reconciliation or history coverage not yet satisfied")
         checks = {name: json.loads((EVIDENCE / name).read_text())
                   for name in ("network-outage.json", "restart-audit.json", "wsl-reboot-check.json")}
-        if not (checks["network-outage.json"]["passed"] and checks["wsl-reboot-check.json"]["passed"] and
-                all(r["valid"] for r in checks["restart-audit.json"]["results"])):
+        if not (network_check_passed(checks["network-outage.json"]) and checks["wsl-reboot-check.json"]["passed"] and
+                restart_check_passed(checks["restart-audit.json"], checks["network-outage.json"])):
             raise ValueError("operational checks are incomplete")
     finally:
         command("docker", "compose", "--profile", "lab1", "up", "-d", "collector")

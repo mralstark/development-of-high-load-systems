@@ -10,6 +10,7 @@ import subprocess
 import time
 
 from reclaim_lab_cache import reclaim
+from acceptance import network_check_passed, restart_check_passed
 
 ROOT = Path(__file__).resolve().parents[1]
 EVIDENCE = ROOT / "data" / "evidence"
@@ -137,8 +138,8 @@ def main():
         db.close()
     network = read_json(EVIDENCE / "network-outage.json")
     restart = read_json(EVIDENCE / "restart-audit.json")
-    result["network_check_passed"] = network.get("passed", False)
-    result["container_restart_passed"] = bool(restart and all(x["valid"] for x in restart["results"]))
+    result["network_check_passed"] = network_check_passed(network)
+    result["container_restart_passed"] = restart_check_passed(restart, network)
     if plan.get("status") == "record_started" and any(c["mode"] == "record" for c in containers):
         if not (result["network_check_passed"] and result["container_restart_passed"]):
             launch("lr1-operational-checks.service", "operational_checks.py")
