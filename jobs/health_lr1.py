@@ -9,6 +9,8 @@ import sqlite3
 import subprocess
 import time
 
+from reclaim_lab_cache import reclaim
+
 ROOT = Path(__file__).resolve().parents[1]
 EVIDENCE = ROOT / "data" / "evidence"
 NOW = datetime.now(timezone.utc)
@@ -36,7 +38,9 @@ def launch(unit, script):
     state = service("is-active", unit)
     if state not in ("active", "activating"):
         run("systemd-run", "--collect", "--unit=" + unit, "-p", "User=student",
-            "-p", "WorkingDirectory=" + str(ROOT), "/usr/bin/python3", str(ROOT / "jobs" / script), check=False)
+            "-p", "WorkingDirectory=" + str(ROOT), "-p", "MemoryHigh=192M",
+            "-p", "MemoryMax=384M", "-p", "MemorySwapMax=0",
+            "/usr/bin/python3", str(ROOT / "jobs" / script), check=False)
 
 
 def main():
@@ -90,6 +94,7 @@ def main():
         service("stop", "lr1-bootstrap.service")
         for item in containers:
             run("docker", "stop", "--time", "30", item["id"], check=False)
+        result["cache_reclaim"] = reclaim(ROOT / "data" / "raw")
         save(pressure_pause, dict(paused_at=NOW.isoformat(), reason="Windows available RAM below 350 MiB"))
         result["action"] = "paused_history_for_host_memory"
     elif args.pressure == "normal":
@@ -103,6 +108,15 @@ def main():
     if containers and time.time() - previous.get("resource_sample_epoch", 0) >= 300:
         for item in containers:
             run("docker", "update", "--cpus=1", "--pids-limit=128", item["id"])
+            pid = int(run("docker", "inspect", "--format", '{{.State.Pid}}', item["id"]))
+            membership = Path(f"/proc/{pid}/cgroup").read_text().strip().split("::", 1)[1]
+            cgroup = (Path("/sys/fs/cgroup") / membership.lstrip("/")).resolve()
+            if not cgroup.is_relative_to(Path("/sys/fs/cgroup")) or cgroup == Path("/sys/fs/cgroup"):
+                raise ValueError("refuse a non-container cgroup for memory control")
+            # Preserve the official 512 MiB hard cap. Bound reclaimable cache
+            # with a softer threshold; exceeding memory.high does not OOM-kill.
+            (cgroup / "memory.high").write_text(str(192 * 1024 * 1024))
+            item["soft_memory_target_bytes"] = 192 * 1024 * 1024
         stats = run("docker", "stats", "--no-stream", "--format", '{{json .}}', *(c["id"] for c in containers))
         result["container_stats"] = [json.loads(line) for line in stats.splitlines()]
         result["resource_sample_epoch"] = time.time()
