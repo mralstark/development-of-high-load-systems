@@ -2,6 +2,11 @@
 set -eu
 root=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
 cd "$root"
+if [ "${LR1_MAINTENANCE_HELD:-0}" != 1 ]; then
+  mkdir -p data/raw/state
+  exec 9>data/raw/state/maintenance.lock
+  flock -n 9
+fi
 destination=${1:?Provide an absolute backup directory outside WSL, e.g. /mnt/e/CodexLabs/variant025/backups}
 case "$destination" in /mnt/[a-z]/*) ;; *) echo 'Backup must be outside the WSL filesystem' >&2; exit 2;; esac
 mkdir -p "$destination"

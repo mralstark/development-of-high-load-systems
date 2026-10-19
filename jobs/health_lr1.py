@@ -1,6 +1,7 @@
 """Small local supervisor. Only this lab's services and containers are managed."""
 from datetime import datetime, timezone
 import argparse
+import fcntl
 import json
 import os
 from pathlib import Path
@@ -45,8 +46,27 @@ def main():
     EVIDENCE.mkdir(parents=True, exist_ok=True)
     health_path = EVIDENCE / "health-latest.json"
     previous = read_json(health_path)
+    kernel_boot = Path("/proc/sys/kernel/random/boot_id").read_text().strip()
+    init_start = Path("/proc/1/stat").read_text().split(") ", 1)[1].split()[19]
+    # WSL distributions share a kernel. A distro restart changes PID 1's start
+    # ticks even when another distro keeps the common kernel boot ID unchanged.
     result = dict(checked_at=NOW.isoformat(), host_memory_pressure=args.pressure,
-                  boot_id=Path("/proc/sys/kernel/random/boot_id").read_text().strip())
+                  boot_id=kernel_boot + ":init=" + init_start,
+                  kernel_boot_id=kernel_boot, distro_init_start_ticks=init_start)
+    maintenance_path = ROOT / "data" / "raw" / "state" / "maintenance.lock"
+    maintenance_path.parent.mkdir(parents=True, exist_ok=True)
+    with maintenance_path.open("a+") as maintenance:
+        if os.geteuid() == 0:
+            os.chown(maintenance_path, 1000, 1000)
+            maintenance_path.chmod(0o660)
+        try:
+            fcntl.flock(maintenance, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except BlockingIOError:
+            result.update(maintenance_busy=True, plan_status=previous.get("plan_status"),
+                          files=previous.get("files", []), finalized=read_json(EVIDENCE / "finalized.json"))
+            save(health_path, result)
+            print(json.dumps(result, ensure_ascii=False))
+            return
     if service("is-active", "docker.service") != "active":
         service("start", "docker.service")
     ids = run("docker", "ps", "-q", "--filter", "label=com.docker.compose.project=bigdata-stand",

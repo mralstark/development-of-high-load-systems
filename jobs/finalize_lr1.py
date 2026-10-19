@@ -1,6 +1,8 @@
 """Close a >=24 h measurement, write actual evidence, restart and back up raw."""
 from datetime import datetime, timezone
+import fcntl
 import json
+import os
 from pathlib import Path
 import subprocess
 
@@ -22,6 +24,9 @@ def update_section(path, body):
 
 def main():
     EVIDENCE.mkdir(parents=True, exist_ok=True)
+    maintenance = (ROOT / "data" / "raw" / "state" / "maintenance.lock").open("a+")
+    fcntl.flock(maintenance, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    os.environ["LR1_MAINTENANCE_HELD"] = "1"
     command("docker", "compose", "stop", "--timeout", "30", "collector")
     try:
         result = measure(ROOT / "data" / "raw")
@@ -70,7 +75,7 @@ def main():
 - Минутный сетевой опыт: ошибок до={checks['network-outage.json']['before']['errors']},
   во время={checks['network-outage.json']['during']['errors']};
   отключение {checks['network-outage.json']['disconnected_seconds']:.3f} с, после него запись продолжилась.
-- Перезапуск контейнера и WSL: прошли проверку; boot_id изменился,
+- Перезапуск контейнера и WSL: прошли проверку; сеанс init WSL изменился,
   число строк выросло, дубли отсутствуют.
 
 Подробные результаты и исходные ресурсные замеры: data/evidence/.

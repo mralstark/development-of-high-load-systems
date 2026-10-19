@@ -1,5 +1,6 @@
 """Actual one-minute collector-only network outage; never disconnect the host."""
 from datetime import datetime, timezone
+import fcntl
 import json
 from pathlib import Path
 import re
@@ -26,6 +27,8 @@ def metrics():
 
 def main():
     EVIDENCE.mkdir(parents=True, exist_ok=True)
+    maintenance = (ROOT / "data" / "raw" / "state" / "maintenance.lock").open("a+")
+    fcntl.flock(maintenance, fcntl.LOCK_EX | fcntl.LOCK_NB)
     path = EVIDENCE / "network-outage.json"
     if path.exists() and json.loads(path.read_text()).get("passed"):
         return
