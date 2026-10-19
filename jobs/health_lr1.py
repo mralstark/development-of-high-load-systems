@@ -44,6 +44,12 @@ def main():
     p.add_argument("--pressure", choices=["normal", "critical"], default="normal")
     args = p.parse_args()
     EVIDENCE.mkdir(parents=True, exist_ok=True)
+    supervisor = (EVIDENCE / "health-supervisor.lock").open("a+")
+    try:
+        fcntl.flock(supervisor, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except BlockingIOError:
+        print(json.dumps(dict(checked_at=NOW.isoformat(), supervisor_busy=True)))
+        return
     health_path = EVIDENCE / "health-latest.json"
     previous = read_json(health_path)
     kernel_boot = Path("/proc/sys/kernel/random/boot_id").read_text().strip()
