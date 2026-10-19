@@ -43,7 +43,8 @@ def main():
         result.update(during=during, disconnected_seconds=time.monotonic()-disconnected_at)
     finally:
         command("docker", "network", "connect", "--alias", "collector", "bigdata-stand", "collector", check=False)
-        connected = True
+        networks = json.loads(command("docker", "inspect", "--format", '{{json .NetworkSettings.Networks}}', "collector"))
+        connected = "bigdata-stand" in networks
         result["phase"] = "reconnected"
         path.write_text(json.dumps(result, indent=2))
     for _ in range(90):
