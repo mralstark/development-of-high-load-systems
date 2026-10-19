@@ -87,8 +87,9 @@ def main():
                 if code == 0:
                     health = json.loads(output)
                     sample["lab"] = health
-                    finished = bool(health.get("finalized"))
-                    # Keep the system awake for the real observation; retain normal low-battery protection.
+                    finished = (ROOT / "review-complete.json").exists()
+                    # Keep awake through the real observation AND final review/delivery.
+                    # Retain normal low-battery protection.
                     stay_awake = not finished and not (power.line == 0 and power.percent < 20)
                     sample["awake_request_succeeded"] = bool(kernel.SetThreadExecutionState(0x80000001 if stay_awake else 0x80000000))
                     sample["system_awake_request"] = stay_awake
