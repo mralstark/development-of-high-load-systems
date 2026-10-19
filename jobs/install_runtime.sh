@@ -12,6 +12,7 @@ Description=Variant 025 LR1 history and record bootstrap
 Requires=docker.service
 After=docker.service network-online.target
 Wants=network-online.target
+StartLimitIntervalSec=0
 
 [Service]
 Type=oneshot
@@ -20,6 +21,8 @@ WorkingDirectory=$root
 ExecStart=/usr/bin/python3 $root/jobs/bootstrap_lr1.py
 TimeoutStartSec=infinity
 RemainAfterExit=yes
+Restart=on-failure
+RestartSec=60
 
 [Install]
 WantedBy=multi-user.target

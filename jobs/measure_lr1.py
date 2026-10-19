@@ -16,8 +16,12 @@ def measure(raw):
     db = sqlite3.connect(f"file:{database.as_posix()}?mode=ro", uri=True)
     observations = db.execute("SELECT start,end,counters FROM observations WHERE mode='record'").fetchall()
     counters = Counter()
+    running_seconds = 0.0
     for _, _, encoded in observations:
         counters.update({k: v for k, v in json.loads(encoded).items() if isinstance(v, (int, float))})
+    for begin, finish, _ in observations:
+        running_seconds += (datetime.fromisoformat(finish.replace("Z", "+00:00")) -
+                            datetime.fromisoformat(begin.replace("Z", "+00:00"))).total_seconds()
     start = min((o[0] for o in observations), default=None)
     end = max((o[1] for o in observations), default=None)
     seconds = ((datetime.fromisoformat(end.replace("Z", "+00:00")) -
@@ -39,6 +43,7 @@ def measure(raw):
     forecast = daily_gzip * 56 + history["gzip_bytes"]
     aligned = counters["kept"] == stream["rows"]
     return dict(observation_from=start, observation_to=end, wall_seconds=seconds,
+                committed_observation_seconds=running_seconds,
                 includes_retries_and_process_downtime=True, counters=dict(counters),
                 events_per_minute_before_filter=counters["got"]*60/seconds if seconds else None,
                 events_per_minute_after_filter=counters["kept"]*60/seconds if seconds else None,
@@ -47,7 +52,7 @@ def measure(raw):
                 forecast_56_days_plus_history_bytes=forecast,
                 raw_limit_bytes=20_000_000_000, forecast_fits_raw_limit=forecast <= 20_000_000_000,
                 counters_match_closed_files=aligned, history_covered=history_covered,
-                ready_for_daily_report=bool(seconds >= 86400 and aligned and stream["valid"] and history_covered),
+                ready_for_daily_report=bool(seconds >= 86400 and running_seconds >= 86400 and aligned and stream["valid"] and history_covered),
                 stream=stream, history=history,
                 limitations=["Only closed files and committed observations are counted; stop the collector for the final snapshot.",
                              "Daily byte values are averages normalized to 86400 wall seconds of the shown interval.",
