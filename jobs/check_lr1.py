@@ -1,7 +1,7 @@
 """Stream audit of closed LR1 files; never reads .env or assumes empty means OK."""
 import argparse
 from collections import Counter
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 import gzip
 import json
 from pathlib import Path
@@ -67,16 +67,46 @@ def audit(raw: Path, layer: str, day: str | None):
                 valid=bool(files and count and not errors and not duplicate_rows))
 
 
+def check_history_coverage(result, start, end):
+    start = datetime.fromisoformat(start.replace("Z", "+00:00"))
+    end = datetime.fromisoformat(end.replace("Z", "+00:00"))
+    if start.tzinfo is None or end.tzinfo is None or start >= end:
+        raise ValueError("history bounds must be ordered and timezone aware")
+    missing = []
+    hour = start.replace(minute=0, second=0, microsecond=0)
+    if hour < start:
+        hour += timedelta(hours=1)
+    while hour + timedelta(hours=1) <= end:
+        if not result["event_hour_counts"].get(hour.astimezone(timezone.utc).isoformat()[:13]):
+            missing.append(hour.isoformat())
+        hour += timedelta(hours=1)
+    first, last = result["min_event_time"], result["max_event_time"]
+    edges = bool(first and last and
+                 datetime.fromisoformat(first.replace("Z", "+00:00")) <= start + timedelta(minutes=30) and
+                 datetime.fromisoformat(last.replace("Z", "+00:00")) >= end - timedelta(minutes=30))
+    result.update(history_from=start.isoformat(), history_to=end.isoformat(),
+                  missing_full_event_hours=missing, history_edges_covered=edges)
+    result["valid"] = result["valid"] and edges and not missing
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--raw", type=Path, default=Path("data/raw"))
     parser.add_argument("--layer", choices=["stream", "history", "both"], default="both")
     parser.add_argument("--day")
     parser.add_argument("--output", type=Path)
+    parser.add_argument("--history-from")
+    parser.add_argument("--history-to")
     args = parser.parse_args()
+    if bool(args.history_from) != bool(args.history_to):
+        parser.error("provide both --history-from and --history-to")
     layers = ["stream", "history"] if args.layer == "both" else [args.layer]
     result = dict(checked_at=datetime.now(timezone.utc).isoformat(),
                   results=[audit(args.raw, layer, args.day) for layer in layers])
+    if args.history_from:
+        for item in result["results"]:
+            if item["layer"] == "history":
+                check_history_coverage(item, args.history_from, args.history_to)
     if args.output:
         args.output.parent.mkdir(parents=True, exist_ok=True)
         args.output.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")

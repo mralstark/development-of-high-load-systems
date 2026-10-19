@@ -7,6 +7,7 @@ import json
 import os
 import random
 import signal
+import sqlite3
 import sys
 import threading
 import time
@@ -276,6 +277,9 @@ def main():
     except (ValueError, KeyError) as exc:
         log("error", "configuration_or_data", error=str(exc)[:300])
         return 78
+    except (OSError, sqlite3.Error) as exc:
+        log("error", "local_storage_or_runtime", error=type(exc).__name__, detail=str(exc)[:300])
+        return 1
 
 
 if __name__ == "__main__":

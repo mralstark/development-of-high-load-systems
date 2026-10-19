@@ -39,7 +39,8 @@ def main():
     run = lambda args: subprocess.run(args, cwd=root, check=True)
     run(["docker", "compose", "stop", "collector"])
     run(["docker", "compose", "run", "--rm", "collector", "backfill"])
-    run(["python3", "jobs/check_lr1.py", "--layer", "history", "--output", "data/history-check.json"])
+    run(["python3", "jobs/check_lr1.py", "--layer", "history", "--history-from", plan["history_from"],
+         "--history-to", plan["history_to"], "--output", "data/history-check.json"])
     run(["docker", "compose", "--profile", "lab1", "up", "-d"])
     plan.update(status="record_started", record_service_started=datetime.now(timezone.utc).isoformat())
     plan_path.write_text(json.dumps(plan, indent=2), encoding="utf-8")

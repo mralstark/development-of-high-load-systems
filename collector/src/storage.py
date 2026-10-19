@@ -61,6 +61,8 @@ class Store:
             CREATE INDEX IF NOT EXISTS seen_path ON seen(path);
             CREATE TABLE IF NOT EXISTS checkpoints(
               name TEXT PRIMARY KEY, cursor TEXT, updated TEXT, complete INTEGER DEFAULT 0);
+            CREATE TABLE IF NOT EXISTS observations(
+              id TEXT PRIMARY KEY, mode TEXT, start TEXT, end TEXT, counters TEXT);
         """)
         self.recover()
         self.path = self.temporary = self.file = self.gz = None
@@ -141,6 +143,7 @@ class Store:
             self.db.executemany("INSERT INTO seen VALUES(?,?,?)", (
                 (intent["mode"], k, intent["path"]) for k in keys
             ))
+            self.save_observation(intent["path"], intent["mode"], intent["observation"])
             self.db.execute("INSERT INTO checkpoints(name,cursor,updated) VALUES(?,?,?) "
                             "ON CONFLICT(name) DO UPDATE SET cursor=excluded.cursor,updated=excluded.updated",
                             (intent["checkpoint"], intent["cursor"], intent["created"]))
@@ -169,9 +172,16 @@ class Store:
                 if not self.safe_path(relative).exists():
                     self.db.execute("DELETE FROM files WHERE path=?", (relative,))
 
+    def save_observation(self, identity, mode, observation):
+        if observation.get("got", 0):
+            self.db.execute("INSERT OR IGNORE INTO observations VALUES(?,?,?,?,?)", (
+                identity, mode, observation["start"], observation["end"], json.dumps(observation),
+            ))
+
     def flush(self, cursor, observation=None):
         if self.path is None:
             with self.db:
+                self.save_observation(uuid.uuid4().hex, self.mode, observation or {})
                 self.db.execute("INSERT INTO checkpoints(name,cursor,updated) VALUES(?,?,?) "
                                 "ON CONFLICT(name) DO UPDATE SET cursor=excluded.cursor,updated=excluded.updated",
                                 (self.checkpoint, cursor, iso(datetime.now(UTC))))
