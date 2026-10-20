@@ -1,0 +1,24 @@
+{
+  "checked_at": "2026-10-20T13:41:23.559016+00:00",
+  "archive": "/mnt/e/CodexLabs/variant025/backups/raw-2026-10-20T020347Z.tar",
+  "archive_bytes": 1050040320,
+  "sha256": "e804cf877994589ce47b8a8117f6a1f6cb622145930e158894b64910718ab0c8",
+  "sqlite_integrity": "ok",
+  "indexed_files_verified": 366,
+  "all_gzip_hashes_match": true,
+  "backup_rows": [
+    [
+      "backfill",
+      2151487,
+      186
+    ],
+    [
+      "record",
+      287681,
+      180
+    ]
+  ],
+  "later_stream_files_excluded": 0,
+  "reproduced_measurement_exactly": true,
+  "elapsed_seconds": 301.443
+}

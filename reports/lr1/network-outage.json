@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "started_at": "2026-10-19T02:31:08.605943+00:00",
+  "before": {
+    "errors": 2.0,
+    "events": 7321.0,
+    "exposition": "# TYPE collector_events_total counter\ncollector_events_total{mode=\"record\"} 7321\n# TYPE collector_errors_total counter\ncollector_errors_total{mode=\"record\",kind=\"network\"} 2\n# TYPE collector_last_success_timestamp_seconds gauge\ncollector_last_success_timestamp_seconds 1792377068.544"
+  },
+  "phase": "reconnected",
+  "during": {
+    "errors": 8.0,
+    "events": 7321.0,
+    "exposition": "# TYPE collector_events_total counter\ncollector_events_total{mode=\"record\"} 7321\n# TYPE collector_errors_total counter\ncollector_errors_total{mode=\"record\",kind=\"network\"} 8\n# TYPE collector_last_success_timestamp_seconds gauge\ncollector_last_success_timestamp_seconds 1792377068.683"
+  },
+  "disconnected_seconds": 60.49589988400021,
+  "reconnected": {
+    "errors": 8.0,
+    "events": 7321.0,
+    "exposition": "# TYPE collector_events_total counter\ncollector_events_total{mode=\"record\"} 7321\n# TYPE collector_errors_total counter\ncollector_errors_total{mode=\"record\",kind=\"network\"} 8\n# TYPE collector_last_success_timestamp_seconds gauge\ncollector_last_success_timestamp_seconds 1792377068.683"
+  },
+  "after": {
+    "errors": 8.0,
+    "events": 7603.0,
+    "exposition": "# TYPE collector_events_total counter\ncollector_events_total{mode=\"record\"} 7603\n# TYPE collector_errors_total counter\ncollector_errors_total{mode=\"record\",kind=\"network\"} 8\n# TYPE collector_last_success_timestamp_seconds gauge\ncollector_last_success_timestamp_seconds 1792377161.600"
+  },
+  "finished_at": "2026-10-19T02:32:41.671130+00:00",
+  "passed": true
+}

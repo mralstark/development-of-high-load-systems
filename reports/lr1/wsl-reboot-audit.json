@@ -1,0 +1,32 @@
+{
+  "checked_at": "2026-10-19T01:49:32.390677+00:00",
+  "results": [
+    {
+      "layer": "stream",
+      "day": null,
+      "files": 4,
+      "rows": 18045,
+      "unique_keys": 18045,
+      "duplicate_rows": 0,
+      "invalid_rows": 0,
+      "json_bytes": 22869553,
+      "gzip_bytes": 2988609,
+      "compression_ratio": 7.652,
+      "min_event_time": "2026-10-19T00:04:45.290Z",
+      "max_event_time": "2026-10-19T01:49:31.526Z",
+      "first_received": "2026-10-19T01:45:54.721Z",
+      "last_received": "2026-10-19T01:49:31.811Z",
+      "event_types": {
+        "log": 1476,
+        "edit": 10857,
+        "new": 381,
+        "categorize": 5331
+      },
+      "event_hour_counts": {
+        "2026-10-19T00": 9960,
+        "2026-10-19T01": 8085
+      },
+      "valid": true
+    }
+  ]
+}
