@@ -1,0 +1,31 @@
+{
+  "code_revision": "45f62491a604d156615fc016c83febc71f0302e1",
+  "tests": 56,
+  "windows": {
+    "passed": 49,
+    "skipped_posix": 7
+  },
+  "linux": {
+    "passed": 56,
+    "skipped": 0,
+    "runner": "ubuntu-24.04",
+    "python": "3.13",
+    "runs": [
+      {
+        "url": "https://github.com/mralstark/development-of-high-load-systems/actions/runs/46273484544",
+        "conclusion": "success"
+      },
+      {
+        "url": "https://github.com/mralstark/development-of-high-load-systems/actions/runs/46273480089",
+        "conclusion": "success"
+      }
+    ]
+  },
+  "source_contacts": 0,
+  "network_test": "synthetic loopback HTTP only",
+  "checks": [
+    "unittest discovery",
+    "sh -n maintenance shell scripts"
+  ],
+  "note": "Later documentation/evidence commit does not change tested runtime code."
+}
