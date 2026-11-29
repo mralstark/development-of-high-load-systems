@@ -3,6 +3,11 @@
 set -eu
 if [ "$(id -u)" != 0 ]; then echo 'Run as root' >&2; exit 2; fi
 root=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+# A delayed bootstrap/backup started by systemd takes its own lock.
+if [ -z "${LR1_MAINTENANCE_FD:-}" ]; then
+  exec python3 "$root/jobs/maintenance_lr1.py" -- /bin/sh "$0" "$@"
+fi
+python3 "$root/jobs/maintenance_lr1.py" --check-inherited
 owner=$(stat -c %U "$root")
 test "$owner" != root
 destination=${1:-/mnt/e/CodexLabs/variant025/backups}

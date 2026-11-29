@@ -17,3 +17,8 @@ jobs:
         with:
           python-version: '3.13'
       - run: python -m unittest discover -s tests -v
+      - name: Check maintenance shell syntax
+        run: |
+          for script in jobs/backup_raw.sh jobs/create_restore_point.sh jobs/install_runtime.sh jobs/install_backup_timer.sh; do
+            sh -n "$script"
+          done

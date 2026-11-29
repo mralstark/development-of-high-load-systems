@@ -7,22 +7,36 @@ destination=${1:?Provide a private external Windows directory}
 case "$destination" in /mnt/[a-z]/*) ;; *) echo 'Archive must be outside WSL' >&2; exit 2;; esac
 mkdir -p "$destination"
 cd "$root"
-exec 9>data/raw/state/maintenance.lock
-flock -n 9
+if [ -z "${LR1_MAINTENANCE_FD:-}" ]; then
+  exec python3 "$root/jobs/maintenance_lr1.py" -- /bin/sh "$0" "$@"
+fi
+python3 "$root/jobs/maintenance_lr1.py" --check-inherited
+python3 "$root/jobs/maintenance_lr1.py" --require-no-backfill
 running=$(docker compose ps --status running -q collector)
-source_locked=0
-restore() {
-  if [ "$source_locked" = 1 ]; then flock -u 8; fi
-  if [ -n "$running" ]; then docker compose --profile lab1 up -d collector; fi
-}
+restore() { if [ -n "$running" ]; then docker compose --profile lab1 up -d collector; fi; }
 trap restore EXIT HUP INT TERM
 if [ -n "$running" ]; then docker compose stop --timeout 30 collector; fi
-exec 8>data/raw/state/source.lock
-flock -n 8
-source_locked=1
-archive="$destination/stand-lr1-$(date -u +%Y-%m-%dT%H%M%SZ).tar"
-tar cf "$archive.part" -C "$(dirname -- "$root")" "$(basename -- "$root")"
-sync -f "$archive.part"
-mv -- "$archive.part" "$archive"
-sha256sum "$archive" > "$archive.sha256"
-printf '%s\n' "$archive"
+# A dynamically allocated descriptor avoids colliding with the inherited
+# maintenance FD. It is closed before the shell's restore trap starts record.
+python3 - "$destination" "$root" <<'PYCODE'
+from datetime import datetime, timezone
+import fcntl
+import hashlib
+import os
+from pathlib import Path
+import subprocess
+import sys
+
+root = Path(sys.argv[2])
+with (root / 'data/raw/state/source.lock').open('a+') as source:
+    fcntl.flock(source, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    out = Path(sys.argv[1]) / ('stand-lr1-' + datetime.now(timezone.utc).strftime('%Y-%m-%dT%H%M%SZ') + '.tar')
+    temporary = Path(str(out) + '.part')
+    subprocess.run(['tar', 'cf', str(temporary), '-C', str(root.parent), root.name], check=True)
+    with temporary.open('rb') as stream:
+        os.fsync(stream.fileno())
+        digest = hashlib.file_digest(stream, 'sha256').hexdigest()
+    os.replace(temporary, out)
+    Path(str(out) + '.sha256').write_text(digest + '  ' + str(out) + '\n', encoding='utf-8')
+    print(out)
+PYCODE

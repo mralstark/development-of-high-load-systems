@@ -1,21 +1,19 @@
 """Actual one-minute collector-only network outage; never disconnect the host."""
 from datetime import datetime, timezone
-import fcntl
 import json
 from pathlib import Path
 import re
-import subprocess
 import time
-from urllib.request import urlopen
 
 from acceptance import network_check_passed, restart_check_passed
+from maintenance_lr1 import MaintenanceLock, run_command, stopped_collector, assert_no_backfill
 
 ROOT = Path(__file__).resolve().parents[1]
 EVIDENCE = ROOT / "data" / "evidence"
 
 
 def command(*args, check=True):
-    return subprocess.run(args, cwd=ROOT, check=check, capture_output=True, text=True).stdout.strip()
+    return run_command(args, root=ROOT, cwd=ROOT, check=check, capture_output=True, text=True).stdout.strip()
 
 
 def metrics():
@@ -27,16 +25,15 @@ def metrics():
     return dict(errors=errors, events=events, exposition=data)
 
 
-def main():
+def checks_locked():
     EVIDENCE.mkdir(parents=True, exist_ok=True)
-    maintenance = (ROOT / "data" / "raw" / "state" / "maintenance.lock").open("a+")
-    fcntl.flock(maintenance, fcntl.LOCK_EX | fcntl.LOCK_NB)
     path = EVIDENCE / "network-outage.json"
     previous = json.loads(path.read_text()) if path.exists() else {}
     restart_path = EVIDENCE / "restart-audit.json"
     if (network_check_passed(previous) and restart_path.exists() and
             restart_check_passed(json.loads(restart_path.read_text()), previous)):
         return
+    assert_no_backfill(ROOT)
     before = metrics()
     result = dict(schema_version=2, started_at=datetime.now(timezone.utc).isoformat(),
                   before=before, phase="disconnecting")
@@ -70,13 +67,15 @@ def main():
         raise RuntimeError("network experiment did not meet acceptance; inspect saved evidence")
     command("docker", "compose", "restart", "--timeout", "30", "collector")
     time.sleep(8)
-    command("docker", "compose", "stop", "--timeout", "30", "collector")
-    try:
+    with stopped_collector(ROOT):
         audit = json.loads(command("python3", "jobs/check_lr1.py", "--layer", "stream",
                                    "--output", "data/evidence/restart-audit.json"))
-    finally:
-        command("docker", "compose", "--profile", "lab1", "up", "-d", "collector")
     print(json.dumps(dict(network_passed=result["passed"], restart_audit=audit), ensure_ascii=False))
+
+
+def main():
+    with MaintenanceLock(ROOT, blocking=True):
+        checks_locked()
 
 
 if __name__ == "__main__":
