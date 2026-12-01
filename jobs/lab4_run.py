@@ -40,6 +40,17 @@ def json_results(text):
     return results[-1]
 
 
+def safe_diagnostics(text, private_init):
+    # CLI parser diagnostics may repeat an init.sql line containing credentials.
+    # Remove its known secret values first, then omit connection statements.
+    values = re.findall(r"\b(?:KEY_ID|SECRET|TOKEN)\s*'((?:[^']|'')*)'", private_init, re.I)
+    for value in sorted(set(values), key=len, reverse=True):
+        if value:
+            text = text.replace(value, "<redacted>").replace(value.replace("''", "'"), "<redacted>")
+    return "\n".join("[private connection statement omitted]" if re.search(
+        r"CREATE\s+SECRET|\bATTACH\b", line, re.I) else line for line in text.splitlines())
+
+
 def profile_stats(plan):
     text = re.sub(r"\x1b\[[0-9;]*m", "", plan)
     files = re.findall(r"Total Files Read:\s*([0-9,]+)", text, re.I)
@@ -76,14 +87,17 @@ class Runner:
         evidence.mkdir(parents=True, exist_ok=False)
 
     def duck(self, sql, tag, *, rows=False):
-        command = ["docker", "compose", "run", "--rm", "-T", "duckdb", "-init", "init.sql", "-json"]
+        command = ["docker", "compose", "run", "--rm", "-T", "duckdb", "-init", "init.sql", "-json", "-bail"]
         started = time.monotonic()
         result = subprocess.run(command, cwd=ROOT, input=sql, text=True, capture_output=True, timeout=3600)
         # Source SQL never contains credentials: they are in the private init file.
         (self.evidence / (tag+".sql")).write_text(sql, encoding="utf-8")
         if result.returncode:
-            # Do not publish init.sql parser diagnostics, which can contain secrets.
-            raise RuntimeError(f"DuckDB step {tag} failed (exit {result.returncode}); inspect locally without sharing init.sql")
+            private_init = (ROOT / "data/duckdb/init.sql").read_text(encoding="utf-8")
+            diagnostic = safe_diagnostics(result.stderr, private_init)
+            (self.evidence / (tag+"-error.txt")).write_text(diagnostic, encoding="utf-8")
+            print(diagnostic, flush=True)
+            raise RuntimeError(f"DuckDB step {tag} failed (exit {result.returncode}); see sanitized {tag}-error.txt")
         (self.evidence / (tag+".txt")).write_text(result.stdout, encoding="utf-8")
         print(json.dumps(dict(step=tag, elapsed_seconds=round(time.monotonic()-started, 3))), flush=True)
         return json_results(result.stdout) if rows else result.stdout

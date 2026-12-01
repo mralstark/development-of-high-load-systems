@@ -155,14 +155,41 @@ def conversion(con, raw, output):
                 elapsed_seconds=time.perf_counter()-start)
 
 
-def inspection(con, paths):
+def inference_paths(paths):
+    """Bound the number of JSON readers, with both raw layers represented."""
+    paths = sorted(Path(p) for p in paths)
+    selected = []
+    for layer in ("history", "stream"):
+        candidates = [p for p in paths if layer in p.parts]
+        if len(candidates) <= 4:
+            selected.extend(candidates)
+        else:
+            selected.extend(candidates[i * (len(candidates)-1) // 3] for i in range(4))
+    return selected or paths[:8]
+
+
+def auto_inference(con, paths):
+    paths = list(paths)
+    selected = inference_paths(paths)
+    if not selected:
+        raise ValueError("no files for automatic schema sample")
+    # union_by_name=true binds a JSON reader for every input file. Even a small
+    # row sample then exceeded 512MB on 366 files. The explicit <=8-file list
+    # bounds those buffers; only this diagnostic uses automatic types.
     inferred = con.execute("DESCRIBE SELECT * FROM read_json_auto(?,format='newline_delimited',compression='gzip',"
-                           "union_by_name=true,hive_partitioning=false,sample_size=64)",
-                           [[str(p) for p in paths]]).fetchall()
+                           "union_by_name=false,hive_partitioning=false,sample_size=20480,maximum_sample_files=8)",
+                           [[str(p) for p in selected]]).fetchall()
+    return dict(auto_inference_sample_size=20480, auto_inference_maximum_sample_files=8,
+                auto_inference_union_by_name=False, auto_inference_total_source_files=len(paths),
+                auto_inference_selected_files=[str(p) for p in selected],
+                inference_note="Bounded automatic schema sample from at most eight explicitly selected history/stream files, without per-file schema union. This diagnostic can miss fields/types in other files; explicit-schema conversion and hourly counts still read every source row.",
+                inferred_fields=[dict(field=r[0], duckdb_type=r[1], nullable=r[2]) for r in inferred])
+
+
+def inspection(con, paths, inference=None):
+    inferred = auto_inference(con, paths) if inference is None else inference
     hourly = con.execute("SELECT date_trunc('hour',event_time),count(*) FROM lab2_raw GROUP BY 1 ORDER BY 1").fetchall()
-    return dict(auto_inference_sample_size=64,
-                inference_note="Limited samples with union_by_name across source files, not full-data validation. A large per-file sample exhausted the 512MB budget; conversion uses explicit types on every row.",
-                inferred_fields=[dict(field=r[0], duckdb_type=r[1], nullable=r[2]) for r in inferred],
+    return dict(inferred,
                 typed_event_time="TIMESTAMP WITH TIME ZONE, UTC; values retain millisecond precision",
                 hourly_counts=[dict(hour=str(h), events=n) for h,n in hourly])
 
@@ -285,12 +312,21 @@ def main(argv=None):
         import duckdb
         report = dict(duckdb_version=duckdb.__version__, source_contacts=0,
                       raw=str(args.raw.resolve()), parquet=str(args.parquet.resolve()),status="in_progress")
+        stage = "schema_inference"
+        inference_connection = connect(args.parquet.parent.parent/"tmp")
+        try:
+            report["schema_inference"] = auto_inference(inference_connection,files_in(args.raw))
+        finally:
+            # Release sampled JSON decoder memory before the full conversion.
+            inference_connection.close()
+        report["completed_stage"] = stage
+        checkpoint()
         stage = "conversion"
         report["conversion"] = (reuse_conversion if args.skip_conversion else conversion)(con,args.raw,args.parquet)
         report["completed_stage"] = stage
         checkpoint()
         stage = "inspection"
-        report["inspection"] = inspection(con,files_in(args.raw))
+        report["inspection"] = inspection(con,files_in(args.raw),report["schema_inference"])
         report["completed_stage"] = stage
         checkpoint()
         stage = "benchmarks"

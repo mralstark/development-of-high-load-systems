@@ -65,6 +65,48 @@ class AvroTests(unittest.TestCase):
 
 @unittest.skipUnless(importlib.util.find_spec('duckdb'), 'install schemas/requirements.txt for DuckDB checks')
 class ParquetTests(unittest.TestCase):
+    def test_auto_inference_bounds_readers_and_represents_both_layers(self):
+        from lab2_run import connect,auto_inference
+        with tempfile.TemporaryDirectory() as folder:
+            root=Path(folder);paths=[]
+            for layer in ('history','stream'):
+                source=root/'raw'/layer;source.mkdir(parents=True)
+                for number in range(10):
+                    path=source/('events-'+str(number)+'.jsonl.gz')
+                    with gzip.open(path,'wt',encoding='utf-8') as stream:
+                        stream.write(json.dumps(sample(str(number)))+'\n')
+                    paths.append(path)
+            con=connect(root/'tmp')
+            try:result=auto_inference(con,paths)
+            finally:con.close()
+            self.assertEqual(result['auto_inference_total_source_files'],20)
+            selected=[Path(p) for p in result['auto_inference_selected_files']]
+            self.assertEqual(len(selected),8)
+            self.assertEqual(sum('history' in p.parts for p in selected),4)
+            self.assertEqual(sum('stream' in p.parts for p in selected),4)
+            self.assertFalse(result['auto_inference_union_by_name'])
+            self.assertTrue(result['inferred_fields'])
+
+    def test_inference_failure_happens_before_conversion_and_is_checkpointed(self):
+        from lab2_run import main
+        with tempfile.TemporaryDirectory() as folder:
+            root=Path(folder);source=root/'raw/history';source.mkdir(parents=True)
+            with gzip.open(source/'events.jsonl.gz','wt',encoding='utf-8') as stream:
+                stream.write(json.dumps(sample())+'\n')
+            output=root/'parquet/events';output.mkdir(parents=True)
+            marker=output/'previous.parquet';marker.write_bytes(b'previous output')
+            report=root/'report.json'
+            with patch('lab2_run.auto_inference',side_effect=RuntimeError('inference failed')), \
+                    patch('lab2_run.conversion') as writer:
+                with self.assertRaisesRegex(RuntimeError,'inference failed'):
+                    main(['--raw',str(root/'raw'),'--parquet',str(output),
+                          '--report',str(report),'--day','2026-10-18'])
+            writer.assert_not_called()
+            self.assertEqual(marker.read_bytes(),b'previous output')
+            saved=json.loads(report.with_suffix('.partial.json').read_text(encoding='utf-8'))
+            self.assertEqual(saved['failure']['stage'],'schema_inference')
+            self.assertNotIn('conversion',saved)
+
     def test_completed_conversion_survives_later_failure_in_partial_report(self):
         from lab2_run import main
         with tempfile.TemporaryDirectory() as folder:

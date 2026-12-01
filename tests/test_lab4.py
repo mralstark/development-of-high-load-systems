@@ -13,7 +13,7 @@ from urllib.error import HTTPError, URLError
 from urllib.request import Request
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "jobs"))
-from lab4_run import Runner, json_results, planned_periods, profile_stats
+from lab4_run import Runner, json_results, planned_periods, profile_stats, safe_diagnostics
 from lab4_maintenance import Exercise, partition_day, partition_files, sql_sections
 from lab4_input import ReleaseRedirect, download_asset, manifest_values, restore
 
@@ -37,6 +37,14 @@ class LoadingTests(unittest.TestCase):
     def test_missing_http_metric_is_not_replaced_by_object_size(self):
         with self.assertRaises(ValueError):
             profile_stats("Total Files Read: 24\nlogical parquet bytes: 900000")
+
+    def test_sql_diagnostics_keep_error_but_remove_init_credentials(self):
+        private = "CREATE SECRET s3sec (KEY_ID 'PRIVATE-ID', SECRET 'PRIVATE''KEY');\nCREATE SECRET ic(TOKEN 'PRIVATE-TOKEN');"
+        diagnostic = "Binder Error: unknown column\nCREATE SECRET s3sec (KEY_ID 'PRIVATE-ID', SECRET 'PRIVATE''KEY');\nPRIVATE'KEY\nPRIVATE-TOKEN"
+        safe = safe_diagnostics(diagnostic, private)
+        self.assertIn("Binder Error: unknown column", safe)
+        for secret in ("PRIVATE-ID", "PRIVATE'KEY", "PRIVATE''KEY", "PRIVATE-TOKEN"):
+            self.assertNotIn(secret, safe)
 
     def test_http_stat_keeps_the_display_rounding(self):
         plan = "HTTPFS HTTP Stats\n in: 1.25 MiB\n out: 0 bytes\nTotal Files Read: 24"
