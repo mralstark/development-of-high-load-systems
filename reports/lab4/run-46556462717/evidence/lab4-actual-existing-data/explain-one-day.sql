@@ -1,0 +1,1 @@
+EXPLAIN ANALYZE SELECT date_trunc('hour', event_time) AS hour, type, count(*) AS events FROM lake.clean.events WHERE event_time >= TIMESTAMPTZ '2026-10-18T00:00:00+00:00' AND event_time < TIMESTAMPTZ '2026-10-19T00:00:00+00:00' GROUP BY 1,2 ORDER BY 1,2;

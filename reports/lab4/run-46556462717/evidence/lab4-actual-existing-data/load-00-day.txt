@@ -1,0 +1,16 @@
+┌─────────┐
+│ Success │
+│ boolean │
+├─────────┤
+│ true    │
+└─────────┘
+┌─────────┐
+│ Success │
+│ boolean │
+├─────────┤
+│ true    │
+└─────────┘
+[{"CASE  WHEN ((getvariable('load_from') < getvariable('load_to'))) THEN (CAST('t' AS BOOLEAN)) ELSE \"error\"('load_from must precede load_to') END":true}]
+[{"CASE  WHEN ((count_star() > 0)) THEN (CAST('t' AS BOOLEAN)) ELSE \"error\"('empty source period') END":true}]
+[{"manifest_path":"s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/metadata/986ea723-ee51-4bd1-8065-8331d148460d-m0.avro","manifest_sequence_number":1,"manifest_content":"DATA","status":"ADDED","content":"EXISTING","file_path":"s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20738/01a22f4d-17f3-767f-a8b8-56b946fe176a.parquet","file_format":"parquet","record_count":323599}]
+[{"period_rows":323599,"period_unique_keys":323599,"snapshot_id":"4182234348666506200","snapshot_count":1}]

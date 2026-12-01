@@ -1,0 +1,340 @@
+{
+  "days": [
+    "2026-10-12",
+    "2026-10-13",
+    "2026-10-14",
+    "2026-10-15",
+    "2026-10-16",
+    "2026-10-17",
+    "2026-10-18",
+    "2026-10-19"
+  ],
+  "clean_source": "s3://lake/clean/events/event_date=*/*.parquet",
+  "periods": [
+    {
+      "start": "2026-10-12T00:00:00+00:00",
+      "end": "2026-10-13T00:00:00+00:00",
+      "kind": "day",
+      "clean_source": "s3://lake/clean/events/event_date=2026-10-12/*.parquet",
+      "period_rows": 323599,
+      "period_unique_keys": 323599,
+      "snapshot_id": "4182234348666506200",
+      "snapshot_count": 1
+    },
+    {
+      "start": "2026-10-13T00:00:00+00:00",
+      "end": "2026-10-14T00:00:00+00:00",
+      "kind": "day",
+      "clean_source": "s3://lake/clean/events/event_date=2026-10-13/*.parquet",
+      "period_rows": 285507,
+      "period_unique_keys": 285507,
+      "snapshot_id": "6495028938445115116",
+      "snapshot_count": 2
+    },
+    {
+      "start": "2026-10-14T00:00:00+00:00",
+      "end": "2026-10-15T00:00:00+00:00",
+      "kind": "day",
+      "clean_source": "s3://lake/clean/events/event_date=2026-10-14/*.parquet",
+      "period_rows": 339012,
+      "period_unique_keys": 339012,
+      "snapshot_id": "4338050187510434035",
+      "snapshot_count": 3
+    },
+    {
+      "start": "2026-10-15T00:00:00+00:00",
+      "end": "2026-10-16T00:00:00+00:00",
+      "kind": "day",
+      "clean_source": "s3://lake/clean/events/event_date=2026-10-15/*.parquet",
+      "period_rows": 348196,
+      "period_unique_keys": 348196,
+      "snapshot_id": "855805479257460009",
+      "snapshot_count": 4
+    },
+    {
+      "start": "2026-10-16T00:00:00+00:00",
+      "end": "2026-10-17T00:00:00+00:00",
+      "kind": "day",
+      "clean_source": "s3://lake/clean/events/event_date=2026-10-16/*.parquet",
+      "period_rows": 276471,
+      "period_unique_keys": 276471,
+      "snapshot_id": "7144800478692001262",
+      "snapshot_count": 5
+    },
+    {
+      "start": "2026-10-17T00:00:00+00:00",
+      "end": "2026-10-18T00:00:00+00:00",
+      "kind": "day",
+      "clean_source": "s3://lake/clean/events/event_date=2026-10-17/*.parquet",
+      "period_rows": 321126,
+      "period_unique_keys": 321126,
+      "snapshot_id": "2623428637147089360",
+      "snapshot_count": 6
+    },
+    {
+      "start": "2026-10-18T00:00:00+00:00",
+      "end": "2026-10-19T00:00:00+00:00",
+      "kind": "day",
+      "clean_source": "s3://lake/clean/events/event_date=2026-10-18/*.parquet",
+      "period_rows": 256559,
+      "period_unique_keys": 256559,
+      "snapshot_id": "1339070123544760269",
+      "snapshot_count": 7
+    },
+    {
+      "start": "2026-10-19T00:00:00+00:00",
+      "end": "2026-10-19T01:00:00+00:00",
+      "kind": "hour",
+      "clean_source": "s3://lake/clean/events/event_date=2026-10-19/*.parquet",
+      "period_rows": 10977,
+      "period_unique_keys": 10977,
+      "snapshot_id": "8057534047864114270",
+      "snapshot_count": 8
+    },
+    {
+      "start": "2026-10-19T01:00:00+00:00",
+      "end": "2026-10-19T02:00:00+00:00",
+      "kind": "hour",
+      "clean_source": "s3://lake/clean/events/event_date=2026-10-19/*.parquet",
+      "period_rows": 9721,
+      "period_unique_keys": 9721,
+      "snapshot_id": "7650518625878624951",
+      "snapshot_count": 9
+    },
+    {
+      "start": "2026-10-19T02:00:00+00:00",
+      "end": "2026-10-19T03:00:00+00:00",
+      "kind": "hour",
+      "clean_source": "s3://lake/clean/events/event_date=2026-10-19/*.parquet",
+      "period_rows": 10235,
+      "period_unique_keys": 10235,
+      "snapshot_id": "3131762255447148560",
+      "snapshot_count": 10
+    },
+    {
+      "start": "2026-10-19T03:00:00+00:00",
+      "end": "2026-10-19T04:00:00+00:00",
+      "kind": "hour",
+      "clean_source": "s3://lake/clean/events/event_date=2026-10-19/*.parquet",
+      "period_rows": 9276,
+      "period_unique_keys": 9276,
+      "snapshot_id": "3233943322812501044",
+      "snapshot_count": 11
+    },
+    {
+      "start": "2026-10-19T04:00:00+00:00",
+      "end": "2026-10-19T05:00:00+00:00",
+      "kind": "hour",
+      "clean_source": "s3://lake/clean/events/event_date=2026-10-19/*.parquet",
+      "period_rows": 8560,
+      "period_unique_keys": 8560,
+      "snapshot_id": "7046068807549013602",
+      "snapshot_count": 12
+    },
+    {
+      "start": "2026-10-19T05:00:00+00:00",
+      "end": "2026-10-19T06:00:00+00:00",
+      "kind": "hour",
+      "clean_source": "s3://lake/clean/events/event_date=2026-10-19/*.parquet",
+      "period_rows": 7316,
+      "period_unique_keys": 7316,
+      "snapshot_id": "3399489619493078556",
+      "snapshot_count": 13
+    },
+    {
+      "start": "2026-10-19T06:00:00+00:00",
+      "end": "2026-10-19T07:00:00+00:00",
+      "kind": "hour",
+      "clean_source": "s3://lake/clean/events/event_date=2026-10-19/*.parquet",
+      "period_rows": 8828,
+      "period_unique_keys": 8828,
+      "snapshot_id": "5996087316589792278",
+      "snapshot_count": 14
+    },
+    {
+      "start": "2026-10-19T07:00:00+00:00",
+      "end": "2026-10-19T08:00:00+00:00",
+      "kind": "hour",
+      "clean_source": "s3://lake/clean/events/event_date=2026-10-19/*.parquet",
+      "period_rows": 8510,
+      "period_unique_keys": 8510,
+      "snapshot_id": "5059623455361746692",
+      "snapshot_count": 15
+    },
+    {
+      "start": "2026-10-19T08:00:00+00:00",
+      "end": "2026-10-19T09:00:00+00:00",
+      "kind": "hour",
+      "clean_source": "s3://lake/clean/events/event_date=2026-10-19/*.parquet",
+      "period_rows": 7166,
+      "period_unique_keys": 7166,
+      "snapshot_id": "5610777380695458060",
+      "snapshot_count": 16
+    },
+    {
+      "start": "2026-10-19T09:00:00+00:00",
+      "end": "2026-10-19T10:00:00+00:00",
+      "kind": "hour",
+      "clean_source": "s3://lake/clean/events/event_date=2026-10-19/*.parquet",
+      "period_rows": 7072,
+      "period_unique_keys": 7072,
+      "snapshot_id": "1699791720737819364",
+      "snapshot_count": 17
+    },
+    {
+      "start": "2026-10-19T10:00:00+00:00",
+      "end": "2026-10-19T11:00:00+00:00",
+      "kind": "hour",
+      "clean_source": "s3://lake/clean/events/event_date=2026-10-19/*.parquet",
+      "period_rows": 12411,
+      "period_unique_keys": 12411,
+      "snapshot_id": "5203086264657202421",
+      "snapshot_count": 18
+    },
+    {
+      "start": "2026-10-19T11:00:00+00:00",
+      "end": "2026-10-19T12:00:00+00:00",
+      "kind": "hour",
+      "clean_source": "s3://lake/clean/events/event_date=2026-10-19/*.parquet",
+      "period_rows": 9980,
+      "period_unique_keys": 9980,
+      "snapshot_id": "8576798665534620638",
+      "snapshot_count": 19
+    },
+    {
+      "start": "2026-10-19T12:00:00+00:00",
+      "end": "2026-10-19T13:00:00+00:00",
+      "kind": "hour",
+      "clean_source": "s3://lake/clean/events/event_date=2026-10-19/*.parquet",
+      "period_rows": 10638,
+      "period_unique_keys": 10638,
+      "snapshot_id": "2326593235273794618",
+      "snapshot_count": 20
+    },
+    {
+      "start": "2026-10-19T13:00:00+00:00",
+      "end": "2026-10-19T14:00:00+00:00",
+      "kind": "hour",
+      "clean_source": "s3://lake/clean/events/event_date=2026-10-19/*.parquet",
+      "period_rows": 9935,
+      "period_unique_keys": 9935,
+      "snapshot_id": "8870795844726968026",
+      "snapshot_count": 21
+    },
+    {
+      "start": "2026-10-19T14:00:00+00:00",
+      "end": "2026-10-19T15:00:00+00:00",
+      "kind": "hour",
+      "clean_source": "s3://lake/clean/events/event_date=2026-10-19/*.parquet",
+      "period_rows": 11239,
+      "period_unique_keys": 11239,
+      "snapshot_id": "639109933254983818",
+      "snapshot_count": 22
+    },
+    {
+      "start": "2026-10-19T15:00:00+00:00",
+      "end": "2026-10-19T16:00:00+00:00",
+      "kind": "hour",
+      "clean_source": "s3://lake/clean/events/event_date=2026-10-19/*.parquet",
+      "period_rows": 11189,
+      "period_unique_keys": 11189,
+      "snapshot_id": "8606483886327091033",
+      "snapshot_count": 23
+    },
+    {
+      "start": "2026-10-19T16:00:00+00:00",
+      "end": "2026-10-19T17:00:00+00:00",
+      "kind": "hour",
+      "clean_source": "s3://lake/clean/events/event_date=2026-10-19/*.parquet",
+      "period_rows": 13387,
+      "period_unique_keys": 13387,
+      "snapshot_id": "4297949872011036507",
+      "snapshot_count": 24
+    },
+    {
+      "start": "2026-10-19T17:00:00+00:00",
+      "end": "2026-10-19T18:00:00+00:00",
+      "kind": "hour",
+      "clean_source": "s3://lake/clean/events/event_date=2026-10-19/*.parquet",
+      "period_rows": 12298,
+      "period_unique_keys": 12298,
+      "snapshot_id": "6029346851985115660",
+      "snapshot_count": 25
+    },
+    {
+      "start": "2026-10-19T18:00:00+00:00",
+      "end": "2026-10-19T19:00:00+00:00",
+      "kind": "hour",
+      "clean_source": "s3://lake/clean/events/event_date=2026-10-19/*.parquet",
+      "period_rows": 16062,
+      "period_unique_keys": 16062,
+      "snapshot_id": "7117337011289082234",
+      "snapshot_count": 26
+    },
+    {
+      "start": "2026-10-19T19:00:00+00:00",
+      "end": "2026-10-19T20:00:00+00:00",
+      "kind": "hour",
+      "clean_source": "s3://lake/clean/events/event_date=2026-10-19/*.parquet",
+      "period_rows": 15900,
+      "period_unique_keys": 15900,
+      "snapshot_id": "829596107392765262",
+      "snapshot_count": 27
+    },
+    {
+      "start": "2026-10-19T20:00:00+00:00",
+      "end": "2026-10-19T21:00:00+00:00",
+      "kind": "hour",
+      "clean_source": "s3://lake/clean/events/event_date=2026-10-19/*.parquet",
+      "period_rows": 11871,
+      "period_unique_keys": 11871,
+      "snapshot_id": "532074558859397494",
+      "snapshot_count": 28
+    },
+    {
+      "start": "2026-10-19T21:00:00+00:00",
+      "end": "2026-10-19T22:00:00+00:00",
+      "kind": "hour",
+      "clean_source": "s3://lake/clean/events/event_date=2026-10-19/*.parquet",
+      "period_rows": 11364,
+      "period_unique_keys": 11364,
+      "snapshot_id": "7773943150511148122",
+      "snapshot_count": 29
+    },
+    {
+      "start": "2026-10-19T22:00:00+00:00",
+      "end": "2026-10-19T23:00:00+00:00",
+      "kind": "hour",
+      "clean_source": "s3://lake/clean/events/event_date=2026-10-19/*.parquet",
+      "period_rows": 13083,
+      "period_unique_keys": 13083,
+      "snapshot_id": "5756165620694073890",
+      "snapshot_count": 30
+    },
+    {
+      "start": "2026-10-19T23:00:00+00:00",
+      "end": "2026-10-20T00:00:00+00:00",
+      "kind": "hour",
+      "clean_source": "s3://lake/clean/events/event_date=2026-10-19/*.parquet",
+      "period_rows": 13920,
+      "period_unique_keys": 13920,
+      "snapshot_id": "672419175057607786",
+      "snapshot_count": 31
+    }
+  ],
+  "table": "lake.clean.events",
+  "metadata_location": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/metadata/00032-01a22f4e-0851-7171-91b4-1a7adb106b05.gz.metadata.json",
+  "last_day": "2026-10-19",
+  "row_check": {
+    "rows": 2411408,
+    "unique_keys": 2411408
+  },
+  "initial_insert_periods": 31,
+  "repeated_hour": {
+    "start": "2026-10-19T23:00:00+00:00",
+    "end": "2026-10-20T00:00:00+00:00",
+    "evidence": "repeat.json"
+  },
+  "hidden_partition": "day(event_time)",
+  "schema_version": 1
+}

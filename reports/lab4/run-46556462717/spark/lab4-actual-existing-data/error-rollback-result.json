@@ -1,0 +1,10 @@
+{
+  "before_snapshot": 23860555237180570,
+  "erroneous_snapshot": 5778426642713070553,
+  "before_rows": 2411408,
+  "duplicate_day_rows": 260938,
+  "after_error_rows": 2672346,
+  "version_as_of_rows": 2411408,
+  "restored_rows": 2411408,
+  "restored_snapshot": 23860555237180570
+}

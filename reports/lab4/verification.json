@@ -1,0 +1,47 @@
+{
+  "complete": true,
+  "run_id": 46556462717,
+  "tested_commit": "6af99d1bcd003434e750b952d59a5972bf69d3cc",
+  "url": "https://github.com/mralstark/development-of-high-load-systems/actions/runs/46556462717",
+  "mode": "actual existing October data, official course containers on GitHub Ubuntu 24.04",
+  "source_contacts": 0,
+  "rows": 2411408,
+  "unique_keys": 2411408,
+  "daily_loads": 7,
+  "hourly_loads": 24,
+  "repeat_idempotent": true,
+  "rollback_confirmed": true,
+  "pruning": {
+    "all-days": {
+      "query": "SELECT date_trunc('hour', event_time) AS hour, type, count(*) AS events FROM lake.clean.events GROUP BY 1,2 ORDER BY 1,2;",
+      "files_read": 32,
+      "http_in_display": "in: 24.2 MiB",
+      "http_in_bytes_from_display": 25375539.2,
+      "byte_precision": "rounded value displayed by DuckDB HTTPFS HTTP Stats"
+    },
+    "one-day": {
+      "query": "SELECT date_trunc('hour', event_time) AS hour, type, count(*) AS events FROM lake.clean.events WHERE event_time >= TIMESTAMPTZ '2026-10-18T00:00:00+00:00' AND event_time < TIMESTAMPTZ '2026-10-19T00:00:00+00:00' GROUP BY 1,2 ORDER BY 1,2;",
+      "files_read": 1,
+      "http_in_display": "in: 1.7 MiB",
+      "http_in_bytes_from_display": 1782579.2,
+      "byte_precision": "rounded value displayed by DuckDB HTTPFS HTTP Stats"
+    },
+    "day": "2026-10-18",
+    "pruning_confirmed": true
+  },
+  "compaction_only_last_day": true,
+  "active_data_files": 8,
+  "active_data_bytes": 261226202,
+  "before_snapshots": 35,
+  "after_snapshots": 1,
+  "before_objects": 166,
+  "after_objects": 81,
+  "before_object_bytes": 312134205,
+  "after_object_bytes": 261641356,
+  "schema_ids": [
+    0,
+    1
+  ],
+  "schema_evolution_files_unchanged": true,
+  "non_null_bot": 0
+}

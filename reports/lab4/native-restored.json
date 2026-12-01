@@ -1,0 +1,143 @@
+{
+  "source_contacts": 0,
+  "mode": "restore CI objects into isolated native SeaweedFS 4.46",
+  "ci_run": 46556462717,
+  "prefix": "01a22f4d-065d-7322-85e1-c3de3ef870b8/",
+  "objects": 82,
+  "object_bytes": 261643394,
+  "uploaded": 82,
+  "current_metadata_location": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/metadata/00037-01a22f4e-b2ac-73c2-a9ba-5a2f6fcb12fb.gz.metadata.json",
+  "current_schema_id": 1,
+  "snapshots": 1,
+  "all_uploads_size_sha_verified": true,
+  "rows": 2411408,
+  "non_null_bot": 0,
+  "days": [
+    {
+      "day": "2026-10-12",
+      "rows": 323599
+    },
+    {
+      "day": "2026-10-13",
+      "rows": 285507
+    },
+    {
+      "day": "2026-10-14",
+      "rows": 339012
+    },
+    {
+      "day": "2026-10-15",
+      "rows": 348196
+    },
+    {
+      "day": "2026-10-16",
+      "rows": 276471
+    },
+    {
+      "day": "2026-10-17",
+      "rows": 321126
+    },
+    {
+      "day": "2026-10-18",
+      "rows": 256559
+    },
+    {
+      "day": "2026-10-19",
+      "rows": 260938
+    }
+  ],
+  "schema": [
+    {
+      "field": "event_key",
+      "type": "VARCHAR"
+    },
+    {
+      "field": "event_time",
+      "type": "TIMESTAMP WITH TIME ZONE"
+    },
+    {
+      "field": "received_at",
+      "type": "TIMESTAMP WITH TIME ZONE"
+    },
+    {
+      "field": "source",
+      "type": "VARCHAR"
+    },
+    {
+      "field": "wiki",
+      "type": "VARCHAR"
+    },
+    {
+      "field": "type",
+      "type": "VARCHAR"
+    },
+    {
+      "field": "title",
+      "type": "VARCHAR"
+    },
+    {
+      "field": "namespace",
+      "type": "BIGINT"
+    },
+    {
+      "field": "user",
+      "type": "VARCHAR"
+    },
+    {
+      "field": "minor",
+      "type": "BOOLEAN"
+    },
+    {
+      "field": "timestamp",
+      "type": "BIGINT"
+    },
+    {
+      "field": "length",
+      "type": "STRUCT(\"old\" BIGINT, \"new\" BIGINT)"
+    },
+    {
+      "field": "meta",
+      "type": "STRUCT(id VARCHAR, dt TIMESTAMP WITH TIME ZONE, \"domain\" VARCHAR, stream VARCHAR)"
+    },
+    {
+      "field": "bot",
+      "type": "BOOLEAN"
+    }
+  ],
+  "direct_metadata_query_passed": true,
+  "note": "Direct Iceberg metadata read; this is not a local REST catalog/Spark deployment",
+  "data_file_codecs": [
+    {
+      "file": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=2026-10-19/00000-183-f71c55f0-9ed1-45b8-b266-6c357fa4c8ab-0-00001.parquet",
+      "compression": "GZIP"
+    },
+    {
+      "file": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20738/01a22f4d-17f3-767f-a8b8-56b946fe176a.parquet",
+      "compression": "SNAPPY"
+    },
+    {
+      "file": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20739/01a22f4d-2db6-76c4-9dad-3a3a0157e765.parquet",
+      "compression": "SNAPPY"
+    },
+    {
+      "file": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20740/01a22f4d-4001-77d6-8dfb-5e052bd81bb6.parquet",
+      "compression": "SNAPPY"
+    },
+    {
+      "file": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20741/01a22f4d-53f9-744f-95da-4f79f1f07231.parquet",
+      "compression": "SNAPPY"
+    },
+    {
+      "file": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20742/01a22f4d-65f6-73f2-a5fb-9ba8d295f38e.parquet",
+      "compression": "SNAPPY"
+    },
+    {
+      "file": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20743/01a22f4d-785f-7150-ad88-eabbe14e7fc2.parquet",
+      "compression": "SNAPPY"
+    },
+    {
+      "file": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20744/01a22f4d-88ec-7f03-9a73-70460b50391c.parquet",
+      "compression": "SNAPPY"
+    }
+  ]
+}

@@ -1,0 +1,471 @@
+{
+  "before_partitions": [
+    {
+      "partition": {
+        "day_event_time_2": "2026-10-12"
+      },
+      "data_files": 1,
+      "mean_bytes": 36554046.0,
+      "rows": 323599
+    },
+    {
+      "partition": {
+        "day_event_time_2": "2026-10-13"
+      },
+      "data_files": 1,
+      "mean_bytes": 32595965.0,
+      "rows": 285507
+    },
+    {
+      "partition": {
+        "day_event_time_2": "2026-10-14"
+      },
+      "data_files": 1,
+      "mean_bytes": 38012431.0,
+      "rows": 339012
+    },
+    {
+      "partition": {
+        "day_event_time_2": "2026-10-15"
+      },
+      "data_files": 1,
+      "mean_bytes": 39036764.0,
+      "rows": 348196
+    },
+    {
+      "partition": {
+        "day_event_time_2": "2026-10-16"
+      },
+      "data_files": 1,
+      "mean_bytes": 31450509.0,
+      "rows": 276471
+    },
+    {
+      "partition": {
+        "day_event_time_2": "2026-10-17"
+      },
+      "data_files": 1,
+      "mean_bytes": 35888317.0,
+      "rows": 321126
+    },
+    {
+      "partition": {
+        "day_event_time_2": "2026-10-18"
+      },
+      "data_files": 1,
+      "mean_bytes": 29371280.0,
+      "rows": 256559
+    },
+    {
+      "partition": {
+        "day_event_time_2": "2026-10-19"
+      },
+      "data_files": 25,
+      "mean_bytes": 1276398.0,
+      "rows": 274858
+    }
+  ],
+  "after_partitions": [
+    {
+      "partition": {
+        "day_event_time_2": "2026-10-12"
+      },
+      "data_files": 1,
+      "mean_bytes": 36554046.0,
+      "rows": 323599
+    },
+    {
+      "partition": {
+        "day_event_time_2": "2026-10-13"
+      },
+      "data_files": 1,
+      "mean_bytes": 32595965.0,
+      "rows": 285507
+    },
+    {
+      "partition": {
+        "day_event_time_2": "2026-10-14"
+      },
+      "data_files": 1,
+      "mean_bytes": 38012431.0,
+      "rows": 339012
+    },
+    {
+      "partition": {
+        "day_event_time_2": "2026-10-15"
+      },
+      "data_files": 1,
+      "mean_bytes": 39036764.0,
+      "rows": 348196
+    },
+    {
+      "partition": {
+        "day_event_time_2": "2026-10-16"
+      },
+      "data_files": 1,
+      "mean_bytes": 31450509.0,
+      "rows": 276471
+    },
+    {
+      "partition": {
+        "day_event_time_2": "2026-10-17"
+      },
+      "data_files": 1,
+      "mean_bytes": 35888317.0,
+      "rows": 321126
+    },
+    {
+      "partition": {
+        "day_event_time_2": "2026-10-18"
+      },
+      "data_files": 1,
+      "mean_bytes": 29371280.0,
+      "rows": 256559
+    },
+    {
+      "partition": {
+        "day_event_time_2": "2026-10-19"
+      },
+      "data_files": 1,
+      "mean_bytes": 18316890.0,
+      "rows": 260938
+    }
+  ],
+  "before_files": [
+    {
+      "file_path": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20738/01a22f4d-17f3-767f-a8b8-56b946fe176a.parquet",
+      "file_size_in_bytes": 36554046,
+      "record_count": 323599,
+      "partition": {
+        "day_event_time_2": "2026-10-12"
+      }
+    },
+    {
+      "file_path": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20739/01a22f4d-2db6-76c4-9dad-3a3a0157e765.parquet",
+      "file_size_in_bytes": 32595965,
+      "record_count": 285507,
+      "partition": {
+        "day_event_time_2": "2026-10-13"
+      }
+    },
+    {
+      "file_path": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20740/01a22f4d-4001-77d6-8dfb-5e052bd81bb6.parquet",
+      "file_size_in_bytes": 38012431,
+      "record_count": 339012,
+      "partition": {
+        "day_event_time_2": "2026-10-14"
+      }
+    },
+    {
+      "file_path": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20741/01a22f4d-53f9-744f-95da-4f79f1f07231.parquet",
+      "file_size_in_bytes": 39036764,
+      "record_count": 348196,
+      "partition": {
+        "day_event_time_2": "2026-10-15"
+      }
+    },
+    {
+      "file_path": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20742/01a22f4d-65f6-73f2-a5fb-9ba8d295f38e.parquet",
+      "file_size_in_bytes": 31450509,
+      "record_count": 276471,
+      "partition": {
+        "day_event_time_2": "2026-10-16"
+      }
+    },
+    {
+      "file_path": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20743/01a22f4d-785f-7150-ad88-eabbe14e7fc2.parquet",
+      "file_size_in_bytes": 35888317,
+      "record_count": 321126,
+      "partition": {
+        "day_event_time_2": "2026-10-17"
+      }
+    },
+    {
+      "file_path": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20744/01a22f4d-88ec-7f03-9a73-70460b50391c.parquet",
+      "file_size_in_bytes": 29371280,
+      "record_count": 256559,
+      "partition": {
+        "day_event_time_2": "2026-10-18"
+      }
+    },
+    {
+      "file_path": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20745/01a22f4d-9058-75d3-b851-9bd6756dd5ee.parquet",
+      "file_size_in_bytes": 1277133,
+      "record_count": 10977,
+      "partition": {
+        "day_event_time_2": "2026-10-19"
+      }
+    },
+    {
+      "file_path": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20745/01a22f4d-942f-7bfe-a016-6176f598d034.parquet",
+      "file_size_in_bytes": 1139706,
+      "record_count": 9721,
+      "partition": {
+        "day_event_time_2": "2026-10-19"
+      }
+    },
+    {
+      "file_path": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20745/01a22f4d-9836-76c6-8c7a-7129810df474.parquet",
+      "file_size_in_bytes": 1199446,
+      "record_count": 10235,
+      "partition": {
+        "day_event_time_2": "2026-10-19"
+      }
+    },
+    {
+      "file_path": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20745/01a22f4d-9c6d-778e-aa39-e91706ed516e.parquet",
+      "file_size_in_bytes": 1086799,
+      "record_count": 9276,
+      "partition": {
+        "day_event_time_2": "2026-10-19"
+      }
+    },
+    {
+      "file_path": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20745/01a22f4d-a273-78a0-a18d-737ca305910f.parquet",
+      "file_size_in_bytes": 1005188,
+      "record_count": 8560,
+      "partition": {
+        "day_event_time_2": "2026-10-19"
+      }
+    },
+    {
+      "file_path": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20745/01a22f4d-a7e0-704c-85c0-9611e33863d9.parquet",
+      "file_size_in_bytes": 865037,
+      "record_count": 7316,
+      "partition": {
+        "day_event_time_2": "2026-10-19"
+      }
+    },
+    {
+      "file_path": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20745/01a22f4d-ac87-7276-8a29-6fd904c760b6.parquet",
+      "file_size_in_bytes": 1019757,
+      "record_count": 8828,
+      "partition": {
+        "day_event_time_2": "2026-10-19"
+      }
+    },
+    {
+      "file_path": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20745/01a22f4d-b263-79af-b2bf-5364c898df54.parquet",
+      "file_size_in_bytes": 1004320,
+      "record_count": 8510,
+      "partition": {
+        "day_event_time_2": "2026-10-19"
+      }
+    },
+    {
+      "file_path": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20745/01a22f4d-b64b-786b-ae96-a3a82b9c3b36.parquet",
+      "file_size_in_bytes": 847260,
+      "record_count": 7166,
+      "partition": {
+        "day_event_time_2": "2026-10-19"
+      }
+    },
+    {
+      "file_path": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20745/01a22f4d-ba47-7b13-b960-8fd0dd506b7e.parquet",
+      "file_size_in_bytes": 854667,
+      "record_count": 7072,
+      "partition": {
+        "day_event_time_2": "2026-10-19"
+      }
+    },
+    {
+      "file_path": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20745/01a22f4d-be6e-7609-8138-83725c00460a.parquet",
+      "file_size_in_bytes": 1395181,
+      "record_count": 12411,
+      "partition": {
+        "day_event_time_2": "2026-10-19"
+      }
+    },
+    {
+      "file_path": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20745/01a22f4d-c31e-7b27-bbbc-b947e14eea71.parquet",
+      "file_size_in_bytes": 1153744,
+      "record_count": 9980,
+      "partition": {
+        "day_event_time_2": "2026-10-19"
+      }
+    },
+    {
+      "file_path": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20745/01a22f4d-c733-7be8-a8a6-fab6b23f993b.parquet",
+      "file_size_in_bytes": 1215171,
+      "record_count": 10638,
+      "partition": {
+        "day_event_time_2": "2026-10-19"
+      }
+    },
+    {
+      "file_path": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20745/01a22f4d-cc38-71b6-a7a2-c4431e048ad6.parquet",
+      "file_size_in_bytes": 1170017,
+      "record_count": 9935,
+      "partition": {
+        "day_event_time_2": "2026-10-19"
+      }
+    },
+    {
+      "file_path": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20745/01a22f4d-d087-742e-94bd-c20cea06dc26.parquet",
+      "file_size_in_bytes": 1329884,
+      "record_count": 11239,
+      "partition": {
+        "day_event_time_2": "2026-10-19"
+      }
+    },
+    {
+      "file_path": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20745/01a22f4d-d483-78e7-b021-1bf203c498e0.parquet",
+      "file_size_in_bytes": 1323082,
+      "record_count": 11189,
+      "partition": {
+        "day_event_time_2": "2026-10-19"
+      }
+    },
+    {
+      "file_path": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20745/01a22f4d-d8be-7b52-b0f6-876d5264e2ef.parquet",
+      "file_size_in_bytes": 1564420,
+      "record_count": 13387,
+      "partition": {
+        "day_event_time_2": "2026-10-19"
+      }
+    },
+    {
+      "file_path": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20745/01a22f4d-dd7b-707f-9701-445b6d4702b1.parquet",
+      "file_size_in_bytes": 1447267,
+      "record_count": 12298,
+      "partition": {
+        "day_event_time_2": "2026-10-19"
+      }
+    },
+    {
+      "file_path": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20745/01a22f4d-e1c4-7224-8692-d9ed6c487f61.parquet",
+      "file_size_in_bytes": 1815837,
+      "record_count": 16062,
+      "partition": {
+        "day_event_time_2": "2026-10-19"
+      }
+    },
+    {
+      "file_path": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20745/01a22f4d-e630-7741-b0ae-6f45e669fab9.parquet",
+      "file_size_in_bytes": 1826819,
+      "record_count": 15900,
+      "partition": {
+        "day_event_time_2": "2026-10-19"
+      }
+    },
+    {
+      "file_path": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20745/01a22f4d-ec72-7c54-b2c6-da0761c519e3.parquet",
+      "file_size_in_bytes": 1389332,
+      "record_count": 11871,
+      "partition": {
+        "day_event_time_2": "2026-10-19"
+      }
+    },
+    {
+      "file_path": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20745/01a22f4d-f0a6-72ba-b96d-7a1cd53e5cf9.parquet",
+      "file_size_in_bytes": 1321514,
+      "record_count": 11364,
+      "partition": {
+        "day_event_time_2": "2026-10-19"
+      }
+    },
+    {
+      "file_path": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20745/01a22f4d-f4d3-753e-9c84-8692a6fe8dd0.parquet",
+      "file_size_in_bytes": 1508387,
+      "record_count": 13083,
+      "partition": {
+        "day_event_time_2": "2026-10-19"
+      }
+    },
+    {
+      "file_path": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20745/01a22f4d-f926-7e09-80c1-06d08008bfce.parquet",
+      "file_size_in_bytes": 1574991,
+      "record_count": 13920,
+      "partition": {
+        "day_event_time_2": "2026-10-19"
+      }
+    },
+    {
+      "file_path": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20745/01a22f4e-0822-766e-ae40-87d6c1b1179e.parquet",
+      "file_size_in_bytes": 1574991,
+      "record_count": 13920,
+      "partition": {
+        "day_event_time_2": "2026-10-19"
+      }
+    }
+  ],
+  "after_files": [
+    {
+      "file_path": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=2026-10-19/00000-183-f71c55f0-9ed1-45b8-b266-6c357fa4c8ab-0-00001.parquet",
+      "file_size_in_bytes": 18316890,
+      "record_count": 260938,
+      "partition": {
+        "day_event_time_2": "2026-10-19"
+      }
+    },
+    {
+      "file_path": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20738/01a22f4d-17f3-767f-a8b8-56b946fe176a.parquet",
+      "file_size_in_bytes": 36554046,
+      "record_count": 323599,
+      "partition": {
+        "day_event_time_2": "2026-10-12"
+      }
+    },
+    {
+      "file_path": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20739/01a22f4d-2db6-76c4-9dad-3a3a0157e765.parquet",
+      "file_size_in_bytes": 32595965,
+      "record_count": 285507,
+      "partition": {
+        "day_event_time_2": "2026-10-13"
+      }
+    },
+    {
+      "file_path": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20740/01a22f4d-4001-77d6-8dfb-5e052bd81bb6.parquet",
+      "file_size_in_bytes": 38012431,
+      "record_count": 339012,
+      "partition": {
+        "day_event_time_2": "2026-10-14"
+      }
+    },
+    {
+      "file_path": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20741/01a22f4d-53f9-744f-95da-4f79f1f07231.parquet",
+      "file_size_in_bytes": 39036764,
+      "record_count": 348196,
+      "partition": {
+        "day_event_time_2": "2026-10-15"
+      }
+    },
+    {
+      "file_path": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20742/01a22f4d-65f6-73f2-a5fb-9ba8d295f38e.parquet",
+      "file_size_in_bytes": 31450509,
+      "record_count": 276471,
+      "partition": {
+        "day_event_time_2": "2026-10-16"
+      }
+    },
+    {
+      "file_path": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20743/01a22f4d-785f-7150-ad88-eabbe14e7fc2.parquet",
+      "file_size_in_bytes": 35888317,
+      "record_count": 321126,
+      "partition": {
+        "day_event_time_2": "2026-10-17"
+      }
+    },
+    {
+      "file_path": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/data/day_event_time_2=20744/01a22f4d-88ec-7f03-9a73-70460b50391c.parquet",
+      "file_size_in_bytes": 29371280,
+      "record_count": 256559,
+      "partition": {
+        "day_event_time_2": "2026-10-18"
+      }
+    }
+  ],
+  "changed_partitions": [
+    "2026-10-19"
+  ],
+  "procedure": [
+    {
+      "rewritten_data_files_count": 25,
+      "added_data_files_count": 1,
+      "rewritten_bytes_count": 31909950,
+      "failed_data_files_count": 0,
+      "removed_delete_files_count": 0
+    }
+  ],
+  "row_count": 2411408
+}

@@ -1,0 +1,1 @@
+SELECT metadata_location FROM iceberg_load_table_response(lake.clean.events);

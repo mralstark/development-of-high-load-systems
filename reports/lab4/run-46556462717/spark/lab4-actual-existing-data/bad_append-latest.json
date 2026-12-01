@@ -1,0 +1,4 @@
+{
+  "sql": "INSERT INTO lake.clean.events\n(event_key,event_time,received_at,source,wiki,type,title,namespace,`user`,minor,`timestamp`,`length`,meta)\nSELECT event_key,event_time,received_at,source,wiki,type,title,namespace,`user`,minor,`timestamp`,`length`,meta\nFROM lake.clean.events\nWHERE event_time >= TIMESTAMP '2026-10-19 00:00:00' AND event_time < TIMESTAMP '2026-10-20 00:00:00'",
+  "rows": []
+}

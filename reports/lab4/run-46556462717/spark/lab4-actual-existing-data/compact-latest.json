@@ -1,0 +1,12 @@
+{
+  "sql": "CALL lake.system.rewrite_data_files(table => 'clean.events')",
+  "rows": [
+    {
+      "rewritten_data_files_count": 25,
+      "added_data_files_count": 1,
+      "rewritten_bytes_count": 31909950,
+      "failed_data_files_count": 0,
+      "removed_delete_files_count": 0
+    }
+  ]
+}

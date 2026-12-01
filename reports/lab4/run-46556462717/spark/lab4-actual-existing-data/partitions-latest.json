@@ -1,0 +1,69 @@
+{
+  "sql": "SELECT partition, count(*) AS data_files, avg(file_size_in_bytes) AS mean_bytes,\n       sum(record_count) AS rows\nFROM lake.clean.events.files WHERE content = 0 GROUP BY partition ORDER BY partition",
+  "rows": [
+    {
+      "partition": {
+        "day_event_time_2": "2026-10-12"
+      },
+      "data_files": 1,
+      "mean_bytes": 36554046.0,
+      "rows": 323599
+    },
+    {
+      "partition": {
+        "day_event_time_2": "2026-10-13"
+      },
+      "data_files": 1,
+      "mean_bytes": 32595965.0,
+      "rows": 285507
+    },
+    {
+      "partition": {
+        "day_event_time_2": "2026-10-14"
+      },
+      "data_files": 1,
+      "mean_bytes": 38012431.0,
+      "rows": 339012
+    },
+    {
+      "partition": {
+        "day_event_time_2": "2026-10-15"
+      },
+      "data_files": 1,
+      "mean_bytes": 39036764.0,
+      "rows": 348196
+    },
+    {
+      "partition": {
+        "day_event_time_2": "2026-10-16"
+      },
+      "data_files": 1,
+      "mean_bytes": 31450509.0,
+      "rows": 276471
+    },
+    {
+      "partition": {
+        "day_event_time_2": "2026-10-17"
+      },
+      "data_files": 1,
+      "mean_bytes": 35888317.0,
+      "rows": 321126
+    },
+    {
+      "partition": {
+        "day_event_time_2": "2026-10-18"
+      },
+      "data_files": 1,
+      "mean_bytes": 29371280.0,
+      "rows": 256559
+    },
+    {
+      "partition": {
+        "day_event_time_2": "2026-10-19"
+      },
+      "data_files": 1,
+      "mean_bytes": 18316890.0,
+      "rows": 260938
+    }
+  ]
+}

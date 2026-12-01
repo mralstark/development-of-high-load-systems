@@ -1,0 +1,45 @@
+┌─────────┐
+│ Success │
+│ boolean │
+├─────────┤
+│ true    │
+└─────────┘
+┌─────────┐
+│ Success │
+│ boolean │
+├─────────┤
+│ true    │
+└─────────┘
+[{"sequence_number":"5","snapshot_id":"7144800478692001262","timestamp_ms":"2026-12-01 01:52:11.782","manifest_list":"s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/metadata/snap-7144800478692001262-aa56b38f-e692-4cfa-b81a-bd4c98965125.avro","operation":"append"},
+{"sequence_number":"21","snapshot_id":"8870795844726968026","timestamp_ms":"2026-12-01 01:52:37.457","manifest_list":"s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/metadata/snap-8870795844726968026-6b9ed052-9966-4dcc-9be9-a2130a6be2a7.avro","operation":"append"},
+{"sequence_number":"3","snapshot_id":"4338050187510434035","timestamp_ms":"2026-12-01 01:52:02.202","manifest_list":"s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/metadata/snap-4338050187510434035-bcd2c421-1b0e-4dba-b277-2d69c6418fd1.avro","operation":"append"},
+{"sequence_number":"20","snapshot_id":"2326593235273794618","timestamp_ms":"2026-12-01 01:52:36.175","manifest_list":"s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/metadata/snap-2326593235273794618-d76920fb-a4b1-44d4-932d-637deea67ad5.avro","operation":"append"},
+{"sequence_number":"18","snapshot_id":"5203086264657202421","timestamp_ms":"2026-12-01 01:52:33.932","manifest_list":"s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/metadata/snap-5203086264657202421-68ff3c22-d0fb-4085-b57e-4ad0b197d3cd.avro","operation":"append"},
+{"sequence_number":"12","snapshot_id":"7046068807549013602","timestamp_ms":"2026-12-01 01:52:26.762","manifest_list":"s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/metadata/snap-7046068807549013602-aa1a6b86-4f94-41f7-a16c-25b45346ad92.avro","operation":"append"},
+{"sequence_number":"16","snapshot_id":"5610777380695458060","timestamp_ms":"2026-12-01 01:52:31.838","manifest_list":"s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/metadata/snap-5610777380695458060-28ae0b54-96ea-4394-ae61-79251d389533.avro","operation":"append"},
+{"sequence_number":"2","snapshot_id":"6495028938445115116","timestamp_ms":"2026-12-01 01:51:57.4","manifest_list":"s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/metadata/snap-6495028938445115116-967978ff-8740-4320-989d-3b0e7786a11d.avro","operation":"append"},
+{"sequence_number":"6","snapshot_id":"2623428637147089360","timestamp_ms":"2026-12-01 01:52:16.556","manifest_list":"s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/metadata/snap-2623428637147089360-df610904-97aa-411b-b697-4a6054d98773.avro","operation":"append"},
+{"sequence_number":"8","snapshot_id":"8057534047864114270","timestamp_ms":"2026-12-01 01:52:22.133","manifest_list":"s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/metadata/snap-8057534047864114270-72343547-b421-4831-942e-7124bf70256f.avro","operation":"append"},
+{"sequence_number":"13","snapshot_id":"3399489619493078556","timestamp_ms":"2026-12-01 01:52:28.149","manifest_list":"s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/metadata/snap-3399489619493078556-2991c0e8-a305-4ec6-9c01-9a15d3871adc.avro","operation":"append"},
+{"sequence_number":"24","snapshot_id":"4297949872011036507","timestamp_ms":"2026-12-01 01:52:40.671","manifest_list":"s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/metadata/snap-4297949872011036507-7440160b-7af5-45d4-a789-65f248853d85.avro","operation":"append"},
+{"sequence_number":"33","snapshot_id":"23860555237180570","timestamp_ms":"2026-12-01 01:52:52.808","manifest_list":"s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/metadata/snap-23860555237180570-d34e59c0-e04f-4b16-9b59-5ce607d48fa6.avro","operation":"append"},
+{"sequence_number":"30","snapshot_id":"5756165620694073890","timestamp_ms":"2026-12-01 01:52:47.859","manifest_list":"s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/metadata/snap-5756165620694073890-1745a151-e963-4f7b-b135-a7efa2da8f46.avro","operation":"append"},
+{"sequence_number":"26","snapshot_id":"7117337011289082234","timestamp_ms":"2026-12-01 01:52:42.986","manifest_list":"s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/metadata/snap-7117337011289082234-0e37549a-3a33-4e50-8cb9-b7dc8e12a5f6.avro","operation":"append"},
+{"sequence_number":"10","snapshot_id":"3131762255447148560","timestamp_ms":"2026-12-01 01:52:24.146","manifest_list":"s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/metadata/snap-3131762255447148560-98811531-35cd-4aff-9a5d-d02d6a509d82.avro","operation":"append"},
+{"sequence_number":"7","snapshot_id":"1339070123544760269","timestamp_ms":"2026-12-01 01:52:20.709","manifest_list":"s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/metadata/snap-1339070123544760269-5b0c8e2e-de65-4176-aca4-a111ed77c545.avro","operation":"append"},
+{"sequence_number":"29","snapshot_id":"7773943150511148122","timestamp_ms":"2026-12-01 01:52:46.79","manifest_list":"s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/metadata/snap-7773943150511148122-004bcd8e-9534-4e33-87da-f79767a06013.avro","operation":"append"},
+{"sequence_number":"27","snapshot_id":"829596107392765262","timestamp_ms":"2026-12-01 01:52:44.117","manifest_list":"s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/metadata/snap-829596107392765262-a1ec7411-a71a-42e8-b960-96be04068fbc.avro","operation":"append"},
+{"sequence_number":"1","snapshot_id":"4182234348666506200","timestamp_ms":"2026-12-01 01:51:51.89","manifest_list":"s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/metadata/snap-4182234348666506200-2bcdd949-ce4f-4c34-8d95-7ddc9c27746e.avro","operation":"append"},
+{"sequence_number":"31","snapshot_id":"672419175057607786","timestamp_ms":"2026-12-01 01:52:48.968","manifest_list":"s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/metadata/snap-672419175057607786-bc193eaa-f7c0-48d2-ad7e-486ef866821d.avro","operation":"append"},
+{"sequence_number":"28","snapshot_id":"532074558859397494","timestamp_ms":"2026-12-01 01:52:45.713","manifest_list":"s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/metadata/snap-532074558859397494-45f69c46-2cc1-4af6-95eb-c4b7d28d553d.avro","operation":"append"},
+{"sequence_number":"32","snapshot_id":"9078157469512715123","timestamp_ms":"2026-12-01 01:52:52.802","manifest_list":"s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/metadata/snap-9078157469512715123-117422ad-fb7a-4854-b8f0-51085a5128b7.avro","operation":"delete"},
+{"sequence_number":"23","snapshot_id":"8606483886327091033","timestamp_ms":"2026-12-01 01:52:39.584","manifest_list":"s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/metadata/snap-8606483886327091033-0151685e-fab7-4d8c-a9ff-44328b95d666.avro","operation":"append"},
+{"sequence_number":"11","snapshot_id":"3233943322812501044","timestamp_ms":"2026-12-01 01:52:25.223","manifest_list":"s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/metadata/snap-3233943322812501044-d509b30a-4caf-417f-87d3-92d04b50cb56.avro","operation":"append"},
+{"sequence_number":"17","snapshot_id":"1699791720737819364","timestamp_ms":"2026-12-01 01:52:32.859","manifest_list":"s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/metadata/snap-1699791720737819364-9ca30d1e-e83c-4c12-bb3b-c39096aa26ce.avro","operation":"append"},
+{"sequence_number":"9","snapshot_id":"7650518625878624951","timestamp_ms":"2026-12-01 01:52:23.112","manifest_list":"s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/metadata/snap-7650518625878624951-6dd62b1e-ddf8-4421-bc7d-c45f359b7fb8.avro","operation":"append"},
+{"sequence_number":"14","snapshot_id":"5996087316589792278","timestamp_ms":"2026-12-01 01:52:29.342","manifest_list":"s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/metadata/snap-5996087316589792278-d11114ff-3ebf-4e54-bc14-51a693b12da9.avro","operation":"append"},
+{"sequence_number":"15","snapshot_id":"5059623455361746692","timestamp_ms":"2026-12-01 01:52:30.843","manifest_list":"s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/metadata/snap-5059623455361746692-c1cef9db-f65b-4fab-b787-b7c56cefc5a7.avro","operation":"append"},
+{"sequence_number":"25","snapshot_id":"6029346851985115660","timestamp_ms":"2026-12-01 01:52:41.882","manifest_list":"s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/metadata/snap-6029346851985115660-9d61ee34-c79a-41e7-aae1-9ebf3781b851.avro","operation":"append"},
+{"sequence_number":"4","snapshot_id":"855805479257460009","timestamp_ms":"2026-12-01 01:52:07.336","manifest_list":"s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/metadata/snap-855805479257460009-5a6029a4-ff19-46b4-aac2-faf23afca537.avro","operation":"append"},
+{"sequence_number":"19","snapshot_id":"8576798665534620638","timestamp_ms":"2026-12-01 01:52:35.129","manifest_list":"s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/metadata/snap-8576798665534620638-cae6032a-4b69-4960-b79e-ec27761060f6.avro","operation":"append"},
+{"sequence_number":"22","snapshot_id":"639109933254983818","timestamp_ms":"2026-12-01 01:52:38.565","manifest_list":"s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/metadata/snap-639109933254983818-79c6b0a6-bab6-4290-94a9-3bfb9487511f.avro","operation":"append"}]

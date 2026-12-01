@@ -1,0 +1,7 @@
+{
+  "url": "http://127.0.0.1:9001/buckets/lake/",
+  "status": 200,
+  "raw_visible": true,
+  "clean_visible": true,
+  "iceberg_uuid_visible": true
+}
