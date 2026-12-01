@@ -8,13 +8,14 @@ import sys
 import tarfile
 import tempfile
 import unittest
-from unittest.mock import Mock
+from unittest.mock import Mock, patch
+from urllib.error import HTTPError, URLError
 from urllib.request import Request
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "jobs"))
-from lab4_run import json_results, planned_periods, profile_stats
+from lab4_run import Runner, json_results, planned_periods, profile_stats
 from lab4_maintenance import Exercise, partition_day, partition_files, sql_sections
-from lab4_input import ReleaseRedirect, manifest_values, restore
+from lab4_input import ReleaseRedirect, download_asset, manifest_values, restore
 
 
 class LoadingTests(unittest.TestCase):
@@ -43,6 +44,30 @@ class LoadingTests(unittest.TestCase):
         self.assertEqual(actual["files_read"], 24)
         self.assertEqual(actual["http_in_bytes_from_display"], 1.25*1024**2)
         self.assertIn("rounded", actual["byte_precision"])
+
+    def test_repeat_last_hour_preserves_three_counts_and_requires_new_snapshot(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            runner = Runner(Path(temporary)/"proof")
+            before = dict(rows=200, unique_keys=200, hour_rows=10, snapshot_id=111, snapshot_count=31)
+            after = dict(before, snapshot_id=112, snapshot_count=32)
+            runner.duck = Mock(side_effect=[[before], [{"period_rows":10}], [after]])
+            result = runner.repeat_hour(dict(start="2026-10-19T23:00:00+00:00", end="2026-10-20T00:00:00+00:00",
+                                             clean_source="s3://lake/clean/events/event_date=2026-10-19/*.parquet"), "DELETE; INSERT;")
+            self.assertTrue(result["idempotent"])
+            self.assertTrue((runner.evidence/"repeat.json").exists())
+            self.assertEqual([call.args[1] for call in runner.duck.call_args_list],
+                             ["repeat-before", "repeat-load", "repeat-after"])
+
+    def test_repeat_duplicate_count_is_saved_as_failure_not_success(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            runner = Runner(Path(temporary)/"proof")
+            before = dict(rows=200, unique_keys=200, hour_rows=10, snapshot_id=111, snapshot_count=31)
+            after = dict(before, rows=210, hour_rows=20, snapshot_id=112, snapshot_count=32)
+            runner.duck = Mock(side_effect=[[before], [{"period_rows":20}], [after]])
+            with self.assertRaisesRegex(ValueError, "preserve counts"):
+                runner.repeat_hour(dict(start="2026-10-19T23:00:00+00:00", end="2026-10-20T00:00:00+00:00",
+                                        clean_source="s3://lake/clean/events/event_date=2026-10-19/*.parquet"), "DELETE; INSERT;")
+            self.assertFalse(json.loads((runner.evidence/"repeat.json").read_text())["idempotent"])
 
 
 class MaintenanceTests(unittest.TestCase):
@@ -173,6 +198,24 @@ class SavedCleanInputTests(unittest.TestCase):
                                                        "https://release-assets.githubusercontent.com/archive")
         self.assertIsNone(redirected.get_header("Authorization"))
         self.assertEqual(redirected.get_header("Accept"), "application/octet-stream")
+
+    def test_asset_download_error_reports_only_status_or_type_without_sensitive_text(self):
+        _, manifest = self.archive()
+        sensitive = "https://private.invalid/archive?token=DO-NOT-LOG"
+        for error, detail in [(HTTPError(sensitive, 404, sensitive, {}, None), "HTTP 404"),
+                              (URLError(sensitive), "URLError")]:
+            with self.subTest(detail=detail):
+                target = self.root/"downloaded.tar"
+                opener = Mock()
+                opener.open.side_effect = error
+                with patch.dict("os.environ", {"GITHUB_REPOSITORY":"owner/private", "GITHUB_TOKEN":"DO-NOT-LOG"}), \
+                     patch("lab4_input.build_opener", return_value=opener), \
+                     self.assertRaises(RuntimeError) as caught:
+                    download_asset(manifest, target)
+                self.assertIn(detail, str(caught.exception))
+                self.assertNotIn("DO-NOT-LOG", str(caught.exception))
+                self.assertNotIn("https://", str(caught.exception))
+                self.assertFalse(target.exists())
 
 
 if __name__ == "__main__":

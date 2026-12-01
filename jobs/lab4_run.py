@@ -88,6 +88,33 @@ class Runner:
         print(json.dumps(dict(step=tag, elapsed_seconds=round(time.monotonic()-started, 3))), flush=True)
         return json_results(result.stdout) if rows else result.stdout
 
+    def repeat_hour(self, period, template):
+        start, end = period["start"], period["end"]
+        counts = ("SELECT count(*) AS rows, count(DISTINCT event_key) AS unique_keys, "
+                  "count(*) FILTER (WHERE event_time >= TIMESTAMPTZ "+quote(start)+
+                  " AND event_time < TIMESTAMPTZ "+quote(end)+") AS hour_rows, "
+                  "(SELECT snapshot_id FROM iceberg_snapshots(lake.clean.events) "
+                  "ORDER BY sequence_number DESC LIMIT 1) AS snapshot_id, "
+                  "(SELECT count(*) FROM iceberg_snapshots(lake.clean.events)) AS snapshot_count "
+                  "FROM lake.clean.events;")
+        before = self.duck(counts, "repeat-before", rows=True)[0]
+        if not before["hour_rows"]:
+            raise ValueError("idempotency proof requires an existing nonempty hour")
+        prefix = (f"SET VARIABLE load_from = TIMESTAMPTZ {quote(start)};\n"
+                  f"SET VARIABLE load_to = TIMESTAMPTZ {quote(end)};\n"
+                  f"SET VARIABLE clean_glob = {quote(period['clean_source'])};\n")
+        loaded = self.duck(prefix+template, "repeat-load", rows=True)[0]
+        after = self.duck(counts, "repeat-after", rows=True)[0]
+        unchanged = all(before[key] == after[key] for key in ("rows", "unique_keys", "hour_rows"))
+        new_snapshot = before["snapshot_id"] != after["snapshot_id"] and after["snapshot_count"] > before["snapshot_count"]
+        result = dict(start=start, end=end, clean_source=period["clean_source"], before=before,
+                      repeated_load=loaded, after=after, counts_unchanged=unchanged,
+                      new_snapshot=new_snapshot, idempotent=unchanged and new_snapshot)
+        (self.evidence / "repeat.json").write_text(json.dumps(result, indent=2), encoding="utf-8")
+        if not result["idempotent"]:
+            raise ValueError("repeating the last hour did not preserve counts and publish a new snapshot")
+        return result
+
     def load(self, days, clean, reset=False):
         if reset:
             self.duck("DROP TABLE IF EXISTS lake.clean.events;", "reset-own-table")
@@ -114,12 +141,16 @@ class Runner:
                           "loaded-count", rows=True)[0]
         if check["rows"] != check["unique_keys"] or check["rows"] != sum(r["period_rows"] for r in log):
             raise ValueError("loaded row counts do not reconcile")
+        last_hour = next(period for period in reversed(log) if period["kind"] == "hour" and period["period_rows"] > 0)
+        repeat = self.repeat_hour(last_hour, template)
         location = self.duck("SELECT metadata_location FROM iceberg_load_table_response(lake.clean.events);",
                              "metadata-location", rows=True)[0]["metadata_location"]
         self.duck(f"SELECT * FROM iceberg_snapshots({quote(location)});", "snapshots")
         self.duck(f"SELECT * FROM iceberg_metadata({quote(location)});", "data-files")
         result = dict(days=days, clean_source=clean, periods=log, table=TABLE, metadata_location=location,
-                      last_day=days[-1], row_check=check, hidden_partition="day(event_time)", schema_version=1)
+                      last_day=days[-1], row_check=check, initial_insert_periods=len(log),
+                      repeated_hour=dict(start=repeat["start"], end=repeat["end"], evidence="repeat.json"),
+                      hidden_partition="day(event_time)", schema_version=1)
         (self.evidence / "load-result.json").write_text(json.dumps(result, indent=2), encoding="utf-8")
         return result
 

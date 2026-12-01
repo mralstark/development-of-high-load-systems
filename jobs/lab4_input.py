@@ -13,6 +13,7 @@ import re
 import shutil
 import tarfile
 from urllib.parse import urlsplit
+from urllib.error import HTTPError
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 
@@ -65,10 +66,13 @@ def download_asset(manifest, target):
         try:
             with build_opener(ReleaseRedirect()).open(request, timeout=120) as source:
                 shutil.copyfileobj(source, output, length=1024*1024)
-        except Exception:
+        except Exception as error:
             output.close()
             target.unlink()
-            raise RuntimeError("could not download the private saved-clean release asset") from None
+            # HTTPError/URLError strings can contain signed redirect URLs.
+            # Keep only a numeric status or the exception type, never its text.
+            detail = "HTTP "+str(error.code) if isinstance(error, HTTPError) else type(error).__name__
+            raise RuntimeError("could not download the private saved-clean release asset ("+detail+")") from None
 
 
 def archive_members(archive, manifest):

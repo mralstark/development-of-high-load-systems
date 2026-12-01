@@ -38,13 +38,24 @@ DuckDB подключается через частный `data/duckdb/init.sql`
 ```sql
 CREATE SCHEMA IF NOT EXISTS lake.clean;
 CREATE TABLE lake.clean.events (
-    -- Полный список колонок находится в jobs/lab4_create.sql.
     event_key VARCHAR NOT NULL,
-    event_time TIMESTAMPTZ NOT NULL
-) PARTITIONED BY (day(event_time));
+    event_time TIMESTAMPTZ NOT NULL,
+    received_at TIMESTAMPTZ NOT NULL,
+    source VARCHAR NOT NULL,
+    wiki VARCHAR NOT NULL,
+    type VARCHAR NOT NULL,
+    title VARCHAR,
+    namespace BIGINT,
+    "user" VARCHAR,
+    minor BOOLEAN,
+    "timestamp" BIGINT,
+    "length" STRUCT(old BIGINT, new BIGINT),
+    meta STRUCT(id VARCHAR, dt TIMESTAMPTZ, domain VARCHAR, stream VARCHAR) NOT NULL
+) PARTITIONED BY (day(event_time))
+WITH ('format-version' = '2', 'write.delete.mode' = 'merge-on-read',
+      'write.update.mode' = 'merge-on-read');
 ```
 
-Это сокращённое объяснение, полный файл содержит все поля события.
 Отдельной колонки `event_date` в таблице нет. Iceberg вычисляет партицию из
 `event_time`, а запрос задаёт условие по самому времени события. Это скрытое
 партиционирование из лекции 04, с. 17; папка `event_date=D` используется только
@@ -64,6 +75,9 @@ WHERE event_time >= getvariable('load_from')
 Удаление и вставка находятся в транзакции. Повтор периода должен заменять его
 строки, а не добавлять второй экземпляр. После каждой загрузки сохраняются
 реальные ID и число снимков, число строк периода и число различных ключей.
+После первоначальной загрузки программа действительно повторяет последний
+непустой час. В `repeat.json` проверяются неизменность общего числа строк,
+числа уникальных ключей и числа строк часа, а также появление нового снимка.
 
 `jobs/lab4_run.py` загружает предыдущие дни суточными порциями, последний день —
 24 часовыми порциями. Это моделирование поступления уже сохранённых файлов,
@@ -150,6 +164,10 @@ CALL lake.system.rewrite_data_files(table => 'clean.events');
 партиция, число строк должно остаться прежним. По лекции 04, с. 24, стандартный
 bin-pack выбирает группы как минимум из пяти файлов; цель размера файла сама
 по себе не заставляет переписывать каждую партицию из одного файла.
+Повтор последнего часа может оставить дополнительный файл данных и positional
+delete. Поэтому число файлов перед компакцией берётся из фактических метаданных,
+а не объявляется равным 24. Журнал различает 31 первоначальный период для восьми
+дней и отдельный повтор часа.
 
 Компакция создаёт новый снимок. Старые файлы пока нужны прошлым снимкам.
 Следующий опыт оставляет текущий снимок:
@@ -186,7 +204,8 @@ SELECT count(*) AS rows, count(bot) AS non_null_bot FROM lake.clean.events;
 1. `conf/spark/spark-defaults.conf` и DDL: один каталог для двух движков,
    `day(event_time)`, отсутствие физической колонки `event_date` в таблице.
 2. `load-result.json`: суточные периоды истории, 24 часа последнего дня,
-   меняющиеся снимки, совпадение числа строк и уникальных ключей.
+   меняющиеся снимки, совпадение числа строк и уникальных ключей;
+   `repeat.json` — реальная проверка повторной загрузки часа.
 3. Два плана и `pruning-result.json`: фактические файлы и HTTP-байты,
    одинаковая форма запроса и выбранный день ЛР2.
 4. `error-rollback-result.json`: число строк до ошибки, после добавления,
