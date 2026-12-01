@@ -104,13 +104,12 @@ class Runner:
 
     def repeat_hour(self, period, template):
         start, end = period["start"], period["end"]
-        counts = ("SELECT count(*) AS rows, count(DISTINCT event_key) AS unique_keys, "
+        counts = ("WITH snapshot_info AS (SELECT arg_max(snapshot_id, sequence_number) AS snapshot_id, "
+                  "count(*) AS snapshot_count FROM iceberg_snapshots(lake.clean.events)), "
+                  "row_counts AS (SELECT count(*) AS rows, count(DISTINCT event_key) AS unique_keys, "
                   "count(*) FILTER (WHERE event_time >= TIMESTAMPTZ "+quote(start)+
-                  " AND event_time < TIMESTAMPTZ "+quote(end)+") AS hour_rows, "
-                  "(SELECT snapshot_id FROM iceberg_snapshots(lake.clean.events) "
-                  "ORDER BY sequence_number DESC LIMIT 1) AS snapshot_id, "
-                  "(SELECT count(*) FROM iceberg_snapshots(lake.clean.events)) AS snapshot_count "
-                  "FROM lake.clean.events;")
+                  " AND event_time < TIMESTAMPTZ "+quote(end)+") AS hour_rows "
+                  "FROM lake.clean.events) SELECT * FROM row_counts CROSS JOIN snapshot_info;")
         before = self.duck(counts, "repeat-before", rows=True)[0]
         if not before["hour_rows"]:
             raise ValueError("idempotency proof requires an existing nonempty hour")

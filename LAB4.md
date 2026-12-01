@@ -28,6 +28,23 @@ DuckDB подключается через частный `data/duckdb/init.sql`
 
 ## Создание и загрузка
 
+На доступном Linux-стенде сначала проверь `.env`: `ENGINE=duckdb`,
+`S3=seaweedfs`, а `COMPOSE_FILE` содержит базовый файл и эти две оси.
+Для работы на прежних данных запускаются только нужные роли:
+
+```sh
+docker compose build duckdb spark
+docker compose --profile lab4 up -d s3 s3-init catalog-db catalog-init catalog catalog-bootstrap
+docker compose wait s3-init catalog-bootstrap
+python3 jobs/lab4_init.py
+```
+
+Последняя команда читает локальный `.env` и создаёт частный
+`data/duckdb/init.sql` с правами 0600, не подключаясь к сервисам.
+Адреса в этом файле — контейнерные имена `s3` и `catalog`, как в методичке.
+После изменения настроек явное обновление — `python3 jobs/lab4_init.py --force`.
+Файл с ключами не публикуется. Исходный collector здесь не запускается.
+
 `jobs/lab4_create.sql` создаёт V1 таблицы по типизированной схеме ЛР2.
 `event_key` — строка; `event_time` и `received_at` — UTC timestamp; размеры и
 метаданные остаются вложенными структурами. Поле `bot` пока отсутствует,
