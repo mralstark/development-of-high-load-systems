@@ -20,6 +20,10 @@ if test "$mode" = actual-existing-data; then
 import sys
 sys.path.insert(0,'jobs')
 from lab4_input import archive_members, digest_file, manifest_values
+# These imports must succeed before the costly Docker build, not only on upload.
+from lab3_common import load_s3_environment
+from lake import s3_client
+import boto3
 manifest=manifest_values('reports/lab4-input.json')
 if digest_file(sys.argv[1]) != manifest['sha256']:
     raise ValueError('saved-clean archive SHA-256 differs from its manifest')
@@ -32,7 +36,8 @@ python3 - <<'PY'
 from pathlib import Path
 path=Path('.env')
 text=path.read_text()
-values={'ENGINE':'duckdb','S3':'seaweedfs','COMPOSE_FILE':'compose.yaml:compose.s3-seaweedfs.yaml:compose.engine-duckdb.yaml'}
+values={'VARIANT':'25','SOURCE':'wiki','SOURCE_FILTER':'enwiki','SERDE':'avro',
+        'ENGINE':'duckdb','S3':'seaweedfs','COMPOSE_FILE':'compose.yaml:compose.s3-seaweedfs.yaml:compose.engine-duckdb.yaml'}
 lines=text.splitlines()
 for key,value in values.items():
     lines=[line for line in lines if not line.startswith(key+'=')]
@@ -40,7 +45,7 @@ for key,value in values.items():
 path.write_text('\n'.join(lines)+'\n')
 path.chmod(0o600)
 PY
-cleanup() { docker compose down --remove-orphans; }
+cleanup() { docker compose --profile lab4 --profile tools down --remove-orphans; }
 trap cleanup EXIT HUP INT TERM
 docker compose build duckdb spark
 docker compose run --rm stand-init

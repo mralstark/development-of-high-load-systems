@@ -5,6 +5,9 @@ on:
     paths:
       - .github/workflows/lab4-integration.yml
       - jobs/lab4*
+      - jobs/lab3_common.py
+      - collector/src/lake.py
+      - requirements-labs.txt
       - jobs/iceberg_load.sql
       - jobs/maintenance.sql
       - conf/spark/spark-defaults.conf
