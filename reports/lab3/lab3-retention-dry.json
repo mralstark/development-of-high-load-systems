@@ -1,0 +1,46 @@
+{
+  "bucket": "lake",
+  "layer": "clean.events",
+  "prefix": "clean/events/",
+  "dry_run": true,
+  "as_of": "2026-10-20",
+  "retention_days": 2,
+  "cutoff_exclusive": "2026-10-18",
+  "rule": "delete complete day partitions with partition_date < as_of - days",
+  "selected_objects": 6,
+  "selected_bytes": 140990341,
+  "deleted_objects": 0,
+  "listing_truncated": false,
+  "objects": [
+    {
+      "key": "clean/events/event_date=2026-10-12/events.parquet",
+      "bytes": 24074725,
+      "partition_date": "2026-10-12"
+    },
+    {
+      "key": "clean/events/event_date=2026-10-13/events.parquet",
+      "bytes": 21462740,
+      "partition_date": "2026-10-13"
+    },
+    {
+      "key": "clean/events/event_date=2026-10-14/events.parquet",
+      "bytes": 25215133,
+      "partition_date": "2026-10-14"
+    },
+    {
+      "key": "clean/events/event_date=2026-10-15/events.parquet",
+      "bytes": 25714378,
+      "partition_date": "2026-10-15"
+    },
+    {
+      "key": "clean/events/event_date=2026-10-16/events.parquet",
+      "bytes": 20751698,
+      "partition_date": "2026-10-16"
+    },
+    {
+      "key": "clean/events/event_date=2026-10-17/events.parquet",
+      "bytes": 23771667,
+      "partition_date": "2026-10-17"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "day": "2026-10-12",
+  "input_files": 54,
+  "mode": "one_complete_sql_execution",
+  "memory_limit": "512MB",
+  "threads": 1,
+  "sql_sha256": "faacbb5cf4bf07d6ae73a008ba686f2ebcda318b3e8415601057af10c83bb6c4",
+  "stats": {
+    "day": "2026-10-12",
+    "input_rows": 609106,
+    "raw_partition_D_rows": 323599,
+    "event_D_rows_before_rules": 323599,
+    "invalid_D_or_unknown_time_rows": 0,
+    "valid_D_rows_before_dedup": 323599,
+    "late_stream_Dplus1_rows": 0,
+    "history_received_late_rows": 323599,
+    "clean_rows": 323599,
+    "duplicate_D_rows_removed": 0
+  },
+  "sha256": "80f9c315cadf9a6c85daf883836b3060ca120b24b32b46f89bb252c39f477b26",
+  "same_sha256_as_first": true,
+  "status": "success",
+  "elapsed_seconds": 23.563
+}

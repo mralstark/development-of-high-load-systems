@@ -1,0 +1,10 @@
+{
+  "uploaded": 366,
+  "existing": 0,
+  "verified": 0,
+  "failed": 0,
+  "mode": "upload-only",
+  "raw": "E:\\CodexLabs\\variant025\\lab2-4\\data\\raw",
+  "prefix": "raw",
+  "bucket": "lake"
+}

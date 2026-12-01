@@ -6,6 +6,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import email.utils
 import json
 import os
+from pathlib import Path
 import random
 import signal
 import sqlite3
@@ -19,6 +20,7 @@ from urllib.request import Request, urlopen
 from config import Config, UTC, iso, parse_time
 from storage import Store
 from transport import frontier, messages, since_url
+from lake import LakeUploader
 
 
 def log(level, msg, **fields):
@@ -146,6 +148,7 @@ class Collector:
         self.observation_from = iso(datetime.now(UTC))
         self.input_bytes = PayloadByteMeasurement()
         self.flush_failed = False
+        self.lake = LakeUploader.from_env(config.raw, log)
 
     def on_signal(self, signum, _frame):
         log("info", "stop_requested", signal=signum)
@@ -178,6 +181,8 @@ class Collector:
             raise
         self.current_observation.clear()
         self.observation_from = iso(datetime.now(UTC))
+        copied = self.lake.sync()
+        self.metrics.errors["lake"] += copied["failed"]
 
     def shutdown(self, store, server=None, lock=None):
         with ExitStack() as cleanup:
@@ -260,7 +265,9 @@ class Collector:
             fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         except BlockingIOError:
             raise ValueError("another record/backfill process already owns the source connection")
-        store = Store(cfg.raw, cfg.mode, cfg.checkpoint_name, cfg.max_bytes, log, out_dir=cfg.out_dir)
+        store = Store(cfg.raw, cfg.mode, cfg.checkpoint_name, cfg.max_bytes, log, out_dir=cfg.out_dir,
+                      before_delete=self.lake.before_delete if self.lake.enabled else None)
+        self.metrics.errors["lake"] += self.lake.sync()["failed"]
         self.cursor = store.cursor()
         if cfg.mode == "backfill" and store.completed():
             log("info", "history_already_complete", checkpoint=cfg.checkpoint_name)
@@ -329,7 +336,15 @@ class Collector:
 
 def main():
     try:
-        cfg = Config.from_env(sys.argv[1] if len(sys.argv) > 1 else os.environ.get("COLLECTOR_MODE", "record"))
+        mode = sys.argv[1] if len(sys.argv) > 1 else os.environ.get("COLLECTOR_MODE", "record")
+        if mode in {"--upload-only", "upload-only"}:
+            # A one-off mode for LR3: no Config, SSE, source cursor or metrics
+            # listener is started. Only already closed local raw is copied.
+            uploader = LakeUploader.from_env(Path(os.environ.get("COLLECTOR_RAW_DIR", "/data/raw")), log)
+            result = uploader.sync()
+            log("info" if not result["failed"] else "error", "upload_only_finished", **result)
+            return 1 if result["failed"] else 0
+        cfg = Config.from_env(mode)
         collector = Collector(cfg)
         signal.signal(signal.SIGTERM, collector.on_signal)
         signal.signal(signal.SIGINT, collector.on_signal)

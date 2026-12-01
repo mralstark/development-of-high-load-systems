@@ -1,0 +1,61 @@
+{
+  "source_contacts": 0,
+  "source_archive_sha256": "e804cf877994589ce47b8a8117f6a1f6cb622145930e158894b64910718ab0c8",
+  "raw_objects": 366,
+  "raw_bytes": 383035860,
+  "local_s3_raw_equal": true,
+  "clean_objects": 8,
+  "clean_bytes": 180087543,
+  "clean_rows": 2411408,
+  "clean": [
+    {
+      "key": "clean/events/event_date=2026-10-12/events.parquet",
+      "bytes": 24074725,
+      "sha256": "80f9c315cadf9a6c85daf883836b3060ca120b24b32b46f89bb252c39f477b26",
+      "rows": 323599
+    },
+    {
+      "key": "clean/events/event_date=2026-10-13/events.parquet",
+      "bytes": 21462740,
+      "sha256": "3175ce12480ef47efd4862436549f741953983a1ef9185cf48496d32f57b20e6",
+      "rows": 285507
+    },
+    {
+      "key": "clean/events/event_date=2026-10-14/events.parquet",
+      "bytes": 25215133,
+      "sha256": "a9da0d9294ed87b6a93de777a9e26302ad74a5ddb6c1b3010a269951ff48a629",
+      "rows": 339012
+    },
+    {
+      "key": "clean/events/event_date=2026-10-15/events.parquet",
+      "bytes": 25714378,
+      "sha256": "6de8b7bb868c8e1b1c4a2df4c861b4027e8b453426754ac9005a0b817471f898",
+      "rows": 348196
+    },
+    {
+      "key": "clean/events/event_date=2026-10-16/events.parquet",
+      "bytes": 20751698,
+      "sha256": "19093b94539e50bdae81116439aa0449d852b7c19930a79cb19bf3a4dcc36aec",
+      "rows": 276471
+    },
+    {
+      "key": "clean/events/event_date=2026-10-17/events.parquet",
+      "bytes": 23771667,
+      "sha256": "b7492c849548ae3c9f541debcc2a9ca093e60687ffbe30bfa59beeefacd297e9",
+      "rows": 321126
+    },
+    {
+      "key": "clean/events/event_date=2026-10-18/events.parquet",
+      "bytes": 19238771,
+      "sha256": "691f05198126a870db0fc319e8d91d56ca7f2aeda20fd8b70b4f37c858465209",
+      "rows": 256559
+    },
+    {
+      "key": "clean/events/event_date=2026-10-19/events.parquet",
+      "bytes": 19858431,
+      "sha256": "e855af09998d63b26d48639f79e50fbedd8c85f178160d0366c0a3074240cfaa",
+      "rows": 260938
+    }
+  ],
+  "archive_bytes": 180069830
+}

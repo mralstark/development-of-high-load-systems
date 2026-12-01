@@ -39,9 +39,10 @@ def digest(path: Path) -> str:
 
 
 class Store:
-    def __init__(self, raw: Path, mode: str, checkpoint: str, max_bytes: int, log, *, out_dir=None):
+    def __init__(self, raw: Path, mode: str, checkpoint: str, max_bytes: int, log, *, out_dir=None, before_delete=None):
         self.raw, self.mode, self.checkpoint = raw, mode, checkpoint
         self.max_bytes, self.log = max_bytes, log
+        self.before_delete = before_delete
         self.state = raw / "state"
         output = Path(out_dir if out_dir is not None else ("stream" if mode == "record" else "history"))
         output = (output if output.is_absolute() else raw / output).resolve()
@@ -229,6 +230,8 @@ class Store:
         for _, path, nbytes in sorted(files):
             if size <= self.max_bytes - reserve:
                 break
+            if self.before_delete is not None:
+                self.before_delete(path)
             path.unlink()
             with self.db:
                 self.db.execute("DELETE FROM files WHERE path=?", (path.relative_to(self.raw).as_posix(),))

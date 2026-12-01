@@ -1,0 +1,4447 @@
+{
+  "checked_at": "2026-12-01T01:11:03.115035+00:00",
+  "mode": "execute",
+  "bucket": "lake",
+  "raw_prefix": "raw",
+  "raw_objects": 366,
+  "raw_gzip_bytes": 383035860,
+  "days": [
+    {
+      "day": "2026-10-12",
+      "status": "cleaned",
+      "reason": null,
+      "inputs": [
+        {
+          "key": "raw/history/dt=2026-10-12/events-20261019T000447-a8d9feb78c41.jsonl.gz",
+          "bytes": 1649,
+          "layer": "history",
+          "day": "2026-10-12"
+        },
+        {
+          "key": "raw/history/dt=2026-10-12/events-20261019T000450-b58251bea4a6.jsonl.gz",
+          "bytes": 1977633,
+          "layer": "history",
+          "day": "2026-10-12"
+        },
+        {
+          "key": "raw/history/dt=2026-10-12/events-20261019T000514-a6c8baa16f5e.jsonl.gz",
+          "bytes": 1739128,
+          "layer": "history",
+          "day": "2026-10-12"
+        },
+        {
+          "key": "raw/history/dt=2026-10-12/events-20261019T000608-a0f81dcf5d36.jsonl.gz",
+          "bytes": 1790234,
+          "layer": "history",
+          "day": "2026-10-12"
+        },
+        {
+          "key": "raw/history/dt=2026-10-12/events-20261019T000625-8a6aeca21ba8.jsonl.gz",
+          "bytes": 1922610,
+          "layer": "history",
+          "day": "2026-10-12"
+        },
+        {
+          "key": "raw/history/dt=2026-10-12/events-20261019T000642-e465007f81b9.jsonl.gz",
+          "bytes": 1908527,
+          "layer": "history",
+          "day": "2026-10-12"
+        },
+        {
+          "key": "raw/history/dt=2026-10-12/events-20261019T000700-45c1c0b0128a.jsonl.gz",
+          "bytes": 1886544,
+          "layer": "history",
+          "day": "2026-10-12"
+        },
+        {
+          "key": "raw/history/dt=2026-10-12/events-20261019T000726-b38362d9c03b.jsonl.gz",
+          "bytes": 1839710,
+          "layer": "history",
+          "day": "2026-10-12"
+        },
+        {
+          "key": "raw/history/dt=2026-10-12/events-20261019T000745-1d5761d9ff40.jsonl.gz",
+          "bytes": 1768459,
+          "layer": "history",
+          "day": "2026-10-12"
+        },
+        {
+          "key": "raw/history/dt=2026-10-12/events-20261019T000804-e13dc70c50fc.jsonl.gz",
+          "bytes": 1824268,
+          "layer": "history",
+          "day": "2026-10-12"
+        },
+        {
+          "key": "raw/history/dt=2026-10-12/events-20261019T000828-9aca2ee19e84.jsonl.gz",
+          "bytes": 2003288,
+          "layer": "history",
+          "day": "2026-10-12"
+        },
+        {
+          "key": "raw/history/dt=2026-10-12/events-20261019T000858-1f4f4650717e.jsonl.gz",
+          "bytes": 1991384,
+          "layer": "history",
+          "day": "2026-10-12"
+        },
+        {
+          "key": "raw/history/dt=2026-10-12/events-20261019T000941-39a385638de8.jsonl.gz",
+          "bytes": 2004464,
+          "layer": "history",
+          "day": "2026-10-12"
+        },
+        {
+          "key": "raw/history/dt=2026-10-12/events-20261019T001022-501c6f8664a4.jsonl.gz",
+          "bytes": 1987681,
+          "layer": "history",
+          "day": "2026-10-12"
+        },
+        {
+          "key": "raw/history/dt=2026-10-12/events-20261019T001104-a386125dda73.jsonl.gz",
+          "bytes": 1749087,
+          "layer": "history",
+          "day": "2026-10-12"
+        },
+        {
+          "key": "raw/history/dt=2026-10-12/events-20261019T001127-0847e2b84ea5.jsonl.gz",
+          "bytes": 2054488,
+          "layer": "history",
+          "day": "2026-10-12"
+        },
+        {
+          "key": "raw/history/dt=2026-10-12/events-20261019T001204-9e1ca1193a06.jsonl.gz",
+          "bytes": 2149579,
+          "layer": "history",
+          "day": "2026-10-12"
+        },
+        {
+          "key": "raw/history/dt=2026-10-12/events-20261019T001242-738a28d30f0b.jsonl.gz",
+          "bytes": 831720,
+          "layer": "history",
+          "day": "2026-10-12"
+        },
+        {
+          "key": "raw/history/dt=2026-10-12/events-20261019T001258-e98c82b451c9.jsonl.gz",
+          "bytes": 2149636,
+          "layer": "history",
+          "day": "2026-10-12"
+        },
+        {
+          "key": "raw/history/dt=2026-10-12/events-20261019T001316-07712c83274b.jsonl.gz",
+          "bytes": 2240150,
+          "layer": "history",
+          "day": "2026-10-12"
+        },
+        {
+          "key": "raw/history/dt=2026-10-12/events-20261019T001341-16d2502b201a.jsonl.gz",
+          "bytes": 2203379,
+          "layer": "history",
+          "day": "2026-10-12"
+        },
+        {
+          "key": "raw/history/dt=2026-10-12/events-20261019T001409-c0faff3883d4.jsonl.gz",
+          "bytes": 2248841,
+          "layer": "history",
+          "day": "2026-10-12"
+        },
+        {
+          "key": "raw/history/dt=2026-10-12/events-20261019T001448-be77ffbf8699.jsonl.gz",
+          "bytes": 2192873,
+          "layer": "history",
+          "day": "2026-10-12"
+        },
+        {
+          "key": "raw/history/dt=2026-10-12/events-20261019T001518-a016130baf26.jsonl.gz",
+          "bytes": 2045366,
+          "layer": "history",
+          "day": "2026-10-12"
+        },
+        {
+          "key": "raw/history/dt=2026-10-12/events-20261019T001615-e0d14a9c9e71.jsonl.gz",
+          "bytes": 2022859,
+          "layer": "history",
+          "day": "2026-10-12"
+        },
+        {
+          "key": "raw/history/dt=2026-10-12/events-20261019T001702-174c5e864cad.jsonl.gz",
+          "bytes": 2175284,
+          "layer": "history",
+          "day": "2026-10-12"
+        },
+        {
+          "key": "raw/history/dt=2026-10-12/events-20261019T001727-b102162e4e3f.jsonl.gz",
+          "bytes": 1396976,
+          "layer": "history",
+          "day": "2026-10-12"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T000447-faf376c53d62.jsonl.gz",
+          "bytes": 1824,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T001751-26e78dd3c22a.jsonl.gz",
+          "bytes": 2134462,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T001839-da2f6aebb8d4.jsonl.gz",
+          "bytes": 2097510,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T001928-575a8070a545.jsonl.gz",
+          "bytes": 1256778,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T001953-29fe5933a9e5.jsonl.gz",
+          "bytes": 1027500,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T002032-29bd25a7948e.jsonl.gz",
+          "bytes": 1961092,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T002054-68e027e61a63.jsonl.gz",
+          "bytes": 2146831,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T002211-e76c19bbfee5.jsonl.gz",
+          "bytes": 445098,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T002414-367ec22636da.jsonl.gz",
+          "bytes": 1543010,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T002517-ee7740795722.jsonl.gz",
+          "bytes": 2210802,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T002609-8e321c1edb7c.jsonl.gz",
+          "bytes": 667296,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T002622-ebf26e25d557.jsonl.gz",
+          "bytes": 2220525,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T002728-1616c97dc8c1.jsonl.gz",
+          "bytes": 2012833,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T002804-25baa7859d33.jsonl.gz",
+          "bytes": 2013468,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T002840-0a4a31f7ae60.jsonl.gz",
+          "bytes": 2058988,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T002916-9c790fd0dc85.jsonl.gz",
+          "bytes": 1934158,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T002944-27cbe62ff061.jsonl.gz",
+          "bytes": 2111719,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T003016-c4d4264c02aa.jsonl.gz",
+          "bytes": 2095794,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T003051-6ce94b363e13.jsonl.gz",
+          "bytes": 2179607,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T003126-34072d9c5077.jsonl.gz",
+          "bytes": 2119326,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T003202-a0ca8aaf8648.jsonl.gz",
+          "bytes": 2155420,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T003239-b162bb5637da.jsonl.gz",
+          "bytes": 2206736,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T003312-4e3a9a6b19ca.jsonl.gz",
+          "bytes": 2156219,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T003347-14c20ff828b9.jsonl.gz",
+          "bytes": 2103289,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T003416-6b6a36693cd9.jsonl.gz",
+          "bytes": 2031776,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T003441-5363aca9145d.jsonl.gz",
+          "bytes": 2100838,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T003509-3f23575d1847.jsonl.gz",
+          "bytes": 47268,
+          "layer": "history",
+          "day": "2026-10-13"
+        }
+      ],
+      "output": "s3://lake/clean/events/event_date=2026-10-12/events.parquet",
+      "output_bytes": 24074725,
+      "sha256": "80f9c315cadf9a6c85daf883836b3060ca120b24b32b46f89bb252c39f477b26",
+      "stats": {
+        "day": "2026-10-12",
+        "input_rows": 609106,
+        "raw_partition_D_rows": 323599,
+        "event_D_rows_before_rules": 323599,
+        "invalid_D_or_unknown_time_rows": 0,
+        "valid_D_rows_before_dedup": 323599,
+        "late_stream_Dplus1_rows": 0,
+        "history_received_late_rows": 323599,
+        "clean_rows": 323599,
+        "duplicate_D_rows_removed": 0
+      },
+      "invalid_reasons": {},
+      "stale_files_removed": 0,
+      "elapsed_seconds": 24.062
+    },
+    {
+      "day": "2026-10-13",
+      "status": "cleaned",
+      "reason": null,
+      "inputs": [
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T000447-faf376c53d62.jsonl.gz",
+          "bytes": 1824,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T001751-26e78dd3c22a.jsonl.gz",
+          "bytes": 2134462,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T001839-da2f6aebb8d4.jsonl.gz",
+          "bytes": 2097510,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T001928-575a8070a545.jsonl.gz",
+          "bytes": 1256778,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T001953-29fe5933a9e5.jsonl.gz",
+          "bytes": 1027500,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T002032-29bd25a7948e.jsonl.gz",
+          "bytes": 1961092,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T002054-68e027e61a63.jsonl.gz",
+          "bytes": 2146831,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T002211-e76c19bbfee5.jsonl.gz",
+          "bytes": 445098,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T002414-367ec22636da.jsonl.gz",
+          "bytes": 1543010,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T002517-ee7740795722.jsonl.gz",
+          "bytes": 2210802,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T002609-8e321c1edb7c.jsonl.gz",
+          "bytes": 667296,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T002622-ebf26e25d557.jsonl.gz",
+          "bytes": 2220525,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T002728-1616c97dc8c1.jsonl.gz",
+          "bytes": 2012833,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T002804-25baa7859d33.jsonl.gz",
+          "bytes": 2013468,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T002840-0a4a31f7ae60.jsonl.gz",
+          "bytes": 2058988,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T002916-9c790fd0dc85.jsonl.gz",
+          "bytes": 1934158,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T002944-27cbe62ff061.jsonl.gz",
+          "bytes": 2111719,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T003016-c4d4264c02aa.jsonl.gz",
+          "bytes": 2095794,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T003051-6ce94b363e13.jsonl.gz",
+          "bytes": 2179607,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T003126-34072d9c5077.jsonl.gz",
+          "bytes": 2119326,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T003202-a0ca8aaf8648.jsonl.gz",
+          "bytes": 2155420,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T003239-b162bb5637da.jsonl.gz",
+          "bytes": 2206736,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T003312-4e3a9a6b19ca.jsonl.gz",
+          "bytes": 2156219,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T003347-14c20ff828b9.jsonl.gz",
+          "bytes": 2103289,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T003416-6b6a36693cd9.jsonl.gz",
+          "bytes": 2031776,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T003441-5363aca9145d.jsonl.gz",
+          "bytes": 2100838,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-13/events-20261019T003509-3f23575d1847.jsonl.gz",
+          "bytes": 47268,
+          "layer": "history",
+          "day": "2026-10-13"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T000447-ad64b9f535b5.jsonl.gz",
+          "bytes": 186941,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T003509-7004a7eef242.jsonl.gz",
+          "bytes": 2165550,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T003538-6d690c4efc89.jsonl.gz",
+          "bytes": 1991701,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T003553-42a628117b48.jsonl.gz",
+          "bytes": 2009683,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T003612-f3f8c819bb5e.jsonl.gz",
+          "bytes": 1963737,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T003634-c3aadcca257d.jsonl.gz",
+          "bytes": 1730817,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T003654-035f7b71993c.jsonl.gz",
+          "bytes": 1668283,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T003711-481a97d4ca6f.jsonl.gz",
+          "bytes": 1666378,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T003730-b8f659bea616.jsonl.gz",
+          "bytes": 2010325,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T003808-ba8e513dcdb0.jsonl.gz",
+          "bytes": 2133620,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T003849-e4059b57a514.jsonl.gz",
+          "bytes": 2159279,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T003933-47757d51c2f4.jsonl.gz",
+          "bytes": 2072244,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T004007-dbe9fdd92e57.jsonl.gz",
+          "bytes": 1912889,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T004035-d994bc7df099.jsonl.gz",
+          "bytes": 2136678,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T004104-32dca2e83376.jsonl.gz",
+          "bytes": 1255493,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T004125-a85ed7c86042.jsonl.gz",
+          "bytes": 2155374,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T004158-943457dbc676.jsonl.gz",
+          "bytes": 2218152,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T004236-aa9352a303b1.jsonl.gz",
+          "bytes": 2158360,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T004310-1c1251de456f.jsonl.gz",
+          "bytes": 1933421,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T004336-66ca01fcc735.jsonl.gz",
+          "bytes": 2132663,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T004403-722516638b06.jsonl.gz",
+          "bytes": 1238708,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T004419-3bab7e9405e2.jsonl.gz",
+          "bytes": 1908151,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T004444-f525472e21a0.jsonl.gz",
+          "bytes": 1783963,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T004507-33b8d01a9151.jsonl.gz",
+          "bytes": 1951228,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T004546-deee505046a8.jsonl.gz",
+          "bytes": 1904113,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T004626-5b976fe2622f.jsonl.gz",
+          "bytes": 1950256,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T004713-8c744cea6d41.jsonl.gz",
+          "bytes": 1899550,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T004748-c2adc6f319c7.jsonl.gz",
+          "bytes": 1922364,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T004821-31bc31e6b790.jsonl.gz",
+          "bytes": 102208,
+          "layer": "history",
+          "day": "2026-10-14"
+        }
+      ],
+      "output": "s3://lake/clean/events/event_date=2026-10-13/events.parquet",
+      "output_bytes": 21462740,
+      "sha256": "3175ce12480ef47efd4862436549f741953983a1ef9185cf48496d32f57b20e6",
+      "stats": {
+        "day": "2026-10-13",
+        "input_rows": 624519,
+        "raw_partition_D_rows": 285507,
+        "event_D_rows_before_rules": 285507,
+        "invalid_D_or_unknown_time_rows": 0,
+        "valid_D_rows_before_dedup": 285507,
+        "late_stream_Dplus1_rows": 0,
+        "history_received_late_rows": 285507,
+        "clean_rows": 285507,
+        "duplicate_D_rows_removed": 0
+      },
+      "invalid_reasons": {},
+      "stale_files_removed": 0,
+      "elapsed_seconds": 24.0
+    },
+    {
+      "day": "2026-10-14",
+      "status": "cleaned",
+      "reason": null,
+      "inputs": [
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T000447-ad64b9f535b5.jsonl.gz",
+          "bytes": 186941,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T003509-7004a7eef242.jsonl.gz",
+          "bytes": 2165550,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T003538-6d690c4efc89.jsonl.gz",
+          "bytes": 1991701,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T003553-42a628117b48.jsonl.gz",
+          "bytes": 2009683,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T003612-f3f8c819bb5e.jsonl.gz",
+          "bytes": 1963737,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T003634-c3aadcca257d.jsonl.gz",
+          "bytes": 1730817,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T003654-035f7b71993c.jsonl.gz",
+          "bytes": 1668283,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T003711-481a97d4ca6f.jsonl.gz",
+          "bytes": 1666378,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T003730-b8f659bea616.jsonl.gz",
+          "bytes": 2010325,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T003808-ba8e513dcdb0.jsonl.gz",
+          "bytes": 2133620,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T003849-e4059b57a514.jsonl.gz",
+          "bytes": 2159279,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T003933-47757d51c2f4.jsonl.gz",
+          "bytes": 2072244,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T004007-dbe9fdd92e57.jsonl.gz",
+          "bytes": 1912889,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T004035-d994bc7df099.jsonl.gz",
+          "bytes": 2136678,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T004104-32dca2e83376.jsonl.gz",
+          "bytes": 1255493,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T004125-a85ed7c86042.jsonl.gz",
+          "bytes": 2155374,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T004158-943457dbc676.jsonl.gz",
+          "bytes": 2218152,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T004236-aa9352a303b1.jsonl.gz",
+          "bytes": 2158360,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T004310-1c1251de456f.jsonl.gz",
+          "bytes": 1933421,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T004336-66ca01fcc735.jsonl.gz",
+          "bytes": 2132663,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T004403-722516638b06.jsonl.gz",
+          "bytes": 1238708,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T004419-3bab7e9405e2.jsonl.gz",
+          "bytes": 1908151,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T004444-f525472e21a0.jsonl.gz",
+          "bytes": 1783963,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T004507-33b8d01a9151.jsonl.gz",
+          "bytes": 1951228,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T004546-deee505046a8.jsonl.gz",
+          "bytes": 1904113,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T004626-5b976fe2622f.jsonl.gz",
+          "bytes": 1950256,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T004713-8c744cea6d41.jsonl.gz",
+          "bytes": 1899550,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T004748-c2adc6f319c7.jsonl.gz",
+          "bytes": 1922364,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-14/events-20261019T004821-31bc31e6b790.jsonl.gz",
+          "bytes": 102208,
+          "layer": "history",
+          "day": "2026-10-14"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T000450-42166a62b96a.jsonl.gz",
+          "bytes": 1597,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T004821-3b83fad1ac0d.jsonl.gz",
+          "bytes": 2011941,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T004852-d78e1243be4f.jsonl.gz",
+          "bytes": 1976437,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T004923-bf2f9352f6d7.jsonl.gz",
+          "bytes": 1725544,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T004947-9fde803eac7d.jsonl.gz",
+          "bytes": 1990798,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T005019-30d0d2815076.jsonl.gz",
+          "bytes": 1839604,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T005048-fcb7a38b643d.jsonl.gz",
+          "bytes": 1863133,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T005127-799c5945c60f.jsonl.gz",
+          "bytes": 1934101,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T005219-fa94dc4173b8.jsonl.gz",
+          "bytes": 2194903,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T005347-d865aa9b8275.jsonl.gz",
+          "bytes": 2170839,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T005530-b60f1b0139a9.jsonl.gz",
+          "bytes": 2229224,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T005627-249bdbc7bad7.jsonl.gz",
+          "bytes": 2111316,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T005705-487b47d6d480.jsonl.gz",
+          "bytes": 1943523,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T005730-9013245aac6f.jsonl.gz",
+          "bytes": 1771311,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T005748-fb7349c4dfcb.jsonl.gz",
+          "bytes": 1843647,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T005810-eaa04e12903e.jsonl.gz",
+          "bytes": 1780998,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T005826-b764b59831d2.jsonl.gz",
+          "bytes": 1921391,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T005848-327c7066b438.jsonl.gz",
+          "bytes": 1660921,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T005914-14f91eaade49.jsonl.gz",
+          "bytes": 2017188,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T005945-d2d2d695a825.jsonl.gz",
+          "bytes": 1887079,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T010013-ed4117145c5a.jsonl.gz",
+          "bytes": 1785112,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T010040-d558a1c55db2.jsonl.gz",
+          "bytes": 1891008,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T010112-8fa4c5ac49a4.jsonl.gz",
+          "bytes": 1717041,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T010138-5ff22630f3ac.jsonl.gz",
+          "bytes": 1821081,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T010207-17591278b376.jsonl.gz",
+          "bytes": 1941820,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T010235-5e09b47dafec.jsonl.gz",
+          "bytes": 14998,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T010237-017c7decea24.jsonl.gz",
+          "bytes": 1997982,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T010313-3ba511a721e5.jsonl.gz",
+          "bytes": 1947524,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T010343-30fe62d9cdca.jsonl.gz",
+          "bytes": 1889952,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T010412-4483892099dc.jsonl.gz",
+          "bytes": 1200450,
+          "layer": "history",
+          "day": "2026-10-15"
+        }
+      ],
+      "output": "s3://lake/clean/events/event_date=2026-10-14/events.parquet",
+      "output_bytes": 25215133,
+      "sha256": "a9da0d9294ed87b6a93de777a9e26302ad74a5ddb6c1b3010a269951ff48a629",
+      "stats": {
+        "day": "2026-10-14",
+        "input_rows": 687208,
+        "raw_partition_D_rows": 339012,
+        "event_D_rows_before_rules": 339012,
+        "invalid_D_or_unknown_time_rows": 0,
+        "valid_D_rows_before_dedup": 339012,
+        "late_stream_Dplus1_rows": 0,
+        "history_received_late_rows": 339012,
+        "clean_rows": 339012,
+        "duplicate_D_rows_removed": 0
+      },
+      "invalid_reasons": {},
+      "stale_files_removed": 0,
+      "elapsed_seconds": 28.344
+    },
+    {
+      "day": "2026-10-15",
+      "status": "cleaned",
+      "reason": null,
+      "inputs": [
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T000450-42166a62b96a.jsonl.gz",
+          "bytes": 1597,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T004821-3b83fad1ac0d.jsonl.gz",
+          "bytes": 2011941,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T004852-d78e1243be4f.jsonl.gz",
+          "bytes": 1976437,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T004923-bf2f9352f6d7.jsonl.gz",
+          "bytes": 1725544,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T004947-9fde803eac7d.jsonl.gz",
+          "bytes": 1990798,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T005019-30d0d2815076.jsonl.gz",
+          "bytes": 1839604,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T005048-fcb7a38b643d.jsonl.gz",
+          "bytes": 1863133,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T005127-799c5945c60f.jsonl.gz",
+          "bytes": 1934101,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T005219-fa94dc4173b8.jsonl.gz",
+          "bytes": 2194903,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T005347-d865aa9b8275.jsonl.gz",
+          "bytes": 2170839,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T005530-b60f1b0139a9.jsonl.gz",
+          "bytes": 2229224,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T005627-249bdbc7bad7.jsonl.gz",
+          "bytes": 2111316,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T005705-487b47d6d480.jsonl.gz",
+          "bytes": 1943523,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T005730-9013245aac6f.jsonl.gz",
+          "bytes": 1771311,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T005748-fb7349c4dfcb.jsonl.gz",
+          "bytes": 1843647,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T005810-eaa04e12903e.jsonl.gz",
+          "bytes": 1780998,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T005826-b764b59831d2.jsonl.gz",
+          "bytes": 1921391,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T005848-327c7066b438.jsonl.gz",
+          "bytes": 1660921,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T005914-14f91eaade49.jsonl.gz",
+          "bytes": 2017188,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T005945-d2d2d695a825.jsonl.gz",
+          "bytes": 1887079,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T010013-ed4117145c5a.jsonl.gz",
+          "bytes": 1785112,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T010040-d558a1c55db2.jsonl.gz",
+          "bytes": 1891008,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T010112-8fa4c5ac49a4.jsonl.gz",
+          "bytes": 1717041,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T010138-5ff22630f3ac.jsonl.gz",
+          "bytes": 1821081,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T010207-17591278b376.jsonl.gz",
+          "bytes": 1941820,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T010235-5e09b47dafec.jsonl.gz",
+          "bytes": 14998,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T010237-017c7decea24.jsonl.gz",
+          "bytes": 1997982,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T010313-3ba511a721e5.jsonl.gz",
+          "bytes": 1947524,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T010343-30fe62d9cdca.jsonl.gz",
+          "bytes": 1889952,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-15/events-20261019T010412-4483892099dc.jsonl.gz",
+          "bytes": 1200450,
+          "layer": "history",
+          "day": "2026-10-15"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T000450-e30be666f434.jsonl.gz",
+          "bytes": 1870,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T010433-8d2b50037a1d.jsonl.gz",
+          "bytes": 2148564,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T010511-86a425f2f29c.jsonl.gz",
+          "bytes": 2132957,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T010553-65e01c2fac4b.jsonl.gz",
+          "bytes": 2146781,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T010626-18baf9420b3c.jsonl.gz",
+          "bytes": 1969203,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T010653-86eca2e17130.jsonl.gz",
+          "bytes": 1920781,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T010720-e3f777142b51.jsonl.gz",
+          "bytes": 1845842,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T010746-85102e4522e9.jsonl.gz",
+          "bytes": 1995643,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T010826-98667919b82c.jsonl.gz",
+          "bytes": 2184764,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T010948-7dd33b3a26bf.jsonl.gz",
+          "bytes": 2169808,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T011128-2d764512fd52.jsonl.gz",
+          "bytes": 1975917,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T011251-87488ce664bb.jsonl.gz",
+          "bytes": 2183252,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T011406-c18ea0df5b4c.jsonl.gz",
+          "bytes": 2119914,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T011515-31fa35bfe512.jsonl.gz",
+          "bytes": 1198132,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T011644-b1ac4f0edba7.jsonl.gz",
+          "bytes": 2178636,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T011710-2842738e444c.jsonl.gz",
+          "bytes": 2181575,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T011742-7d706e7183dd.jsonl.gz",
+          "bytes": 1677080,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T011802-98cc97dc2936.jsonl.gz",
+          "bytes": 1949662,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T011825-4c99ec3b7e4e.jsonl.gz",
+          "bytes": 2289957,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T011858-2550ad704f2e.jsonl.gz",
+          "bytes": 2262555,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T011936-352f223328b7.jsonl.gz",
+          "bytes": 1987798,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T011959-9b94b91b1878.jsonl.gz",
+          "bytes": 1868109,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T012026-3c619a3b9774.jsonl.gz",
+          "bytes": 1867060,
+          "layer": "history",
+          "day": "2026-10-16"
+        }
+      ],
+      "output": "s3://lake/clean/events/event_date=2026-10-15/events.parquet",
+      "output_bytes": 25714378,
+      "sha256": "6de8b7bb868c8e1b1c4a2df4c861b4027e8b453426754ac9005a0b817471f898",
+      "stats": {
+        "day": "2026-10-15",
+        "input_rows": 624667,
+        "raw_partition_D_rows": 348196,
+        "event_D_rows_before_rules": 348196,
+        "invalid_D_or_unknown_time_rows": 0,
+        "valid_D_rows_before_dedup": 348196,
+        "late_stream_Dplus1_rows": 0,
+        "history_received_late_rows": 348196,
+        "clean_rows": 348196,
+        "duplicate_D_rows_removed": 0
+      },
+      "invalid_reasons": {},
+      "stale_files_removed": 0,
+      "elapsed_seconds": 26.438
+    },
+    {
+      "day": "2026-10-16",
+      "status": "cleaned",
+      "reason": null,
+      "inputs": [
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T000450-e30be666f434.jsonl.gz",
+          "bytes": 1870,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T010433-8d2b50037a1d.jsonl.gz",
+          "bytes": 2148564,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T010511-86a425f2f29c.jsonl.gz",
+          "bytes": 2132957,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T010553-65e01c2fac4b.jsonl.gz",
+          "bytes": 2146781,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T010626-18baf9420b3c.jsonl.gz",
+          "bytes": 1969203,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T010653-86eca2e17130.jsonl.gz",
+          "bytes": 1920781,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T010720-e3f777142b51.jsonl.gz",
+          "bytes": 1845842,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T010746-85102e4522e9.jsonl.gz",
+          "bytes": 1995643,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T010826-98667919b82c.jsonl.gz",
+          "bytes": 2184764,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T010948-7dd33b3a26bf.jsonl.gz",
+          "bytes": 2169808,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T011128-2d764512fd52.jsonl.gz",
+          "bytes": 1975917,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T011251-87488ce664bb.jsonl.gz",
+          "bytes": 2183252,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T011406-c18ea0df5b4c.jsonl.gz",
+          "bytes": 2119914,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T011515-31fa35bfe512.jsonl.gz",
+          "bytes": 1198132,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T011644-b1ac4f0edba7.jsonl.gz",
+          "bytes": 2178636,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T011710-2842738e444c.jsonl.gz",
+          "bytes": 2181575,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T011742-7d706e7183dd.jsonl.gz",
+          "bytes": 1677080,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T011802-98cc97dc2936.jsonl.gz",
+          "bytes": 1949662,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T011825-4c99ec3b7e4e.jsonl.gz",
+          "bytes": 2289957,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T011858-2550ad704f2e.jsonl.gz",
+          "bytes": 2262555,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T011936-352f223328b7.jsonl.gz",
+          "bytes": 1987798,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T011959-9b94b91b1878.jsonl.gz",
+          "bytes": 1868109,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-16/events-20261019T012026-3c619a3b9774.jsonl.gz",
+          "bytes": 1867060,
+          "layer": "history",
+          "day": "2026-10-16"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T000450-18ccde39e5ac.jsonl.gz",
+          "bytes": 1833,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012049-6da80991a35b.jsonl.gz",
+          "bytes": 1942351,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012106-6cc7c0df528a.jsonl.gz",
+          "bytes": 1821874,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012122-c0b9f0caef60.jsonl.gz",
+          "bytes": 1777024,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012136-efed2c07cd5c.jsonl.gz",
+          "bytes": 2093251,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012158-497921875ea0.jsonl.gz",
+          "bytes": 1871124,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012223-32340340b36f.jsonl.gz",
+          "bytes": 1816445,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012241-1dc5bc65ffc2.jsonl.gz",
+          "bytes": 1568186,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012303-387ba044a9f6.jsonl.gz",
+          "bytes": 1772802,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012320-9c3b7340a4a4.jsonl.gz",
+          "bytes": 1798021,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012341-9ea3e8fa27c4.jsonl.gz",
+          "bytes": 1610177,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012356-cfe5abbf3199.jsonl.gz",
+          "bytes": 1821483,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012419-414eeca4dde7.jsonl.gz",
+          "bytes": 2075451,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012451-94ec742dc40c.jsonl.gz",
+          "bytes": 1905973,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012516-ea4ccb6ad83a.jsonl.gz",
+          "bytes": 2019305,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012544-6e954a84f63b.jsonl.gz",
+          "bytes": 2116404,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012616-8b14f19f300a.jsonl.gz",
+          "bytes": 2053876,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012640-113a11b3c409.jsonl.gz",
+          "bytes": 2193261,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012712-720fcb087584.jsonl.gz",
+          "bytes": 2163181,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012745-4af2e9b117bd.jsonl.gz",
+          "bytes": 2139948,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012810-f231d6766fae.jsonl.gz",
+          "bytes": 2152919,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012838-bfedf051a06a.jsonl.gz",
+          "bytes": 2044320,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012902-f12d648db8a8.jsonl.gz",
+          "bytes": 2204676,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012936-36fad71f9403.jsonl.gz",
+          "bytes": 1971806,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T013017-d2bd39a53a41.jsonl.gz",
+          "bytes": 504219,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T013023-01ba0b0974af.jsonl.gz",
+          "bytes": 2083842,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T013058-5e4728112a79.jsonl.gz",
+          "bytes": 427667,
+          "layer": "history",
+          "day": "2026-10-17"
+        }
+      ],
+      "output": "s3://lake/clean/events/event_date=2026-10-16/events.parquet",
+      "output_bytes": 20751698,
+      "sha256": "19093b94539e50bdae81116439aa0449d852b7c19930a79cb19bf3a4dcc36aec",
+      "stats": {
+        "day": "2026-10-16",
+        "input_rows": 597597,
+        "raw_partition_D_rows": 276471,
+        "event_D_rows_before_rules": 276471,
+        "invalid_D_or_unknown_time_rows": 0,
+        "valid_D_rows_before_dedup": 276471,
+        "late_stream_Dplus1_rows": 0,
+        "history_received_late_rows": 276471,
+        "clean_rows": 276471,
+        "duplicate_D_rows_removed": 0
+      },
+      "invalid_reasons": {},
+      "stale_files_removed": 0,
+      "elapsed_seconds": 21.171
+    },
+    {
+      "day": "2026-10-17",
+      "status": "cleaned",
+      "reason": null,
+      "inputs": [
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T000450-18ccde39e5ac.jsonl.gz",
+          "bytes": 1833,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012049-6da80991a35b.jsonl.gz",
+          "bytes": 1942351,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012106-6cc7c0df528a.jsonl.gz",
+          "bytes": 1821874,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012122-c0b9f0caef60.jsonl.gz",
+          "bytes": 1777024,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012136-efed2c07cd5c.jsonl.gz",
+          "bytes": 2093251,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012158-497921875ea0.jsonl.gz",
+          "bytes": 1871124,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012223-32340340b36f.jsonl.gz",
+          "bytes": 1816445,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012241-1dc5bc65ffc2.jsonl.gz",
+          "bytes": 1568186,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012303-387ba044a9f6.jsonl.gz",
+          "bytes": 1772802,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012320-9c3b7340a4a4.jsonl.gz",
+          "bytes": 1798021,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012341-9ea3e8fa27c4.jsonl.gz",
+          "bytes": 1610177,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012356-cfe5abbf3199.jsonl.gz",
+          "bytes": 1821483,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012419-414eeca4dde7.jsonl.gz",
+          "bytes": 2075451,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012451-94ec742dc40c.jsonl.gz",
+          "bytes": 1905973,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012516-ea4ccb6ad83a.jsonl.gz",
+          "bytes": 2019305,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012544-6e954a84f63b.jsonl.gz",
+          "bytes": 2116404,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012616-8b14f19f300a.jsonl.gz",
+          "bytes": 2053876,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012640-113a11b3c409.jsonl.gz",
+          "bytes": 2193261,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012712-720fcb087584.jsonl.gz",
+          "bytes": 2163181,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012745-4af2e9b117bd.jsonl.gz",
+          "bytes": 2139948,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012810-f231d6766fae.jsonl.gz",
+          "bytes": 2152919,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012838-bfedf051a06a.jsonl.gz",
+          "bytes": 2044320,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012902-f12d648db8a8.jsonl.gz",
+          "bytes": 2204676,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T012936-36fad71f9403.jsonl.gz",
+          "bytes": 1971806,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T013017-d2bd39a53a41.jsonl.gz",
+          "bytes": 504219,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T013023-01ba0b0974af.jsonl.gz",
+          "bytes": 2083842,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-17/events-20261019T013058-5e4728112a79.jsonl.gz",
+          "bytes": 427667,
+          "layer": "history",
+          "day": "2026-10-17"
+        },
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T000450-f4777e514cd4.jsonl.gz",
+          "bytes": 697,
+          "layer": "history",
+          "day": "2026-10-18"
+        },
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T013104-ce5b6be3d3b0.jsonl.gz",
+          "bytes": 2056641,
+          "layer": "history",
+          "day": "2026-10-18"
+        },
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T013135-5ef815ac902d.jsonl.gz",
+          "bytes": 1865610,
+          "layer": "history",
+          "day": "2026-10-18"
+        },
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T013203-d0faea48d915.jsonl.gz",
+          "bytes": 2031974,
+          "layer": "history",
+          "day": "2026-10-18"
+        },
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T013231-3f853b45c5de.jsonl.gz",
+          "bytes": 2084468,
+          "layer": "history",
+          "day": "2026-10-18"
+        },
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T013318-90f14748686c.jsonl.gz",
+          "bytes": 1996556,
+          "layer": "history",
+          "day": "2026-10-18"
+        },
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T013343-2bbdfcd1117b.jsonl.gz",
+          "bytes": 2113136,
+          "layer": "history",
+          "day": "2026-10-18"
+        },
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T013426-e5aa03b54976.jsonl.gz",
+          "bytes": 2072528,
+          "layer": "history",
+          "day": "2026-10-18"
+        },
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T013459-6abe2a8f4dde.jsonl.gz",
+          "bytes": 2139451,
+          "layer": "history",
+          "day": "2026-10-18"
+        },
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T013538-63b96e0ce823.jsonl.gz",
+          "bytes": 1977842,
+          "layer": "history",
+          "day": "2026-10-18"
+        },
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T013614-8e0f042419f0.jsonl.gz",
+          "bytes": 1960686,
+          "layer": "history",
+          "day": "2026-10-18"
+        },
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T013643-04f0c698081d.jsonl.gz",
+          "bytes": 2001222,
+          "layer": "history",
+          "day": "2026-10-18"
+        },
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T013718-c02ee82d10e7.jsonl.gz",
+          "bytes": 602463,
+          "layer": "history",
+          "day": "2026-10-18"
+        },
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T013727-a970fa21181c.jsonl.gz",
+          "bytes": 2012297,
+          "layer": "history",
+          "day": "2026-10-18"
+        },
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T013759-2c46597ac8cb.jsonl.gz",
+          "bytes": 2160563,
+          "layer": "history",
+          "day": "2026-10-18"
+        },
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T013845-bda22a5d8868.jsonl.gz",
+          "bytes": 2183032,
+          "layer": "history",
+          "day": "2026-10-18"
+        },
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T013924-50d765f2d060.jsonl.gz",
+          "bytes": 2233866,
+          "layer": "history",
+          "day": "2026-10-18"
+        },
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T014007-a66b8e9bcd2d.jsonl.gz",
+          "bytes": 2206009,
+          "layer": "history",
+          "day": "2026-10-18"
+        },
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T014045-3b2bf8a28f22.jsonl.gz",
+          "bytes": 2162693,
+          "layer": "history",
+          "day": "2026-10-18"
+        },
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T014121-dd873c96f03f.jsonl.gz",
+          "bytes": 2151142,
+          "layer": "history",
+          "day": "2026-10-18"
+        },
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T014204-bb1b7203ddf8.jsonl.gz",
+          "bytes": 2180128,
+          "layer": "history",
+          "day": "2026-10-18"
+        },
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T014248-5f0924e7561b.jsonl.gz",
+          "bytes": 1201275,
+          "layer": "history",
+          "day": "2026-10-18"
+        }
+      ],
+      "output": "s3://lake/clean/events/event_date=2026-10-17/events.parquet",
+      "output_bytes": 23771667,
+      "sha256": "b7492c849548ae3c9f541debcc2a9ca093e60687ffbe30bfa59beeefacd297e9",
+      "stats": {
+        "day": "2026-10-17",
+        "input_rows": 577685,
+        "raw_partition_D_rows": 321126,
+        "event_D_rows_before_rules": 321126,
+        "invalid_D_or_unknown_time_rows": 0,
+        "valid_D_rows_before_dedup": 321126,
+        "late_stream_Dplus1_rows": 0,
+        "history_received_late_rows": 321126,
+        "clean_rows": 321126,
+        "duplicate_D_rows_removed": 0
+      },
+      "invalid_reasons": {},
+      "stale_files_removed": 0,
+      "elapsed_seconds": 21.704
+    },
+    {
+      "day": "2026-10-18",
+      "status": "cleaned",
+      "reason": null,
+      "inputs": [
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T000450-f4777e514cd4.jsonl.gz",
+          "bytes": 697,
+          "layer": "history",
+          "day": "2026-10-18"
+        },
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T013104-ce5b6be3d3b0.jsonl.gz",
+          "bytes": 2056641,
+          "layer": "history",
+          "day": "2026-10-18"
+        },
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T013135-5ef815ac902d.jsonl.gz",
+          "bytes": 1865610,
+          "layer": "history",
+          "day": "2026-10-18"
+        },
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T013203-d0faea48d915.jsonl.gz",
+          "bytes": 2031974,
+          "layer": "history",
+          "day": "2026-10-18"
+        },
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T013231-3f853b45c5de.jsonl.gz",
+          "bytes": 2084468,
+          "layer": "history",
+          "day": "2026-10-18"
+        },
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T013318-90f14748686c.jsonl.gz",
+          "bytes": 1996556,
+          "layer": "history",
+          "day": "2026-10-18"
+        },
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T013343-2bbdfcd1117b.jsonl.gz",
+          "bytes": 2113136,
+          "layer": "history",
+          "day": "2026-10-18"
+        },
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T013426-e5aa03b54976.jsonl.gz",
+          "bytes": 2072528,
+          "layer": "history",
+          "day": "2026-10-18"
+        },
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T013459-6abe2a8f4dde.jsonl.gz",
+          "bytes": 2139451,
+          "layer": "history",
+          "day": "2026-10-18"
+        },
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T013538-63b96e0ce823.jsonl.gz",
+          "bytes": 1977842,
+          "layer": "history",
+          "day": "2026-10-18"
+        },
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T013614-8e0f042419f0.jsonl.gz",
+          "bytes": 1960686,
+          "layer": "history",
+          "day": "2026-10-18"
+        },
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T013643-04f0c698081d.jsonl.gz",
+          "bytes": 2001222,
+          "layer": "history",
+          "day": "2026-10-18"
+        },
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T013718-c02ee82d10e7.jsonl.gz",
+          "bytes": 602463,
+          "layer": "history",
+          "day": "2026-10-18"
+        },
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T013727-a970fa21181c.jsonl.gz",
+          "bytes": 2012297,
+          "layer": "history",
+          "day": "2026-10-18"
+        },
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T013759-2c46597ac8cb.jsonl.gz",
+          "bytes": 2160563,
+          "layer": "history",
+          "day": "2026-10-18"
+        },
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T013845-bda22a5d8868.jsonl.gz",
+          "bytes": 2183032,
+          "layer": "history",
+          "day": "2026-10-18"
+        },
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T013924-50d765f2d060.jsonl.gz",
+          "bytes": 2233866,
+          "layer": "history",
+          "day": "2026-10-18"
+        },
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T014007-a66b8e9bcd2d.jsonl.gz",
+          "bytes": 2206009,
+          "layer": "history",
+          "day": "2026-10-18"
+        },
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T014045-3b2bf8a28f22.jsonl.gz",
+          "bytes": 2162693,
+          "layer": "history",
+          "day": "2026-10-18"
+        },
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T014121-dd873c96f03f.jsonl.gz",
+          "bytes": 2151142,
+          "layer": "history",
+          "day": "2026-10-18"
+        },
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T014204-bb1b7203ddf8.jsonl.gz",
+          "bytes": 2180128,
+          "layer": "history",
+          "day": "2026-10-18"
+        },
+        {
+          "key": "raw/history/dt=2026-10-18/events-20261019T014248-5f0924e7561b.jsonl.gz",
+          "bytes": 1201275,
+          "layer": "history",
+          "day": "2026-10-18"
+        },
+        {
+          "key": "raw/history/dt=2026-10-19/events-20261019T014311-75d99d401e9a.jsonl.gz",
+          "bytes": 171245,
+          "layer": "history",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=01/events-20261019T014554-b02f098bffb4.jsonl.gz",
+          "bytes": 751710,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=01/events-20261019T014724-008a4c7deb2f.jsonl.gz",
+          "bytes": 421760,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=01/events-20261019T014733-4476a764296e.jsonl.gz",
+          "bytes": 1781128,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=01/events-20261019T014930-2dec38984be6.jsonl.gz",
+          "bytes": 34011,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=01/events-20261019T014934-d773224cb783.jsonl.gz",
+          "bytes": 278591,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=02/events-20261019T020000-66d2d1c02c2a.jsonl.gz",
+          "bytes": 125806,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=02/events-20261019T020436-b3d962900bb3.jsonl.gz",
+          "bytes": 498167,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=02/events-20261019T021938-02ab22f301bd.jsonl.gz",
+          "bytes": 344929,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=02/events-20261019T023240-13392e6f29f0.jsonl.gz",
+          "bytes": 46524,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=02/events-20261019T023244-37acc6c69d7f.jsonl.gz",
+          "bytes": 3856,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=02/events-20261019T023254-0463219688a5.jsonl.gz",
+          "bytes": 423226,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=02/events-20261019T024757-5f417f677586.jsonl.gz",
+          "bytes": 235109,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=02/events-20261019T025725-d6b9be4c4ccf.jsonl.gz",
+          "bytes": 62123,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=03/events-20261019T030000-a35320eb5f09.jsonl.gz",
+          "bytes": 357366,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=03/events-20261019T031228-caf88f2d84fa.jsonl.gz",
+          "bytes": 372806,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=03/events-20261019T032731-16e0d6b5a798.jsonl.gz",
+          "bytes": 390388,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=03/events-20261019T034232-9fa602e908b7.jsonl.gz",
+          "bytes": 178806,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=03/events-20261019T035001-c63dd6dc00af.jsonl.gz",
+          "bytes": 270272,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=04/events-20261019T040000-0649e9dbbed3.jsonl.gz",
+          "bytes": 116861,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=04/events-20261019T040502-fcf4f8e19b85.jsonl.gz",
+          "bytes": 255152,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=04/events-20261019T041547-167022725b33.jsonl.gz",
+          "bytes": 384934,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=04/events-20261019T043050-83da9047eaeb.jsonl.gz",
+          "bytes": 52484,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=04/events-20261019T043329-6ba08eeb1b83.jsonl.gz",
+          "bytes": 350532,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=04/events-20261019T044831-bc010725cdc1.jsonl.gz",
+          "bytes": 264564,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=05/events-20261019T050000-915d59001c9d.jsonl.gz",
+          "bytes": 95075,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=05/events-20261019T050333-1d08e286cfea.jsonl.gz",
+          "bytes": 307777,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=05/events-20261019T051836-baf10a75ee8a.jsonl.gz",
+          "bytes": 299047,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=05/events-20261019T053338-d8817079a402.jsonl.gz",
+          "bytes": 278690,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=05/events-20261019T054841-eab67df55051.jsonl.gz",
+          "bytes": 261390,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=06/events-20261019T060002-18799bad9c51.jsonl.gz",
+          "bytes": 63407,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=06/events-20261019T060344-789eed6fc605.jsonl.gz",
+          "bytes": 38577,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=06/events-20261019T060555-f66b495112e9.jsonl.gz",
+          "bytes": 21382,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=06/events-20261019T060707-47057e637660.jsonl.gz",
+          "bytes": 569844,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=06/events-20261019T062209-11994d6551a7.jsonl.gz",
+          "bytes": 269998,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=06/events-20261019T063711-cc1109d54a9c.jsonl.gz",
+          "bytes": 215883,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=06/events-20261019T064831-618a5d90b146.jsonl.gz",
+          "bytes": 197218,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=07/events-20261019T070000-40a578001742.jsonl.gz",
+          "bytes": 66886,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=07/events-20261019T070334-914be284f44d.jsonl.gz",
+          "bytes": 454040,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=07/events-20261019T071728-daad82ce6020.jsonl.gz",
+          "bytes": 314608,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=07/events-20261019T073152-ae5c1f017796.jsonl.gz",
+          "bytes": 321634,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=07/events-20261019T074655-eddab4d24ad8.jsonl.gz",
+          "bytes": 268986,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=08/events-20261019T080001-8f2ca41893b5.jsonl.gz",
+          "bytes": 26841,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=08/events-20261019T080103-352e88971fa6.jsonl.gz",
+          "bytes": 317068,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=08/events-20261019T081606-3ae65db81ce2.jsonl.gz",
+          "bytes": 285788,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=08/events-20261019T083108-e96b2f20f7ee.jsonl.gz",
+          "bytes": 307804,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=08/events-20261019T084611-e006135dcfee.jsonl.gz",
+          "bytes": 269779,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=09/events-20261019T090001-652e2745ab95.jsonl.gz",
+          "bytes": 28515,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=09/events-20261019T090114-c41359873b50.jsonl.gz",
+          "bytes": 59386,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=09/events-20261019T090345-cd19366a7488.jsonl.gz",
+          "bytes": 323472,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=09/events-20261019T091849-844e2e40e09d.jsonl.gz",
+          "bytes": 339967,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=09/events-20261019T093352-ceff7cfad707.jsonl.gz",
+          "bytes": 255905,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=09/events-20261019T094856-eefdd8cef161.jsonl.gz",
+          "bytes": 217620,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=10/events-20261019T100001-106771ba4ba4.jsonl.gz",
+          "bytes": 82560,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=10/events-20261019T100358-4091619c5779.jsonl.gz",
+          "bytes": 348873,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=10/events-20261019T101901-7482ec706637.jsonl.gz",
+          "bytes": 465998,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=10/events-20261019T103405-8462b957824b.jsonl.gz",
+          "bytes": 527217,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=10/events-20261019T104804-8c66d3e6817d.jsonl.gz",
+          "bytes": 175553,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=10/events-20261019T105309-19f4ced35d4b.jsonl.gz",
+          "bytes": 47905,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=10/events-20261019T105444-d9aa8cd65952.jsonl.gz",
+          "bytes": 166234,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=11/events-20261019T110000-acb349061876.jsonl.gz",
+          "bytes": 261425,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=11/events-20261019T110948-c443427c754e.jsonl.gz",
+          "bytes": 423866,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=11/events-20261019T112451-bbb3e5744aa4.jsonl.gz",
+          "bytes": 357453,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=11/events-20261019T113958-25ba990427d7.jsonl.gz",
+          "bytes": 387305,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=11/events-20261019T115416-3c2ad10c2e06.jsonl.gz",
+          "bytes": 172432,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=12/events-20261019T120000-71fdfb561153.jsonl.gz",
+          "bytes": 242923,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=12/events-20261019T120920-5dece38f24f3.jsonl.gz",
+          "bytes": 437918,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=12/events-20261019T122423-fa331ed8c1e1.jsonl.gz",
+          "bytes": 369297,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=12/events-20261019T123926-cf871ade4a1f.jsonl.gz",
+          "bytes": 314414,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=12/events-20261019T125043-a4c4b1c7d9e3.jsonl.gz",
+          "bytes": 250910,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=13/events-20261019T130001-04f0fc8c0752.jsonl.gz",
+          "bytes": 167803,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=13/events-20261019T130545-eba026b1578e.jsonl.gz",
+          "bytes": 385268,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=13/events-20261019T132047-0490959bcb92.jsonl.gz",
+          "bytes": 240780,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=13/events-20261019T132933-7a2003b64f51.jsonl.gz",
+          "bytes": 192439,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=13/events-20261019T133639-56837ac8fed0.jsonl.gz",
+          "bytes": 432937,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=13/events-20261019T135144-5c2140fcc040.jsonl.gz",
+          "bytes": 253281,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=14/events-20261019T140001-2462af91ea53.jsonl.gz",
+          "bytes": 190223,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=14/events-20261019T140646-bae532fdcc22.jsonl.gz",
+          "bytes": 320467,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=14/events-20261019T141647-8a25dc79755b.jsonl.gz",
+          "bytes": 514763,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=14/events-20261019T143150-da78d9696895.jsonl.gz",
+          "bytes": 469619,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=14/events-20261019T144655-6eb8bf62afbb.jsonl.gz",
+          "bytes": 377441,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=15/events-20261019T150018-3d3ff242f9b8.jsonl.gz",
+          "bytes": 20376,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=15/events-20261019T150108-84d1afa01dfc.jsonl.gz",
+          "bytes": 77914,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=15/events-20261019T150348-fb84446183a1.jsonl.gz",
+          "bytes": 250257,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=15/events-20261019T151240-d84ac1bf10bd.jsonl.gz",
+          "bytes": 1859,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=15/events-20261019T151305-689107f387d3.jsonl.gz",
+          "bytes": 66402,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=15/events-20261019T151424-a7024c453365.jsonl.gz",
+          "bytes": 496949,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=15/events-20261019T152855-4f82d2a4ddbc.jsonl.gz",
+          "bytes": 466220,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=15/events-20261019T154414-c18a98303750.jsonl.gz",
+          "bytes": 117450,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=15/events-20261019T154835-5681f83a8ad4.jsonl.gz",
+          "bytes": 2451,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=15/events-20261019T154914-bb8a4e1358ac.jsonl.gz",
+          "bytes": 10618,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=15/events-20261019T155027-96280be095b9.jsonl.gz",
+          "bytes": 438164,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=16/events-20261019T160002-92c016ecbd0c.jsonl.gz",
+          "bytes": 33915,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=16/events-20261019T160104-102e171b5daa.jsonl.gz",
+          "bytes": 519431,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=16/events-20261019T161606-f6d3a67aa227.jsonl.gz",
+          "bytes": 91275,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=16/events-20261019T161825-e0444330b4c4.jsonl.gz",
+          "bytes": 518129,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=16/events-20261019T163329-5a07ec6a9a56.jsonl.gz",
+          "bytes": 436934,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=16/events-20261019T164345-bfa8d3d5a7ef.jsonl.gz",
+          "bytes": 536850,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=16/events-20261019T165848-aae163ddc683.jsonl.gz",
+          "bytes": 44708,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=17/events-20261019T170000-d737c017f6ba.jsonl.gz",
+          "bytes": 477385,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=17/events-20261019T171356-9ea53b815179.jsonl.gz",
+          "bytes": 526918,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=17/events-20261019T172904-26dd0e8bdf4d.jsonl.gz",
+          "bytes": 81331,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=17/events-20261019T173104-e5bc982d9eaa.jsonl.gz",
+          "bytes": 85327,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=17/events-20261019T173429-6f426bb86544.jsonl.gz",
+          "bytes": 9380,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=17/events-20261019T173556-e3ffa53f7c29.jsonl.gz",
+          "bytes": 605219,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=17/events-20261019T175057-a200dac462d2.jsonl.gz",
+          "bytes": 298281,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=18/events-20261019T180002-79d7c6752e10.jsonl.gz",
+          "bytes": 209628,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=18/events-20261019T180601-bc15ff31bab2.jsonl.gz",
+          "bytes": 159221,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=18/events-20261019T181211-a1dbea36d05e.jsonl.gz",
+          "bytes": 52327,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=18/events-20261019T182025-e09d1ae27dd4.jsonl.gz",
+          "bytes": 257844,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=18/events-20261019T182447-5864fa9ae7a1.jsonl.gz",
+          "bytes": 39807,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=18/events-20261019T183223-a78dca948d1e.jsonl.gz",
+          "bytes": 32501,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=18/events-20261019T183711-5de05aa83c0f.jsonl.gz",
+          "bytes": 42272,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=18/events-20261019T184116-5bff189ef470.jsonl.gz",
+          "bytes": 376367,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=18/events-20261019T185413-32bb951ef91b.jsonl.gz",
+          "bytes": 1141038,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=19/events-20261019T190025-223106586df4.jsonl.gz",
+          "bytes": 31863,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=19/events-20261019T190332-a2533427f4a0.jsonl.gz",
+          "bytes": 33324,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=19/events-20261019T190641-e12af7cb5aef.jsonl.gz",
+          "bytes": 11145,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=19/events-20261019T190805-8f4b49ff37c2.jsonl.gz",
+          "bytes": 232315,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=19/events-20261019T191203-8d0d3dced61f.jsonl.gz",
+          "bytes": 1123281,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=19/events-20261019T192810-1ab29bb8e074.jsonl.gz",
+          "bytes": 6066,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=19/events-20261019T193014-aa157411922a.jsonl.gz",
+          "bytes": 186159,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=19/events-20261019T193102-d3e11d722912.jsonl.gz",
+          "bytes": 63698,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=19/events-20261019T193333-52057cb0a0fa.jsonl.gz",
+          "bytes": 120857,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=19/events-20261019T193806-b7c2ef35a7cb.jsonl.gz",
+          "bytes": 133635,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=19/events-20261019T193910-b7e0689a3152.jsonl.gz",
+          "bytes": 21720,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=19/events-20261019T194026-555701453f5c.jsonl.gz",
+          "bytes": 114285,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=19/events-20261019T194426-f750d3134ad7.jsonl.gz",
+          "bytes": 7341,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=19/events-20261019T194517-282851218c87.jsonl.gz",
+          "bytes": 283800,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=19/events-20261019T195132-0027c71d9ee8.jsonl.gz",
+          "bytes": 163165,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=19/events-20261019T195744-60b17424fc2d.jsonl.gz",
+          "bytes": 254590,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=20/events-20261019T200001-0af8d5806d79.jsonl.gz",
+          "bytes": 173661,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=20/events-20261019T200535-aa4f376bd7da.jsonl.gz",
+          "bytes": 240759,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=20/events-20261019T201228-783bea308d70.jsonl.gz",
+          "bytes": 26311,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=20/events-20261019T202110-93091d521b99.jsonl.gz",
+          "bytes": 45249,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=20/events-20261019T203114-e79a1f6cfd91.jsonl.gz",
+          "bytes": 14073,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=20/events-20261019T203327-d7cc8e716fdc.jsonl.gz",
+          "bytes": 32120,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=20/events-20261019T203911-7d06f904a4ca.jsonl.gz",
+          "bytes": 3365,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=20/events-20261019T203956-16e8278e0ae8.jsonl.gz",
+          "bytes": 47180,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=20/events-20261019T204657-d7caa762b137.jsonl.gz",
+          "bytes": 15887,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=20/events-20261019T204936-36e4a4003752.jsonl.gz",
+          "bytes": 27463,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=20/events-20261019T205459-532ea6241513.jsonl.gz",
+          "bytes": 24646,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=21/events-20261019T210010-5426195baff8.jsonl.gz",
+          "bytes": 19271,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=21/events-20261019T210332-cce34f70bd90.jsonl.gz",
+          "bytes": 6987,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=21/events-20261019T210416-451558299066.jsonl.gz",
+          "bytes": 57456,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=21/events-20261019T211413-5763e18b0ddb.jsonl.gz",
+          "bytes": 1969517,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=21/events-20261019T212434-556d7398144e.jsonl.gz",
+          "bytes": 571092,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=21/events-20261019T213939-608fcfa46120.jsonl.gz",
+          "bytes": 425884,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=21/events-20261019T215443-84532a71c3ab.jsonl.gz",
+          "bytes": 157316,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=22/events-20261019T220000-fdc86acb5961.jsonl.gz",
+          "bytes": 321672,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=22/events-20261019T220946-dd94d2d65d8c.jsonl.gz",
+          "bytes": 427142,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=22/events-20261019T222451-21eaccb28da5.jsonl.gz",
+          "bytes": 145613,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=22/events-20261019T223047-1fc14bddd8a4.jsonl.gz",
+          "bytes": 149422,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=22/events-20261019T223607-d4d3cb67ab21.jsonl.gz",
+          "bytes": 74099,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=22/events-20261019T223738-fb9f687398c0.jsonl.gz",
+          "bytes": 24856,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=22/events-20261019T223815-dc48f87a1b83.jsonl.gz",
+          "bytes": 103764,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=22/events-20261019T224049-30932f980516.jsonl.gz",
+          "bytes": 69181,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=22/events-20261019T224229-4e3534d1cb41.jsonl.gz",
+          "bytes": 192595,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=22/events-20261019T224723-95afa2dabfc5.jsonl.gz",
+          "bytes": 107966,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=22/events-20261019T225019-deb352f10e17.jsonl.gz",
+          "bytes": 198619,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=22/events-20261019T225525-c8b088b24102.jsonl.gz",
+          "bytes": 45557,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=22/events-20261019T225617-925502f1d899.jsonl.gz",
+          "bytes": 173583,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=23/events-20261019T230001-676932646d6c.jsonl.gz",
+          "bytes": 438177,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=23/events-20261019T231010-8f950139ed92.jsonl.gz",
+          "bytes": 595154,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=23/events-20261019T232516-bd4e0d373ad4.jsonl.gz",
+          "bytes": 459244,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=23/events-20261019T234020-c849de61baab.jsonl.gz",
+          "bytes": 391380,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=23/events-20261019T235523-5f215f52954f.jsonl.gz",
+          "bytes": 88944,
+          "layer": "stream",
+          "day": "2026-10-19"
+        }
+      ],
+      "output": "s3://lake/clean/events/event_date=2026-10-18/events.parquet",
+      "output_bytes": 19238771,
+      "sha256": "691f05198126a870db0fc319e8d91d56ca7f2aeda20fd8b70b4f37c858465209",
+      "stats": {
+        "day": "2026-10-18",
+        "input_rows": 517497,
+        "raw_partition_D_rows": 256559,
+        "event_D_rows_before_rules": 256559,
+        "invalid_D_or_unknown_time_rows": 0,
+        "valid_D_rows_before_dedup": 256559,
+        "late_stream_Dplus1_rows": 0,
+        "history_received_late_rows": 0,
+        "clean_rows": 256559,
+        "duplicate_D_rows_removed": 0
+      },
+      "invalid_reasons": {},
+      "stale_files_removed": 0,
+      "elapsed_seconds": 26.86
+    },
+    {
+      "day": "2026-10-19",
+      "status": "cleaned",
+      "reason": null,
+      "inputs": [
+        {
+          "key": "raw/history/dt=2026-10-19/events-20261019T014311-75d99d401e9a.jsonl.gz",
+          "bytes": 171245,
+          "layer": "history",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=01/events-20261019T014554-b02f098bffb4.jsonl.gz",
+          "bytes": 751710,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=01/events-20261019T014724-008a4c7deb2f.jsonl.gz",
+          "bytes": 421760,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=01/events-20261019T014733-4476a764296e.jsonl.gz",
+          "bytes": 1781128,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=01/events-20261019T014930-2dec38984be6.jsonl.gz",
+          "bytes": 34011,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=01/events-20261019T014934-d773224cb783.jsonl.gz",
+          "bytes": 278591,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=02/events-20261019T020000-66d2d1c02c2a.jsonl.gz",
+          "bytes": 125806,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=02/events-20261019T020436-b3d962900bb3.jsonl.gz",
+          "bytes": 498167,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=02/events-20261019T021938-02ab22f301bd.jsonl.gz",
+          "bytes": 344929,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=02/events-20261019T023240-13392e6f29f0.jsonl.gz",
+          "bytes": 46524,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=02/events-20261019T023244-37acc6c69d7f.jsonl.gz",
+          "bytes": 3856,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=02/events-20261019T023254-0463219688a5.jsonl.gz",
+          "bytes": 423226,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=02/events-20261019T024757-5f417f677586.jsonl.gz",
+          "bytes": 235109,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=02/events-20261019T025725-d6b9be4c4ccf.jsonl.gz",
+          "bytes": 62123,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=03/events-20261019T030000-a35320eb5f09.jsonl.gz",
+          "bytes": 357366,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=03/events-20261019T031228-caf88f2d84fa.jsonl.gz",
+          "bytes": 372806,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=03/events-20261019T032731-16e0d6b5a798.jsonl.gz",
+          "bytes": 390388,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=03/events-20261019T034232-9fa602e908b7.jsonl.gz",
+          "bytes": 178806,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=03/events-20261019T035001-c63dd6dc00af.jsonl.gz",
+          "bytes": 270272,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=04/events-20261019T040000-0649e9dbbed3.jsonl.gz",
+          "bytes": 116861,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=04/events-20261019T040502-fcf4f8e19b85.jsonl.gz",
+          "bytes": 255152,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=04/events-20261019T041547-167022725b33.jsonl.gz",
+          "bytes": 384934,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=04/events-20261019T043050-83da9047eaeb.jsonl.gz",
+          "bytes": 52484,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=04/events-20261019T043329-6ba08eeb1b83.jsonl.gz",
+          "bytes": 350532,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=04/events-20261019T044831-bc010725cdc1.jsonl.gz",
+          "bytes": 264564,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=05/events-20261019T050000-915d59001c9d.jsonl.gz",
+          "bytes": 95075,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=05/events-20261019T050333-1d08e286cfea.jsonl.gz",
+          "bytes": 307777,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=05/events-20261019T051836-baf10a75ee8a.jsonl.gz",
+          "bytes": 299047,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=05/events-20261019T053338-d8817079a402.jsonl.gz",
+          "bytes": 278690,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=05/events-20261019T054841-eab67df55051.jsonl.gz",
+          "bytes": 261390,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=06/events-20261019T060002-18799bad9c51.jsonl.gz",
+          "bytes": 63407,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=06/events-20261019T060344-789eed6fc605.jsonl.gz",
+          "bytes": 38577,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=06/events-20261019T060555-f66b495112e9.jsonl.gz",
+          "bytes": 21382,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=06/events-20261019T060707-47057e637660.jsonl.gz",
+          "bytes": 569844,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=06/events-20261019T062209-11994d6551a7.jsonl.gz",
+          "bytes": 269998,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=06/events-20261019T063711-cc1109d54a9c.jsonl.gz",
+          "bytes": 215883,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=06/events-20261019T064831-618a5d90b146.jsonl.gz",
+          "bytes": 197218,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=07/events-20261019T070000-40a578001742.jsonl.gz",
+          "bytes": 66886,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=07/events-20261019T070334-914be284f44d.jsonl.gz",
+          "bytes": 454040,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=07/events-20261019T071728-daad82ce6020.jsonl.gz",
+          "bytes": 314608,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=07/events-20261019T073152-ae5c1f017796.jsonl.gz",
+          "bytes": 321634,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=07/events-20261019T074655-eddab4d24ad8.jsonl.gz",
+          "bytes": 268986,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=08/events-20261019T080001-8f2ca41893b5.jsonl.gz",
+          "bytes": 26841,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=08/events-20261019T080103-352e88971fa6.jsonl.gz",
+          "bytes": 317068,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=08/events-20261019T081606-3ae65db81ce2.jsonl.gz",
+          "bytes": 285788,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=08/events-20261019T083108-e96b2f20f7ee.jsonl.gz",
+          "bytes": 307804,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=08/events-20261019T084611-e006135dcfee.jsonl.gz",
+          "bytes": 269779,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=09/events-20261019T090001-652e2745ab95.jsonl.gz",
+          "bytes": 28515,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=09/events-20261019T090114-c41359873b50.jsonl.gz",
+          "bytes": 59386,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=09/events-20261019T090345-cd19366a7488.jsonl.gz",
+          "bytes": 323472,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=09/events-20261019T091849-844e2e40e09d.jsonl.gz",
+          "bytes": 339967,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=09/events-20261019T093352-ceff7cfad707.jsonl.gz",
+          "bytes": 255905,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=09/events-20261019T094856-eefdd8cef161.jsonl.gz",
+          "bytes": 217620,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=10/events-20261019T100001-106771ba4ba4.jsonl.gz",
+          "bytes": 82560,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=10/events-20261019T100358-4091619c5779.jsonl.gz",
+          "bytes": 348873,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=10/events-20261019T101901-7482ec706637.jsonl.gz",
+          "bytes": 465998,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=10/events-20261019T103405-8462b957824b.jsonl.gz",
+          "bytes": 527217,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=10/events-20261019T104804-8c66d3e6817d.jsonl.gz",
+          "bytes": 175553,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=10/events-20261019T105309-19f4ced35d4b.jsonl.gz",
+          "bytes": 47905,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=10/events-20261019T105444-d9aa8cd65952.jsonl.gz",
+          "bytes": 166234,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=11/events-20261019T110000-acb349061876.jsonl.gz",
+          "bytes": 261425,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=11/events-20261019T110948-c443427c754e.jsonl.gz",
+          "bytes": 423866,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=11/events-20261019T112451-bbb3e5744aa4.jsonl.gz",
+          "bytes": 357453,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=11/events-20261019T113958-25ba990427d7.jsonl.gz",
+          "bytes": 387305,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=11/events-20261019T115416-3c2ad10c2e06.jsonl.gz",
+          "bytes": 172432,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=12/events-20261019T120000-71fdfb561153.jsonl.gz",
+          "bytes": 242923,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=12/events-20261019T120920-5dece38f24f3.jsonl.gz",
+          "bytes": 437918,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=12/events-20261019T122423-fa331ed8c1e1.jsonl.gz",
+          "bytes": 369297,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=12/events-20261019T123926-cf871ade4a1f.jsonl.gz",
+          "bytes": 314414,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=12/events-20261019T125043-a4c4b1c7d9e3.jsonl.gz",
+          "bytes": 250910,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=13/events-20261019T130001-04f0fc8c0752.jsonl.gz",
+          "bytes": 167803,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=13/events-20261019T130545-eba026b1578e.jsonl.gz",
+          "bytes": 385268,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=13/events-20261019T132047-0490959bcb92.jsonl.gz",
+          "bytes": 240780,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=13/events-20261019T132933-7a2003b64f51.jsonl.gz",
+          "bytes": 192439,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=13/events-20261019T133639-56837ac8fed0.jsonl.gz",
+          "bytes": 432937,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=13/events-20261019T135144-5c2140fcc040.jsonl.gz",
+          "bytes": 253281,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=14/events-20261019T140001-2462af91ea53.jsonl.gz",
+          "bytes": 190223,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=14/events-20261019T140646-bae532fdcc22.jsonl.gz",
+          "bytes": 320467,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=14/events-20261019T141647-8a25dc79755b.jsonl.gz",
+          "bytes": 514763,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=14/events-20261019T143150-da78d9696895.jsonl.gz",
+          "bytes": 469619,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=14/events-20261019T144655-6eb8bf62afbb.jsonl.gz",
+          "bytes": 377441,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=15/events-20261019T150018-3d3ff242f9b8.jsonl.gz",
+          "bytes": 20376,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=15/events-20261019T150108-84d1afa01dfc.jsonl.gz",
+          "bytes": 77914,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=15/events-20261019T150348-fb84446183a1.jsonl.gz",
+          "bytes": 250257,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=15/events-20261019T151240-d84ac1bf10bd.jsonl.gz",
+          "bytes": 1859,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=15/events-20261019T151305-689107f387d3.jsonl.gz",
+          "bytes": 66402,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=15/events-20261019T151424-a7024c453365.jsonl.gz",
+          "bytes": 496949,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=15/events-20261019T152855-4f82d2a4ddbc.jsonl.gz",
+          "bytes": 466220,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=15/events-20261019T154414-c18a98303750.jsonl.gz",
+          "bytes": 117450,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=15/events-20261019T154835-5681f83a8ad4.jsonl.gz",
+          "bytes": 2451,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=15/events-20261019T154914-bb8a4e1358ac.jsonl.gz",
+          "bytes": 10618,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=15/events-20261019T155027-96280be095b9.jsonl.gz",
+          "bytes": 438164,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=16/events-20261019T160002-92c016ecbd0c.jsonl.gz",
+          "bytes": 33915,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=16/events-20261019T160104-102e171b5daa.jsonl.gz",
+          "bytes": 519431,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=16/events-20261019T161606-f6d3a67aa227.jsonl.gz",
+          "bytes": 91275,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=16/events-20261019T161825-e0444330b4c4.jsonl.gz",
+          "bytes": 518129,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=16/events-20261019T163329-5a07ec6a9a56.jsonl.gz",
+          "bytes": 436934,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=16/events-20261019T164345-bfa8d3d5a7ef.jsonl.gz",
+          "bytes": 536850,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=16/events-20261019T165848-aae163ddc683.jsonl.gz",
+          "bytes": 44708,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=17/events-20261019T170000-d737c017f6ba.jsonl.gz",
+          "bytes": 477385,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=17/events-20261019T171356-9ea53b815179.jsonl.gz",
+          "bytes": 526918,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=17/events-20261019T172904-26dd0e8bdf4d.jsonl.gz",
+          "bytes": 81331,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=17/events-20261019T173104-e5bc982d9eaa.jsonl.gz",
+          "bytes": 85327,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=17/events-20261019T173429-6f426bb86544.jsonl.gz",
+          "bytes": 9380,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=17/events-20261019T173556-e3ffa53f7c29.jsonl.gz",
+          "bytes": 605219,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=17/events-20261019T175057-a200dac462d2.jsonl.gz",
+          "bytes": 298281,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=18/events-20261019T180002-79d7c6752e10.jsonl.gz",
+          "bytes": 209628,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=18/events-20261019T180601-bc15ff31bab2.jsonl.gz",
+          "bytes": 159221,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=18/events-20261019T181211-a1dbea36d05e.jsonl.gz",
+          "bytes": 52327,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=18/events-20261019T182025-e09d1ae27dd4.jsonl.gz",
+          "bytes": 257844,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=18/events-20261019T182447-5864fa9ae7a1.jsonl.gz",
+          "bytes": 39807,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=18/events-20261019T183223-a78dca948d1e.jsonl.gz",
+          "bytes": 32501,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=18/events-20261019T183711-5de05aa83c0f.jsonl.gz",
+          "bytes": 42272,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=18/events-20261019T184116-5bff189ef470.jsonl.gz",
+          "bytes": 376367,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=18/events-20261019T185413-32bb951ef91b.jsonl.gz",
+          "bytes": 1141038,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=19/events-20261019T190025-223106586df4.jsonl.gz",
+          "bytes": 31863,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=19/events-20261019T190332-a2533427f4a0.jsonl.gz",
+          "bytes": 33324,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=19/events-20261019T190641-e12af7cb5aef.jsonl.gz",
+          "bytes": 11145,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=19/events-20261019T190805-8f4b49ff37c2.jsonl.gz",
+          "bytes": 232315,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=19/events-20261019T191203-8d0d3dced61f.jsonl.gz",
+          "bytes": 1123281,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=19/events-20261019T192810-1ab29bb8e074.jsonl.gz",
+          "bytes": 6066,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=19/events-20261019T193014-aa157411922a.jsonl.gz",
+          "bytes": 186159,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=19/events-20261019T193102-d3e11d722912.jsonl.gz",
+          "bytes": 63698,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=19/events-20261019T193333-52057cb0a0fa.jsonl.gz",
+          "bytes": 120857,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=19/events-20261019T193806-b7c2ef35a7cb.jsonl.gz",
+          "bytes": 133635,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=19/events-20261019T193910-b7e0689a3152.jsonl.gz",
+          "bytes": 21720,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=19/events-20261019T194026-555701453f5c.jsonl.gz",
+          "bytes": 114285,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=19/events-20261019T194426-f750d3134ad7.jsonl.gz",
+          "bytes": 7341,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=19/events-20261019T194517-282851218c87.jsonl.gz",
+          "bytes": 283800,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=19/events-20261019T195132-0027c71d9ee8.jsonl.gz",
+          "bytes": 163165,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=19/events-20261019T195744-60b17424fc2d.jsonl.gz",
+          "bytes": 254590,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=20/events-20261019T200001-0af8d5806d79.jsonl.gz",
+          "bytes": 173661,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=20/events-20261019T200535-aa4f376bd7da.jsonl.gz",
+          "bytes": 240759,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=20/events-20261019T201228-783bea308d70.jsonl.gz",
+          "bytes": 26311,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=20/events-20261019T202110-93091d521b99.jsonl.gz",
+          "bytes": 45249,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=20/events-20261019T203114-e79a1f6cfd91.jsonl.gz",
+          "bytes": 14073,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=20/events-20261019T203327-d7cc8e716fdc.jsonl.gz",
+          "bytes": 32120,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=20/events-20261019T203911-7d06f904a4ca.jsonl.gz",
+          "bytes": 3365,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=20/events-20261019T203956-16e8278e0ae8.jsonl.gz",
+          "bytes": 47180,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=20/events-20261019T204657-d7caa762b137.jsonl.gz",
+          "bytes": 15887,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=20/events-20261019T204936-36e4a4003752.jsonl.gz",
+          "bytes": 27463,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=20/events-20261019T205459-532ea6241513.jsonl.gz",
+          "bytes": 24646,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=21/events-20261019T210010-5426195baff8.jsonl.gz",
+          "bytes": 19271,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=21/events-20261019T210332-cce34f70bd90.jsonl.gz",
+          "bytes": 6987,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=21/events-20261019T210416-451558299066.jsonl.gz",
+          "bytes": 57456,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=21/events-20261019T211413-5763e18b0ddb.jsonl.gz",
+          "bytes": 1969517,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=21/events-20261019T212434-556d7398144e.jsonl.gz",
+          "bytes": 571092,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=21/events-20261019T213939-608fcfa46120.jsonl.gz",
+          "bytes": 425884,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=21/events-20261019T215443-84532a71c3ab.jsonl.gz",
+          "bytes": 157316,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=22/events-20261019T220000-fdc86acb5961.jsonl.gz",
+          "bytes": 321672,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=22/events-20261019T220946-dd94d2d65d8c.jsonl.gz",
+          "bytes": 427142,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=22/events-20261019T222451-21eaccb28da5.jsonl.gz",
+          "bytes": 145613,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=22/events-20261019T223047-1fc14bddd8a4.jsonl.gz",
+          "bytes": 149422,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=22/events-20261019T223607-d4d3cb67ab21.jsonl.gz",
+          "bytes": 74099,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=22/events-20261019T223738-fb9f687398c0.jsonl.gz",
+          "bytes": 24856,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=22/events-20261019T223815-dc48f87a1b83.jsonl.gz",
+          "bytes": 103764,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=22/events-20261019T224049-30932f980516.jsonl.gz",
+          "bytes": 69181,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=22/events-20261019T224229-4e3534d1cb41.jsonl.gz",
+          "bytes": 192595,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=22/events-20261019T224723-95afa2dabfc5.jsonl.gz",
+          "bytes": 107966,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=22/events-20261019T225019-deb352f10e17.jsonl.gz",
+          "bytes": 198619,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=22/events-20261019T225525-c8b088b24102.jsonl.gz",
+          "bytes": 45557,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=22/events-20261019T225617-925502f1d899.jsonl.gz",
+          "bytes": 173583,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=23/events-20261019T230001-676932646d6c.jsonl.gz",
+          "bytes": 438177,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=23/events-20261019T231010-8f950139ed92.jsonl.gz",
+          "bytes": 595154,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=23/events-20261019T232516-bd4e0d373ad4.jsonl.gz",
+          "bytes": 459244,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=23/events-20261019T234020-c849de61baab.jsonl.gz",
+          "bytes": 391380,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-19/hour=23/events-20261019T235523-5f215f52954f.jsonl.gz",
+          "bytes": 88944,
+          "layer": "stream",
+          "day": "2026-10-19"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-20/hour=00/events-20261020T000000-086c735600f4.jsonl.gz",
+          "bytes": 58232,
+          "layer": "stream",
+          "day": "2026-10-20"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-20/hour=00/events-20261020T000104-0f921ce163bc.jsonl.gz",
+          "bytes": 45009,
+          "layer": "stream",
+          "day": "2026-10-20"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-20/hour=00/events-20261020T000220-2bfd6fe873c5.jsonl.gz",
+          "bytes": 404349,
+          "layer": "stream",
+          "day": "2026-10-20"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-20/hour=00/events-20261020T001723-6d9b133b8706.jsonl.gz",
+          "bytes": 501510,
+          "layer": "stream",
+          "day": "2026-10-20"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-20/hour=00/events-20261020T003228-7b6eaef1a813.jsonl.gz",
+          "bytes": 509467,
+          "layer": "stream",
+          "day": "2026-10-20"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-20/hour=00/events-20261020T004445-743f31a160eb.jsonl.gz",
+          "bytes": 609652,
+          "layer": "stream",
+          "day": "2026-10-20"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-20/hour=00/events-20261020T005950-3ca29b37e6da.jsonl.gz",
+          "bytes": 10873,
+          "layer": "stream",
+          "day": "2026-10-20"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-20/hour=01/events-20261020T010000-00ff878004d2.jsonl.gz",
+          "bytes": 360107,
+          "layer": "stream",
+          "day": "2026-10-20"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-20/hour=01/events-20261020T010900-500744c505ee.jsonl.gz",
+          "bytes": 306052,
+          "layer": "stream",
+          "day": "2026-10-20"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-20/hour=01/events-20261020T011744-0f634510b9e3.jsonl.gz",
+          "bytes": 596108,
+          "layer": "stream",
+          "day": "2026-10-20"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-20/hour=01/events-20261020T013250-dc2772edc26c.jsonl.gz",
+          "bytes": 89251,
+          "layer": "stream",
+          "day": "2026-10-20"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-20/hour=01/events-20261020T013515-78db64a854c0.jsonl.gz",
+          "bytes": 602137,
+          "layer": "stream",
+          "day": "2026-10-20"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-20/hour=01/events-20261020T015019-a80a58d66614.jsonl.gz",
+          "bytes": 358504,
+          "layer": "stream",
+          "day": "2026-10-20"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-20/hour=02/events-20261020T020000-6d40eb2b76dc.jsonl.gz",
+          "bytes": 29037,
+          "layer": "stream",
+          "day": "2026-10-20"
+        }
+      ],
+      "output": "s3://lake/clean/events/event_date=2026-10-19/events.parquet",
+      "output_bytes": 19858431,
+      "sha256": "e855af09998d63b26d48639f79e50fbedd8c85f178160d0366c0a3074240cfaa",
+      "stats": {
+        "day": "2026-10-19",
+        "input_rows": 288698,
+        "raw_partition_D_rows": 260938,
+        "event_D_rows_before_rules": 260938,
+        "invalid_D_or_unknown_time_rows": 0,
+        "valid_D_rows_before_dedup": 260938,
+        "late_stream_Dplus1_rows": 0,
+        "history_received_late_rows": 0,
+        "clean_rows": 260938,
+        "duplicate_D_rows_removed": 0
+      },
+      "invalid_reasons": {},
+      "stale_files_removed": 0,
+      "elapsed_seconds": 22.828
+    },
+    {
+      "day": "2026-10-20",
+      "status": "pending",
+      "reason": "raw_Dplus1_absent",
+      "inputs": [
+        {
+          "key": "raw/stream/dt=2026-10-20/hour=00/events-20261020T000000-086c735600f4.jsonl.gz",
+          "bytes": 58232,
+          "layer": "stream",
+          "day": "2026-10-20"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-20/hour=00/events-20261020T000104-0f921ce163bc.jsonl.gz",
+          "bytes": 45009,
+          "layer": "stream",
+          "day": "2026-10-20"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-20/hour=00/events-20261020T000220-2bfd6fe873c5.jsonl.gz",
+          "bytes": 404349,
+          "layer": "stream",
+          "day": "2026-10-20"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-20/hour=00/events-20261020T001723-6d9b133b8706.jsonl.gz",
+          "bytes": 501510,
+          "layer": "stream",
+          "day": "2026-10-20"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-20/hour=00/events-20261020T003228-7b6eaef1a813.jsonl.gz",
+          "bytes": 509467,
+          "layer": "stream",
+          "day": "2026-10-20"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-20/hour=00/events-20261020T004445-743f31a160eb.jsonl.gz",
+          "bytes": 609652,
+          "layer": "stream",
+          "day": "2026-10-20"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-20/hour=00/events-20261020T005950-3ca29b37e6da.jsonl.gz",
+          "bytes": 10873,
+          "layer": "stream",
+          "day": "2026-10-20"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-20/hour=01/events-20261020T010000-00ff878004d2.jsonl.gz",
+          "bytes": 360107,
+          "layer": "stream",
+          "day": "2026-10-20"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-20/hour=01/events-20261020T010900-500744c505ee.jsonl.gz",
+          "bytes": 306052,
+          "layer": "stream",
+          "day": "2026-10-20"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-20/hour=01/events-20261020T011744-0f634510b9e3.jsonl.gz",
+          "bytes": 596108,
+          "layer": "stream",
+          "day": "2026-10-20"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-20/hour=01/events-20261020T013250-dc2772edc26c.jsonl.gz",
+          "bytes": 89251,
+          "layer": "stream",
+          "day": "2026-10-20"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-20/hour=01/events-20261020T013515-78db64a854c0.jsonl.gz",
+          "bytes": 602137,
+          "layer": "stream",
+          "day": "2026-10-20"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-20/hour=01/events-20261020T015019-a80a58d66614.jsonl.gz",
+          "bytes": 358504,
+          "layer": "stream",
+          "day": "2026-10-20"
+        },
+        {
+          "key": "raw/stream/dt=2026-10-20/hour=02/events-20261020T020000-6d40eb2b76dc.jsonl.gz",
+          "bytes": 29037,
+          "layer": "stream",
+          "day": "2026-10-20"
+        }
+      ]
+    }
+  ]
+}
