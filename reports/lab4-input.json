@@ -1,0 +1,19 @@
+{
+  "asset_id": 815176255,
+  "sha256": "6382b92ff089f7a4a658ce2848ceaf885d244e4158341bb5bbaaa6fb021421e8",
+  "days": [
+    "2026-10-12",
+    "2026-10-13",
+    "2026-10-14",
+    "2026-10-15",
+    "2026-10-16",
+    "2026-10-17",
+    "2026-10-18",
+    "2026-10-19"
+  ],
+  "query_day": "2026-10-18",
+  "last_day": "2026-10-19",
+  "bytes": 180069830,
+  "source": "existing LR1 raw tar -> actual LR3 SeaweedFS clean; no source contacts",
+  "private_release_id": 464141737
+}

@@ -2,6 +2,15 @@ name: LR4 saved-data integration
 on:
   push:
     branches: [lab1-wikimedia-enwiki]
+    paths:
+      - .github/workflows/lab4-integration.yml
+      - jobs/lab4*
+      - jobs/iceberg_load.sql
+      - jobs/maintenance.sql
+      - conf/spark/spark-defaults.conf
+      - reports/lab4-input.json
+      - compose*.yaml
+      - services/**
   workflow_dispatch:
     inputs:
       input_mode:
