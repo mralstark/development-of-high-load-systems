@@ -1,0 +1,6692 @@
+{
+  "duckdb_version": "1.5.5",
+  "source_contacts": 0,
+  "raw": "E:\\CodexLabs\\variant025\\lab2-4\\data\\raw",
+  "parquet": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\parquet\\events",
+  "status": "complete",
+  "schema_inference": {
+    "auto_inference_sample_size": 20480,
+    "auto_inference_maximum_sample_files": 8,
+    "auto_inference_union_by_name": false,
+    "auto_inference_total_source_files": 366,
+    "auto_inference_selected_files": [
+      "data\\raw\\history\\dt=2026-10-12\\events-20261019T000447-a8d9feb78c41.jsonl.gz",
+      "data\\raw\\history\\dt=2026-10-14\\events-20261019T003711-481a97d4ca6f.jsonl.gz",
+      "data\\raw\\history\\dt=2026-10-16\\events-20261019T011128-2d764512fd52.jsonl.gz",
+      "data\\raw\\history\\dt=2026-10-19\\events-20261019T014311-75d99d401e9a.jsonl.gz",
+      "data\\raw\\stream\\dt=2026-10-19\\hour=01\\events-20261019T014554-b02f098bffb4.jsonl.gz",
+      "data\\raw\\stream\\dt=2026-10-19\\hour=11\\events-20261019T110000-acb349061876.jsonl.gz",
+      "data\\raw\\stream\\dt=2026-10-19\\hour=19\\events-20261019T192810-1ab29bb8e074.jsonl.gz",
+      "data\\raw\\stream\\dt=2026-10-20\\hour=02\\events-20261020T020000-6d40eb2b76dc.jsonl.gz"
+    ],
+    "inference_note": "Bounded automatic schema sample from at most eight explicitly selected history/stream files, without per-file schema union. This diagnostic can miss fields/types in other files; explicit-schema conversion and hourly counts still read every source row.",
+    "inferred_fields": [
+      {
+        "field": "$schema",
+        "duckdb_type": "VARCHAR",
+        "nullable": "YES"
+      },
+      {
+        "field": "meta",
+        "duckdb_type": "STRUCT(uri VARCHAR, request_id UUID, id UUID, \"domain\" VARCHAR, stream VARCHAR, dt TIMESTAMP, topic VARCHAR, \"partition\" BIGINT, \"offset\" BIGINT)",
+        "nullable": "YES"
+      },
+      {
+        "field": "type",
+        "duckdb_type": "VARCHAR",
+        "nullable": "YES"
+      },
+      {
+        "field": "namespace",
+        "duckdb_type": "HUGEINT",
+        "nullable": "YES"
+      },
+      {
+        "field": "title",
+        "duckdb_type": "VARCHAR",
+        "nullable": "YES"
+      },
+      {
+        "field": "title_url",
+        "duckdb_type": "VARCHAR",
+        "nullable": "YES"
+      },
+      {
+        "field": "comment",
+        "duckdb_type": "VARCHAR",
+        "nullable": "YES"
+      },
+      {
+        "field": "timestamp",
+        "duckdb_type": "BIGINT",
+        "nullable": "YES"
+      },
+      {
+        "field": "user",
+        "duckdb_type": "VARCHAR",
+        "nullable": "YES"
+      },
+      {
+        "field": "bot",
+        "duckdb_type": "BOOLEAN",
+        "nullable": "YES"
+      },
+      {
+        "field": "log_id",
+        "duckdb_type": "BIGINT",
+        "nullable": "YES"
+      },
+      {
+        "field": "log_type",
+        "duckdb_type": "VARCHAR",
+        "nullable": "YES"
+      },
+      {
+        "field": "log_action",
+        "duckdb_type": "VARCHAR",
+        "nullable": "YES"
+      },
+      {
+        "field": "log_params",
+        "duckdb_type": "JSON",
+        "nullable": "YES"
+      },
+      {
+        "field": "log_action_comment",
+        "duckdb_type": "VARCHAR",
+        "nullable": "YES"
+      },
+      {
+        "field": "server_url",
+        "duckdb_type": "VARCHAR",
+        "nullable": "YES"
+      },
+      {
+        "field": "server_name",
+        "duckdb_type": "VARCHAR",
+        "nullable": "YES"
+      },
+      {
+        "field": "server_script_path",
+        "duckdb_type": "VARCHAR",
+        "nullable": "YES"
+      },
+      {
+        "field": "wiki",
+        "duckdb_type": "VARCHAR",
+        "nullable": "YES"
+      },
+      {
+        "field": "parsedcomment",
+        "duckdb_type": "VARCHAR",
+        "nullable": "YES"
+      },
+      {
+        "field": "event_key",
+        "duckdb_type": "UUID",
+        "nullable": "YES"
+      },
+      {
+        "field": "event_time",
+        "duckdb_type": "TIMESTAMP",
+        "nullable": "YES"
+      },
+      {
+        "field": "received_at",
+        "duckdb_type": "TIMESTAMP",
+        "nullable": "YES"
+      },
+      {
+        "field": "source",
+        "duckdb_type": "VARCHAR",
+        "nullable": "YES"
+      },
+      {
+        "field": "id",
+        "duckdb_type": "BIGINT",
+        "nullable": "YES"
+      },
+      {
+        "field": "notify_url",
+        "duckdb_type": "VARCHAR",
+        "nullable": "YES"
+      },
+      {
+        "field": "minor",
+        "duckdb_type": "BOOLEAN",
+        "nullable": "YES"
+      },
+      {
+        "field": "length",
+        "duckdb_type": "STRUCT(\"old\" BIGINT, \"new\" BIGINT)",
+        "nullable": "YES"
+      },
+      {
+        "field": "revision",
+        "duckdb_type": "STRUCT(\"old\" BIGINT, \"new\" BIGINT)",
+        "nullable": "YES"
+      },
+      {
+        "field": "patrolled",
+        "duckdb_type": "BOOLEAN",
+        "nullable": "YES"
+      }
+    ]
+  },
+  "completed_stage": "cli_timer_on",
+  "conversion": {
+    "raw_files": 366,
+    "raw_rows": 2439168,
+    "unique_source_keys": 2439168,
+    "duplicate_source_rows": 0,
+    "parquet_rows": 2439168,
+    "unique_parquet_keys": 2439168,
+    "parquet_files": 10,
+    "new_v2_day": "2026-10-20",
+    "older_files": 8,
+    "older_partitions_unchanged_after_v2": true,
+    "old_physical_files_have_no_bot": true,
+    "old_bot_values_null": true,
+    "repeat_rows": 2439168,
+    "repeat_unique_keys": 2439168,
+    "repeat_did_not_append": true,
+    "elapsed_seconds": 111.50103399995714
+  },
+  "inspection": {
+    "auto_inference_sample_size": 20480,
+    "auto_inference_maximum_sample_files": 8,
+    "auto_inference_union_by_name": false,
+    "auto_inference_total_source_files": 366,
+    "auto_inference_selected_files": [
+      "data\\raw\\history\\dt=2026-10-12\\events-20261019T000447-a8d9feb78c41.jsonl.gz",
+      "data\\raw\\history\\dt=2026-10-14\\events-20261019T003711-481a97d4ca6f.jsonl.gz",
+      "data\\raw\\history\\dt=2026-10-16\\events-20261019T011128-2d764512fd52.jsonl.gz",
+      "data\\raw\\history\\dt=2026-10-19\\events-20261019T014311-75d99d401e9a.jsonl.gz",
+      "data\\raw\\stream\\dt=2026-10-19\\hour=01\\events-20261019T014554-b02f098bffb4.jsonl.gz",
+      "data\\raw\\stream\\dt=2026-10-19\\hour=11\\events-20261019T110000-acb349061876.jsonl.gz",
+      "data\\raw\\stream\\dt=2026-10-19\\hour=19\\events-20261019T192810-1ab29bb8e074.jsonl.gz",
+      "data\\raw\\stream\\dt=2026-10-20\\hour=02\\events-20261020T020000-6d40eb2b76dc.jsonl.gz"
+    ],
+    "inference_note": "Bounded automatic schema sample from at most eight explicitly selected history/stream files, without per-file schema union. This diagnostic can miss fields/types in other files; explicit-schema conversion and hourly counts still read every source row.",
+    "inferred_fields": [
+      {
+        "field": "$schema",
+        "duckdb_type": "VARCHAR",
+        "nullable": "YES"
+      },
+      {
+        "field": "meta",
+        "duckdb_type": "STRUCT(uri VARCHAR, request_id UUID, id UUID, \"domain\" VARCHAR, stream VARCHAR, dt TIMESTAMP, topic VARCHAR, \"partition\" BIGINT, \"offset\" BIGINT)",
+        "nullable": "YES"
+      },
+      {
+        "field": "type",
+        "duckdb_type": "VARCHAR",
+        "nullable": "YES"
+      },
+      {
+        "field": "namespace",
+        "duckdb_type": "HUGEINT",
+        "nullable": "YES"
+      },
+      {
+        "field": "title",
+        "duckdb_type": "VARCHAR",
+        "nullable": "YES"
+      },
+      {
+        "field": "title_url",
+        "duckdb_type": "VARCHAR",
+        "nullable": "YES"
+      },
+      {
+        "field": "comment",
+        "duckdb_type": "VARCHAR",
+        "nullable": "YES"
+      },
+      {
+        "field": "timestamp",
+        "duckdb_type": "BIGINT",
+        "nullable": "YES"
+      },
+      {
+        "field": "user",
+        "duckdb_type": "VARCHAR",
+        "nullable": "YES"
+      },
+      {
+        "field": "bot",
+        "duckdb_type": "BOOLEAN",
+        "nullable": "YES"
+      },
+      {
+        "field": "log_id",
+        "duckdb_type": "BIGINT",
+        "nullable": "YES"
+      },
+      {
+        "field": "log_type",
+        "duckdb_type": "VARCHAR",
+        "nullable": "YES"
+      },
+      {
+        "field": "log_action",
+        "duckdb_type": "VARCHAR",
+        "nullable": "YES"
+      },
+      {
+        "field": "log_params",
+        "duckdb_type": "JSON",
+        "nullable": "YES"
+      },
+      {
+        "field": "log_action_comment",
+        "duckdb_type": "VARCHAR",
+        "nullable": "YES"
+      },
+      {
+        "field": "server_url",
+        "duckdb_type": "VARCHAR",
+        "nullable": "YES"
+      },
+      {
+        "field": "server_name",
+        "duckdb_type": "VARCHAR",
+        "nullable": "YES"
+      },
+      {
+        "field": "server_script_path",
+        "duckdb_type": "VARCHAR",
+        "nullable": "YES"
+      },
+      {
+        "field": "wiki",
+        "duckdb_type": "VARCHAR",
+        "nullable": "YES"
+      },
+      {
+        "field": "parsedcomment",
+        "duckdb_type": "VARCHAR",
+        "nullable": "YES"
+      },
+      {
+        "field": "event_key",
+        "duckdb_type": "UUID",
+        "nullable": "YES"
+      },
+      {
+        "field": "event_time",
+        "duckdb_type": "TIMESTAMP",
+        "nullable": "YES"
+      },
+      {
+        "field": "received_at",
+        "duckdb_type": "TIMESTAMP",
+        "nullable": "YES"
+      },
+      {
+        "field": "source",
+        "duckdb_type": "VARCHAR",
+        "nullable": "YES"
+      },
+      {
+        "field": "id",
+        "duckdb_type": "BIGINT",
+        "nullable": "YES"
+      },
+      {
+        "field": "notify_url",
+        "duckdb_type": "VARCHAR",
+        "nullable": "YES"
+      },
+      {
+        "field": "minor",
+        "duckdb_type": "BOOLEAN",
+        "nullable": "YES"
+      },
+      {
+        "field": "length",
+        "duckdb_type": "STRUCT(\"old\" BIGINT, \"new\" BIGINT)",
+        "nullable": "YES"
+      },
+      {
+        "field": "revision",
+        "duckdb_type": "STRUCT(\"old\" BIGINT, \"new\" BIGINT)",
+        "nullable": "YES"
+      },
+      {
+        "field": "patrolled",
+        "duckdb_type": "BOOLEAN",
+        "nullable": "YES"
+      }
+    ],
+    "typed_event_time": "TIMESTAMP WITH TIME ZONE, UTC; values retain millisecond precision",
+    "hourly_counts": [
+      {
+        "hour": "2026-10-12 00:00:00+00:00",
+        "events": 15342
+      },
+      {
+        "hour": "2026-10-12 01:00:00+00:00",
+        "events": 22632
+      },
+      {
+        "hour": "2026-10-12 02:00:00+00:00",
+        "events": 21129
+      },
+      {
+        "hour": "2026-10-12 03:00:00+00:00",
+        "events": 12619
+      },
+      {
+        "hour": "2026-10-12 04:00:00+00:00",
+        "events": 15823
+      },
+      {
+        "hour": "2026-10-12 05:00:00+00:00",
+        "events": 16716
+      },
+      {
+        "hour": "2026-10-12 06:00:00+00:00",
+        "events": 12474
+      },
+      {
+        "hour": "2026-10-12 07:00:00+00:00",
+        "events": 11356
+      },
+      {
+        "hour": "2026-10-12 08:00:00+00:00",
+        "events": 10007
+      },
+      {
+        "hour": "2026-10-12 09:00:00+00:00",
+        "events": 11263
+      },
+      {
+        "hour": "2026-10-12 10:00:00+00:00",
+        "events": 7048
+      },
+      {
+        "hour": "2026-10-12 11:00:00+00:00",
+        "events": 16020
+      },
+      {
+        "hour": "2026-10-12 12:00:00+00:00",
+        "events": 13473
+      },
+      {
+        "hour": "2026-10-12 13:00:00+00:00",
+        "events": 10865
+      },
+      {
+        "hour": "2026-10-12 14:00:00+00:00",
+        "events": 10301
+      },
+      {
+        "hour": "2026-10-12 15:00:00+00:00",
+        "events": 13740
+      },
+      {
+        "hour": "2026-10-12 16:00:00+00:00",
+        "events": 11403
+      },
+      {
+        "hour": "2026-10-12 17:00:00+00:00",
+        "events": 12785
+      },
+      {
+        "hour": "2026-10-12 18:00:00+00:00",
+        "events": 11569
+      },
+      {
+        "hour": "2026-10-12 19:00:00+00:00",
+        "events": 11832
+      },
+      {
+        "hour": "2026-10-12 20:00:00+00:00",
+        "events": 12214
+      },
+      {
+        "hour": "2026-10-12 21:00:00+00:00",
+        "events": 17505
+      },
+      {
+        "hour": "2026-10-12 22:00:00+00:00",
+        "events": 11868
+      },
+      {
+        "hour": "2026-10-12 23:00:00+00:00",
+        "events": 13615
+      },
+      {
+        "hour": "2026-10-13 00:00:00+00:00",
+        "events": 13432
+      },
+      {
+        "hour": "2026-10-13 01:00:00+00:00",
+        "events": 13448
+      },
+      {
+        "hour": "2026-10-13 02:00:00+00:00",
+        "events": 13637
+      },
+      {
+        "hour": "2026-10-13 03:00:00+00:00",
+        "events": 12826
+      },
+      {
+        "hour": "2026-10-13 04:00:00+00:00",
+        "events": 8404
+      },
+      {
+        "hour": "2026-10-13 05:00:00+00:00",
+        "events": 7686
+      },
+      {
+        "hour": "2026-10-13 06:00:00+00:00",
+        "events": 7014
+      },
+      {
+        "hour": "2026-10-13 07:00:00+00:00",
+        "events": 9714
+      },
+      {
+        "hour": "2026-10-13 08:00:00+00:00",
+        "events": 7678
+      },
+      {
+        "hour": "2026-10-13 09:00:00+00:00",
+        "events": 8068
+      },
+      {
+        "hour": "2026-10-13 10:00:00+00:00",
+        "events": 8912
+      },
+      {
+        "hour": "2026-10-13 11:00:00+00:00",
+        "events": 14047
+      },
+      {
+        "hour": "2026-10-13 12:00:00+00:00",
+        "events": 12234
+      },
+      {
+        "hour": "2026-10-13 13:00:00+00:00",
+        "events": 14346
+      },
+      {
+        "hour": "2026-10-13 14:00:00+00:00",
+        "events": 14012
+      },
+      {
+        "hour": "2026-10-13 15:00:00+00:00",
+        "events": 12102
+      },
+      {
+        "hour": "2026-10-13 16:00:00+00:00",
+        "events": 14108
+      },
+      {
+        "hour": "2026-10-13 17:00:00+00:00",
+        "events": 13119
+      },
+      {
+        "hour": "2026-10-13 18:00:00+00:00",
+        "events": 15030
+      },
+      {
+        "hour": "2026-10-13 19:00:00+00:00",
+        "events": 13631
+      },
+      {
+        "hour": "2026-10-13 20:00:00+00:00",
+        "events": 13906
+      },
+      {
+        "hour": "2026-10-13 21:00:00+00:00",
+        "events": 13231
+      },
+      {
+        "hour": "2026-10-13 22:00:00+00:00",
+        "events": 13933
+      },
+      {
+        "hour": "2026-10-13 23:00:00+00:00",
+        "events": 10989
+      },
+      {
+        "hour": "2026-10-14 00:00:00+00:00",
+        "events": 11867
+      },
+      {
+        "hour": "2026-10-14 01:00:00+00:00",
+        "events": 18174
+      },
+      {
+        "hour": "2026-10-14 02:00:00+00:00",
+        "events": 13465
+      },
+      {
+        "hour": "2026-10-14 03:00:00+00:00",
+        "events": 17634
+      },
+      {
+        "hour": "2026-10-14 04:00:00+00:00",
+        "events": 20682
+      },
+      {
+        "hour": "2026-10-14 05:00:00+00:00",
+        "events": 14880
+      },
+      {
+        "hour": "2026-10-14 06:00:00+00:00",
+        "events": 7053
+      },
+      {
+        "hour": "2026-10-14 07:00:00+00:00",
+        "events": 8864
+      },
+      {
+        "hour": "2026-10-14 08:00:00+00:00",
+        "events": 8929
+      },
+      {
+        "hour": "2026-10-14 09:00:00+00:00",
+        "events": 8579
+      },
+      {
+        "hour": "2026-10-14 10:00:00+00:00",
+        "events": 10128
+      },
+      {
+        "hour": "2026-10-14 11:00:00+00:00",
+        "events": 10959
+      },
+      {
+        "hour": "2026-10-14 12:00:00+00:00",
+        "events": 13264
+      },
+      {
+        "hour": "2026-10-14 13:00:00+00:00",
+        "events": 11235
+      },
+      {
+        "hour": "2026-10-14 14:00:00+00:00",
+        "events": 12934
+      },
+      {
+        "hour": "2026-10-14 15:00:00+00:00",
+        "events": 13317
+      },
+      {
+        "hour": "2026-10-14 16:00:00+00:00",
+        "events": 12789
+      },
+      {
+        "hour": "2026-10-14 17:00:00+00:00",
+        "events": 19068
+      },
+      {
+        "hour": "2026-10-14 18:00:00+00:00",
+        "events": 15151
+      },
+      {
+        "hour": "2026-10-14 19:00:00+00:00",
+        "events": 20986
+      },
+      {
+        "hour": "2026-10-14 20:00:00+00:00",
+        "events": 20729
+      },
+      {
+        "hour": "2026-10-14 21:00:00+00:00",
+        "events": 16884
+      },
+      {
+        "hour": "2026-10-14 22:00:00+00:00",
+        "events": 17200
+      },
+      {
+        "hour": "2026-10-14 23:00:00+00:00",
+        "events": 14241
+      },
+      {
+        "hour": "2026-10-15 00:00:00+00:00",
+        "events": 15975
+      },
+      {
+        "hour": "2026-10-15 01:00:00+00:00",
+        "events": 19215
+      },
+      {
+        "hour": "2026-10-15 02:00:00+00:00",
+        "events": 16844
+      },
+      {
+        "hour": "2026-10-15 03:00:00+00:00",
+        "events": 15047
+      },
+      {
+        "hour": "2026-10-15 04:00:00+00:00",
+        "events": 14354
+      },
+      {
+        "hour": "2026-10-15 05:00:00+00:00",
+        "events": 8140
+      },
+      {
+        "hour": "2026-10-15 06:00:00+00:00",
+        "events": 6764
+      },
+      {
+        "hour": "2026-10-15 07:00:00+00:00",
+        "events": 7649
+      },
+      {
+        "hour": "2026-10-15 08:00:00+00:00",
+        "events": 7249
+      },
+      {
+        "hour": "2026-10-15 09:00:00+00:00",
+        "events": 7100
+      },
+      {
+        "hour": "2026-10-15 10:00:00+00:00",
+        "events": 7490
+      },
+      {
+        "hour": "2026-10-15 11:00:00+00:00",
+        "events": 8433
+      },
+      {
+        "hour": "2026-10-15 12:00:00+00:00",
+        "events": 13340
+      },
+      {
+        "hour": "2026-10-15 13:00:00+00:00",
+        "events": 20542
+      },
+      {
+        "hour": "2026-10-15 14:00:00+00:00",
+        "events": 23462
+      },
+      {
+        "hour": "2026-10-15 15:00:00+00:00",
+        "events": 17161
+      },
+      {
+        "hour": "2026-10-15 16:00:00+00:00",
+        "events": 17169
+      },
+      {
+        "hour": "2026-10-15 17:00:00+00:00",
+        "events": 21547
+      },
+      {
+        "hour": "2026-10-15 18:00:00+00:00",
+        "events": 19813
+      },
+      {
+        "hour": "2026-10-15 19:00:00+00:00",
+        "events": 23917
+      },
+      {
+        "hour": "2026-10-15 20:00:00+00:00",
+        "events": 16329
+      },
+      {
+        "hour": "2026-10-15 21:00:00+00:00",
+        "events": 13724
+      },
+      {
+        "hour": "2026-10-15 22:00:00+00:00",
+        "events": 16938
+      },
+      {
+        "hour": "2026-10-15 23:00:00+00:00",
+        "events": 9994
+      },
+      {
+        "hour": "2026-10-16 00:00:00+00:00",
+        "events": 11579
+      },
+      {
+        "hour": "2026-10-16 01:00:00+00:00",
+        "events": 11513
+      },
+      {
+        "hour": "2026-10-16 02:00:00+00:00",
+        "events": 9374
+      },
+      {
+        "hour": "2026-10-16 03:00:00+00:00",
+        "events": 10829
+      },
+      {
+        "hour": "2026-10-16 04:00:00+00:00",
+        "events": 10799
+      },
+      {
+        "hour": "2026-10-16 05:00:00+00:00",
+        "events": 11004
+      },
+      {
+        "hour": "2026-10-16 06:00:00+00:00",
+        "events": 14634
+      },
+      {
+        "hour": "2026-10-16 07:00:00+00:00",
+        "events": 10589
+      },
+      {
+        "hour": "2026-10-16 08:00:00+00:00",
+        "events": 7615
+      },
+      {
+        "hour": "2026-10-16 09:00:00+00:00",
+        "events": 6891
+      },
+      {
+        "hour": "2026-10-16 10:00:00+00:00",
+        "events": 7596
+      },
+      {
+        "hour": "2026-10-16 11:00:00+00:00",
+        "events": 9745
+      },
+      {
+        "hour": "2026-10-16 12:00:00+00:00",
+        "events": 10919
+      },
+      {
+        "hour": "2026-10-16 13:00:00+00:00",
+        "events": 10270
+      },
+      {
+        "hour": "2026-10-16 14:00:00+00:00",
+        "events": 13802
+      },
+      {
+        "hour": "2026-10-16 15:00:00+00:00",
+        "events": 12885
+      },
+      {
+        "hour": "2026-10-16 16:00:00+00:00",
+        "events": 13277
+      },
+      {
+        "hour": "2026-10-16 17:00:00+00:00",
+        "events": 15369
+      },
+      {
+        "hour": "2026-10-16 18:00:00+00:00",
+        "events": 15976
+      },
+      {
+        "hour": "2026-10-16 19:00:00+00:00",
+        "events": 11573
+      },
+      {
+        "hour": "2026-10-16 20:00:00+00:00",
+        "events": 11273
+      },
+      {
+        "hour": "2026-10-16 21:00:00+00:00",
+        "events": 12745
+      },
+      {
+        "hour": "2026-10-16 22:00:00+00:00",
+        "events": 15600
+      },
+      {
+        "hour": "2026-10-16 23:00:00+00:00",
+        "events": 10614
+      },
+      {
+        "hour": "2026-10-17 00:00:00+00:00",
+        "events": 16753
+      },
+      {
+        "hour": "2026-10-17 01:00:00+00:00",
+        "events": 21235
+      },
+      {
+        "hour": "2026-10-17 02:00:00+00:00",
+        "events": 11922
+      },
+      {
+        "hour": "2026-10-17 03:00:00+00:00",
+        "events": 12795
+      },
+      {
+        "hour": "2026-10-17 04:00:00+00:00",
+        "events": 15830
+      },
+      {
+        "hour": "2026-10-17 05:00:00+00:00",
+        "events": 13904
+      },
+      {
+        "hour": "2026-10-17 06:00:00+00:00",
+        "events": 14667
+      },
+      {
+        "hour": "2026-10-17 07:00:00+00:00",
+        "events": 16733
+      },
+      {
+        "hour": "2026-10-17 08:00:00+00:00",
+        "events": 17882
+      },
+      {
+        "hour": "2026-10-17 09:00:00+00:00",
+        "events": 10423
+      },
+      {
+        "hour": "2026-10-17 10:00:00+00:00",
+        "events": 9209
+      },
+      {
+        "hour": "2026-10-17 11:00:00+00:00",
+        "events": 13502
+      },
+      {
+        "hour": "2026-10-17 12:00:00+00:00",
+        "events": 12093
+      },
+      {
+        "hour": "2026-10-17 13:00:00+00:00",
+        "events": 10990
+      },
+      {
+        "hour": "2026-10-17 14:00:00+00:00",
+        "events": 13746
+      },
+      {
+        "hour": "2026-10-17 15:00:00+00:00",
+        "events": 11540
+      },
+      {
+        "hour": "2026-10-17 16:00:00+00:00",
+        "events": 11453
+      },
+      {
+        "hour": "2026-10-17 17:00:00+00:00",
+        "events": 12143
+      },
+      {
+        "hour": "2026-10-17 18:00:00+00:00",
+        "events": 12750
+      },
+      {
+        "hour": "2026-10-17 19:00:00+00:00",
+        "events": 15274
+      },
+      {
+        "hour": "2026-10-17 20:00:00+00:00",
+        "events": 11330
+      },
+      {
+        "hour": "2026-10-17 21:00:00+00:00",
+        "events": 12681
+      },
+      {
+        "hour": "2026-10-17 22:00:00+00:00",
+        "events": 13330
+      },
+      {
+        "hour": "2026-10-17 23:00:00+00:00",
+        "events": 8941
+      },
+      {
+        "hour": "2026-10-18 00:00:00+00:00",
+        "events": 12104
+      },
+      {
+        "hour": "2026-10-18 01:00:00+00:00",
+        "events": 14946
+      },
+      {
+        "hour": "2026-10-18 02:00:00+00:00",
+        "events": 10808
+      },
+      {
+        "hour": "2026-10-18 03:00:00+00:00",
+        "events": 9854
+      },
+      {
+        "hour": "2026-10-18 04:00:00+00:00",
+        "events": 7330
+      },
+      {
+        "hour": "2026-10-18 05:00:00+00:00",
+        "events": 9778
+      },
+      {
+        "hour": "2026-10-18 06:00:00+00:00",
+        "events": 6698
+      },
+      {
+        "hour": "2026-10-18 07:00:00+00:00",
+        "events": 9031
+      },
+      {
+        "hour": "2026-10-18 08:00:00+00:00",
+        "events": 7317
+      },
+      {
+        "hour": "2026-10-18 09:00:00+00:00",
+        "events": 7571
+      },
+      {
+        "hour": "2026-10-18 10:00:00+00:00",
+        "events": 10776
+      },
+      {
+        "hour": "2026-10-18 11:00:00+00:00",
+        "events": 7669
+      },
+      {
+        "hour": "2026-10-18 12:00:00+00:00",
+        "events": 12568
+      },
+      {
+        "hour": "2026-10-18 13:00:00+00:00",
+        "events": 13191
+      },
+      {
+        "hour": "2026-10-18 14:00:00+00:00",
+        "events": 14369
+      },
+      {
+        "hour": "2026-10-18 15:00:00+00:00",
+        "events": 13803
+      },
+      {
+        "hour": "2026-10-18 16:00:00+00:00",
+        "events": 11727
+      },
+      {
+        "hour": "2026-10-18 17:00:00+00:00",
+        "events": 10897
+      },
+      {
+        "hour": "2026-10-18 18:00:00+00:00",
+        "events": 10714
+      },
+      {
+        "hour": "2026-10-18 19:00:00+00:00",
+        "events": 11992
+      },
+      {
+        "hour": "2026-10-18 20:00:00+00:00",
+        "events": 13127
+      },
+      {
+        "hour": "2026-10-18 21:00:00+00:00",
+        "events": 10642
+      },
+      {
+        "hour": "2026-10-18 22:00:00+00:00",
+        "events": 10107
+      },
+      {
+        "hour": "2026-10-18 23:00:00+00:00",
+        "events": 9540
+      },
+      {
+        "hour": "2026-10-19 00:00:00+00:00",
+        "events": 10977
+      },
+      {
+        "hour": "2026-10-19 01:00:00+00:00",
+        "events": 9721
+      },
+      {
+        "hour": "2026-10-19 02:00:00+00:00",
+        "events": 10235
+      },
+      {
+        "hour": "2026-10-19 03:00:00+00:00",
+        "events": 9276
+      },
+      {
+        "hour": "2026-10-19 04:00:00+00:00",
+        "events": 8560
+      },
+      {
+        "hour": "2026-10-19 05:00:00+00:00",
+        "events": 7316
+      },
+      {
+        "hour": "2026-10-19 06:00:00+00:00",
+        "events": 8828
+      },
+      {
+        "hour": "2026-10-19 07:00:00+00:00",
+        "events": 8510
+      },
+      {
+        "hour": "2026-10-19 08:00:00+00:00",
+        "events": 7166
+      },
+      {
+        "hour": "2026-10-19 09:00:00+00:00",
+        "events": 7072
+      },
+      {
+        "hour": "2026-10-19 10:00:00+00:00",
+        "events": 12411
+      },
+      {
+        "hour": "2026-10-19 11:00:00+00:00",
+        "events": 9980
+      },
+      {
+        "hour": "2026-10-19 12:00:00+00:00",
+        "events": 10638
+      },
+      {
+        "hour": "2026-10-19 13:00:00+00:00",
+        "events": 9935
+      },
+      {
+        "hour": "2026-10-19 14:00:00+00:00",
+        "events": 11239
+      },
+      {
+        "hour": "2026-10-19 15:00:00+00:00",
+        "events": 11189
+      },
+      {
+        "hour": "2026-10-19 16:00:00+00:00",
+        "events": 13387
+      },
+      {
+        "hour": "2026-10-19 17:00:00+00:00",
+        "events": 12298
+      },
+      {
+        "hour": "2026-10-19 18:00:00+00:00",
+        "events": 16062
+      },
+      {
+        "hour": "2026-10-19 19:00:00+00:00",
+        "events": 15900
+      },
+      {
+        "hour": "2026-10-19 20:00:00+00:00",
+        "events": 11871
+      },
+      {
+        "hour": "2026-10-19 21:00:00+00:00",
+        "events": 11364
+      },
+      {
+        "hour": "2026-10-19 22:00:00+00:00",
+        "events": 13083
+      },
+      {
+        "hour": "2026-10-19 23:00:00+00:00",
+        "events": 13920
+      },
+      {
+        "hour": "2026-10-20 00:00:00+00:00",
+        "events": 13089
+      },
+      {
+        "hour": "2026-10-20 01:00:00+00:00",
+        "events": 14496
+      },
+      {
+        "hour": "2026-10-20 02:00:00+00:00",
+        "events": 175
+      }
+    ]
+  },
+  "benchmarks": {
+    "day_utc": "2026-10-18",
+    "query": "count events by UTC event hour and type for the same day",
+    "source_mode": "same process, three complete executions per representation; warm OS cache is not cleared",
+    "timer_method": "Python perf_counter wall time; CLI .timer on transcript is generated separately",
+    "raw": {
+      "seconds": [
+        13.181685300020035,
+        9.061054499994498,
+        9.679097399988677
+      ],
+      "median_seconds": 9.679097399988677,
+      "result_rows": 96,
+      "events": 256559,
+      "result": [
+        {
+          "hour": "2026-10-18 00:00:00+00:00",
+          "type": "categorize",
+          "events": 4302
+        },
+        {
+          "hour": "2026-10-18 00:00:00+00:00",
+          "type": "edit",
+          "events": 6126
+        },
+        {
+          "hour": "2026-10-18 00:00:00+00:00",
+          "type": "log",
+          "events": 1039
+        },
+        {
+          "hour": "2026-10-18 00:00:00+00:00",
+          "type": "new",
+          "events": 637
+        },
+        {
+          "hour": "2026-10-18 01:00:00+00:00",
+          "type": "categorize",
+          "events": 7230
+        },
+        {
+          "hour": "2026-10-18 01:00:00+00:00",
+          "type": "edit",
+          "events": 6250
+        },
+        {
+          "hour": "2026-10-18 01:00:00+00:00",
+          "type": "log",
+          "events": 632
+        },
+        {
+          "hour": "2026-10-18 01:00:00+00:00",
+          "type": "new",
+          "events": 834
+        },
+        {
+          "hour": "2026-10-18 02:00:00+00:00",
+          "type": "categorize",
+          "events": 4259
+        },
+        {
+          "hour": "2026-10-18 02:00:00+00:00",
+          "type": "edit",
+          "events": 5427
+        },
+        {
+          "hour": "2026-10-18 02:00:00+00:00",
+          "type": "log",
+          "events": 731
+        },
+        {
+          "hour": "2026-10-18 02:00:00+00:00",
+          "type": "new",
+          "events": 391
+        },
+        {
+          "hour": "2026-10-18 03:00:00+00:00",
+          "type": "categorize",
+          "events": 4181
+        },
+        {
+          "hour": "2026-10-18 03:00:00+00:00",
+          "type": "edit",
+          "events": 4676
+        },
+        {
+          "hour": "2026-10-18 03:00:00+00:00",
+          "type": "log",
+          "events": 607
+        },
+        {
+          "hour": "2026-10-18 03:00:00+00:00",
+          "type": "new",
+          "events": 390
+        },
+        {
+          "hour": "2026-10-18 04:00:00+00:00",
+          "type": "categorize",
+          "events": 2423
+        },
+        {
+          "hour": "2026-10-18 04:00:00+00:00",
+          "type": "edit",
+          "events": 4120
+        },
+        {
+          "hour": "2026-10-18 04:00:00+00:00",
+          "type": "log",
+          "events": 587
+        },
+        {
+          "hour": "2026-10-18 04:00:00+00:00",
+          "type": "new",
+          "events": 200
+        },
+        {
+          "hour": "2026-10-18 05:00:00+00:00",
+          "type": "categorize",
+          "events": 4131
+        },
+        {
+          "hour": "2026-10-18 05:00:00+00:00",
+          "type": "edit",
+          "events": 4695
+        },
+        {
+          "hour": "2026-10-18 05:00:00+00:00",
+          "type": "log",
+          "events": 627
+        },
+        {
+          "hour": "2026-10-18 05:00:00+00:00",
+          "type": "new",
+          "events": 325
+        },
+        {
+          "hour": "2026-10-18 06:00:00+00:00",
+          "type": "categorize",
+          "events": 2342
+        },
+        {
+          "hour": "2026-10-18 06:00:00+00:00",
+          "type": "edit",
+          "events": 3687
+        },
+        {
+          "hour": "2026-10-18 06:00:00+00:00",
+          "type": "log",
+          "events": 527
+        },
+        {
+          "hour": "2026-10-18 06:00:00+00:00",
+          "type": "new",
+          "events": 142
+        },
+        {
+          "hour": "2026-10-18 07:00:00+00:00",
+          "type": "categorize",
+          "events": 3298
+        },
+        {
+          "hour": "2026-10-18 07:00:00+00:00",
+          "type": "edit",
+          "events": 5065
+        },
+        {
+          "hour": "2026-10-18 07:00:00+00:00",
+          "type": "log",
+          "events": 547
+        },
+        {
+          "hour": "2026-10-18 07:00:00+00:00",
+          "type": "new",
+          "events": 121
+        },
+        {
+          "hour": "2026-10-18 08:00:00+00:00",
+          "type": "categorize",
+          "events": 2698
+        },
+        {
+          "hour": "2026-10-18 08:00:00+00:00",
+          "type": "edit",
+          "events": 3774
+        },
+        {
+          "hour": "2026-10-18 08:00:00+00:00",
+          "type": "log",
+          "events": 565
+        },
+        {
+          "hour": "2026-10-18 08:00:00+00:00",
+          "type": "new",
+          "events": 280
+        },
+        {
+          "hour": "2026-10-18 09:00:00+00:00",
+          "type": "categorize",
+          "events": 2100
+        },
+        {
+          "hour": "2026-10-18 09:00:00+00:00",
+          "type": "edit",
+          "events": 4596
+        },
+        {
+          "hour": "2026-10-18 09:00:00+00:00",
+          "type": "log",
+          "events": 709
+        },
+        {
+          "hour": "2026-10-18 09:00:00+00:00",
+          "type": "new",
+          "events": 166
+        },
+        {
+          "hour": "2026-10-18 10:00:00+00:00",
+          "type": "categorize",
+          "events": 2514
+        },
+        {
+          "hour": "2026-10-18 10:00:00+00:00",
+          "type": "edit",
+          "events": 5330
+        },
+        {
+          "hour": "2026-10-18 10:00:00+00:00",
+          "type": "log",
+          "events": 2745
+        },
+        {
+          "hour": "2026-10-18 10:00:00+00:00",
+          "type": "new",
+          "events": 187
+        },
+        {
+          "hour": "2026-10-18 11:00:00+00:00",
+          "type": "categorize",
+          "events": 2519
+        },
+        {
+          "hour": "2026-10-18 11:00:00+00:00",
+          "type": "edit",
+          "events": 3992
+        },
+        {
+          "hour": "2026-10-18 11:00:00+00:00",
+          "type": "log",
+          "events": 973
+        },
+        {
+          "hour": "2026-10-18 11:00:00+00:00",
+          "type": "new",
+          "events": 185
+        },
+        {
+          "hour": "2026-10-18 12:00:00+00:00",
+          "type": "categorize",
+          "events": 4579
+        },
+        {
+          "hour": "2026-10-18 12:00:00+00:00",
+          "type": "edit",
+          "events": 7088
+        },
+        {
+          "hour": "2026-10-18 12:00:00+00:00",
+          "type": "log",
+          "events": 689
+        },
+        {
+          "hour": "2026-10-18 12:00:00+00:00",
+          "type": "new",
+          "events": 212
+        },
+        {
+          "hour": "2026-10-18 13:00:00+00:00",
+          "type": "categorize",
+          "events": 4427
+        },
+        {
+          "hour": "2026-10-18 13:00:00+00:00",
+          "type": "edit",
+          "events": 7612
+        },
+        {
+          "hour": "2026-10-18 13:00:00+00:00",
+          "type": "log",
+          "events": 929
+        },
+        {
+          "hour": "2026-10-18 13:00:00+00:00",
+          "type": "new",
+          "events": 223
+        },
+        {
+          "hour": "2026-10-18 14:00:00+00:00",
+          "type": "categorize",
+          "events": 5133
+        },
+        {
+          "hour": "2026-10-18 14:00:00+00:00",
+          "type": "edit",
+          "events": 8199
+        },
+        {
+          "hour": "2026-10-18 14:00:00+00:00",
+          "type": "log",
+          "events": 805
+        },
+        {
+          "hour": "2026-10-18 14:00:00+00:00",
+          "type": "new",
+          "events": 232
+        },
+        {
+          "hour": "2026-10-18 15:00:00+00:00",
+          "type": "categorize",
+          "events": 4908
+        },
+        {
+          "hour": "2026-10-18 15:00:00+00:00",
+          "type": "edit",
+          "events": 7783
+        },
+        {
+          "hour": "2026-10-18 15:00:00+00:00",
+          "type": "log",
+          "events": 823
+        },
+        {
+          "hour": "2026-10-18 15:00:00+00:00",
+          "type": "new",
+          "events": 289
+        },
+        {
+          "hour": "2026-10-18 16:00:00+00:00",
+          "type": "categorize",
+          "events": 4064
+        },
+        {
+          "hour": "2026-10-18 16:00:00+00:00",
+          "type": "edit",
+          "events": 6463
+        },
+        {
+          "hour": "2026-10-18 16:00:00+00:00",
+          "type": "log",
+          "events": 925
+        },
+        {
+          "hour": "2026-10-18 16:00:00+00:00",
+          "type": "new",
+          "events": 275
+        },
+        {
+          "hour": "2026-10-18 17:00:00+00:00",
+          "type": "categorize",
+          "events": 3659
+        },
+        {
+          "hour": "2026-10-18 17:00:00+00:00",
+          "type": "edit",
+          "events": 6045
+        },
+        {
+          "hour": "2026-10-18 17:00:00+00:00",
+          "type": "log",
+          "events": 922
+        },
+        {
+          "hour": "2026-10-18 17:00:00+00:00",
+          "type": "new",
+          "events": 271
+        },
+        {
+          "hour": "2026-10-18 18:00:00+00:00",
+          "type": "categorize",
+          "events": 3279
+        },
+        {
+          "hour": "2026-10-18 18:00:00+00:00",
+          "type": "edit",
+          "events": 6256
+        },
+        {
+          "hour": "2026-10-18 18:00:00+00:00",
+          "type": "log",
+          "events": 880
+        },
+        {
+          "hour": "2026-10-18 18:00:00+00:00",
+          "type": "new",
+          "events": 299
+        },
+        {
+          "hour": "2026-10-18 19:00:00+00:00",
+          "type": "categorize",
+          "events": 4162
+        },
+        {
+          "hour": "2026-10-18 19:00:00+00:00",
+          "type": "edit",
+          "events": 6694
+        },
+        {
+          "hour": "2026-10-18 19:00:00+00:00",
+          "type": "log",
+          "events": 833
+        },
+        {
+          "hour": "2026-10-18 19:00:00+00:00",
+          "type": "new",
+          "events": 303
+        },
+        {
+          "hour": "2026-10-18 20:00:00+00:00",
+          "type": "categorize",
+          "events": 4308
+        },
+        {
+          "hour": "2026-10-18 20:00:00+00:00",
+          "type": "edit",
+          "events": 7644
+        },
+        {
+          "hour": "2026-10-18 20:00:00+00:00",
+          "type": "log",
+          "events": 860
+        },
+        {
+          "hour": "2026-10-18 20:00:00+00:00",
+          "type": "new",
+          "events": 315
+        },
+        {
+          "hour": "2026-10-18 21:00:00+00:00",
+          "type": "categorize",
+          "events": 3385
+        },
+        {
+          "hour": "2026-10-18 21:00:00+00:00",
+          "type": "edit",
+          "events": 5779
+        },
+        {
+          "hour": "2026-10-18 21:00:00+00:00",
+          "type": "log",
+          "events": 1169
+        },
+        {
+          "hour": "2026-10-18 21:00:00+00:00",
+          "type": "new",
+          "events": 309
+        },
+        {
+          "hour": "2026-10-18 22:00:00+00:00",
+          "type": "categorize",
+          "events": 3427
+        },
+        {
+          "hour": "2026-10-18 22:00:00+00:00",
+          "type": "edit",
+          "events": 5594
+        },
+        {
+          "hour": "2026-10-18 22:00:00+00:00",
+          "type": "log",
+          "events": 853
+        },
+        {
+          "hour": "2026-10-18 22:00:00+00:00",
+          "type": "new",
+          "events": 233
+        },
+        {
+          "hour": "2026-10-18 23:00:00+00:00",
+          "type": "categorize",
+          "events": 3321
+        },
+        {
+          "hour": "2026-10-18 23:00:00+00:00",
+          "type": "edit",
+          "events": 5226
+        },
+        {
+          "hour": "2026-10-18 23:00:00+00:00",
+          "type": "log",
+          "events": 751
+        },
+        {
+          "hour": "2026-10-18 23:00:00+00:00",
+          "type": "new",
+          "events": 242
+        }
+      ]
+    },
+    "parquet": {
+      "seconds": [
+        0.05452180001884699,
+        0.04620069998782128,
+        0.046040099987294525
+      ],
+      "median_seconds": 0.04620069998782128,
+      "result_rows": 96,
+      "events": 256559,
+      "result": [
+        {
+          "hour": "2026-10-18 00:00:00+00:00",
+          "type": "categorize",
+          "events": 4302
+        },
+        {
+          "hour": "2026-10-18 00:00:00+00:00",
+          "type": "edit",
+          "events": 6126
+        },
+        {
+          "hour": "2026-10-18 00:00:00+00:00",
+          "type": "log",
+          "events": 1039
+        },
+        {
+          "hour": "2026-10-18 00:00:00+00:00",
+          "type": "new",
+          "events": 637
+        },
+        {
+          "hour": "2026-10-18 01:00:00+00:00",
+          "type": "categorize",
+          "events": 7230
+        },
+        {
+          "hour": "2026-10-18 01:00:00+00:00",
+          "type": "edit",
+          "events": 6250
+        },
+        {
+          "hour": "2026-10-18 01:00:00+00:00",
+          "type": "log",
+          "events": 632
+        },
+        {
+          "hour": "2026-10-18 01:00:00+00:00",
+          "type": "new",
+          "events": 834
+        },
+        {
+          "hour": "2026-10-18 02:00:00+00:00",
+          "type": "categorize",
+          "events": 4259
+        },
+        {
+          "hour": "2026-10-18 02:00:00+00:00",
+          "type": "edit",
+          "events": 5427
+        },
+        {
+          "hour": "2026-10-18 02:00:00+00:00",
+          "type": "log",
+          "events": 731
+        },
+        {
+          "hour": "2026-10-18 02:00:00+00:00",
+          "type": "new",
+          "events": 391
+        },
+        {
+          "hour": "2026-10-18 03:00:00+00:00",
+          "type": "categorize",
+          "events": 4181
+        },
+        {
+          "hour": "2026-10-18 03:00:00+00:00",
+          "type": "edit",
+          "events": 4676
+        },
+        {
+          "hour": "2026-10-18 03:00:00+00:00",
+          "type": "log",
+          "events": 607
+        },
+        {
+          "hour": "2026-10-18 03:00:00+00:00",
+          "type": "new",
+          "events": 390
+        },
+        {
+          "hour": "2026-10-18 04:00:00+00:00",
+          "type": "categorize",
+          "events": 2423
+        },
+        {
+          "hour": "2026-10-18 04:00:00+00:00",
+          "type": "edit",
+          "events": 4120
+        },
+        {
+          "hour": "2026-10-18 04:00:00+00:00",
+          "type": "log",
+          "events": 587
+        },
+        {
+          "hour": "2026-10-18 04:00:00+00:00",
+          "type": "new",
+          "events": 200
+        },
+        {
+          "hour": "2026-10-18 05:00:00+00:00",
+          "type": "categorize",
+          "events": 4131
+        },
+        {
+          "hour": "2026-10-18 05:00:00+00:00",
+          "type": "edit",
+          "events": 4695
+        },
+        {
+          "hour": "2026-10-18 05:00:00+00:00",
+          "type": "log",
+          "events": 627
+        },
+        {
+          "hour": "2026-10-18 05:00:00+00:00",
+          "type": "new",
+          "events": 325
+        },
+        {
+          "hour": "2026-10-18 06:00:00+00:00",
+          "type": "categorize",
+          "events": 2342
+        },
+        {
+          "hour": "2026-10-18 06:00:00+00:00",
+          "type": "edit",
+          "events": 3687
+        },
+        {
+          "hour": "2026-10-18 06:00:00+00:00",
+          "type": "log",
+          "events": 527
+        },
+        {
+          "hour": "2026-10-18 06:00:00+00:00",
+          "type": "new",
+          "events": 142
+        },
+        {
+          "hour": "2026-10-18 07:00:00+00:00",
+          "type": "categorize",
+          "events": 3298
+        },
+        {
+          "hour": "2026-10-18 07:00:00+00:00",
+          "type": "edit",
+          "events": 5065
+        },
+        {
+          "hour": "2026-10-18 07:00:00+00:00",
+          "type": "log",
+          "events": 547
+        },
+        {
+          "hour": "2026-10-18 07:00:00+00:00",
+          "type": "new",
+          "events": 121
+        },
+        {
+          "hour": "2026-10-18 08:00:00+00:00",
+          "type": "categorize",
+          "events": 2698
+        },
+        {
+          "hour": "2026-10-18 08:00:00+00:00",
+          "type": "edit",
+          "events": 3774
+        },
+        {
+          "hour": "2026-10-18 08:00:00+00:00",
+          "type": "log",
+          "events": 565
+        },
+        {
+          "hour": "2026-10-18 08:00:00+00:00",
+          "type": "new",
+          "events": 280
+        },
+        {
+          "hour": "2026-10-18 09:00:00+00:00",
+          "type": "categorize",
+          "events": 2100
+        },
+        {
+          "hour": "2026-10-18 09:00:00+00:00",
+          "type": "edit",
+          "events": 4596
+        },
+        {
+          "hour": "2026-10-18 09:00:00+00:00",
+          "type": "log",
+          "events": 709
+        },
+        {
+          "hour": "2026-10-18 09:00:00+00:00",
+          "type": "new",
+          "events": 166
+        },
+        {
+          "hour": "2026-10-18 10:00:00+00:00",
+          "type": "categorize",
+          "events": 2514
+        },
+        {
+          "hour": "2026-10-18 10:00:00+00:00",
+          "type": "edit",
+          "events": 5330
+        },
+        {
+          "hour": "2026-10-18 10:00:00+00:00",
+          "type": "log",
+          "events": 2745
+        },
+        {
+          "hour": "2026-10-18 10:00:00+00:00",
+          "type": "new",
+          "events": 187
+        },
+        {
+          "hour": "2026-10-18 11:00:00+00:00",
+          "type": "categorize",
+          "events": 2519
+        },
+        {
+          "hour": "2026-10-18 11:00:00+00:00",
+          "type": "edit",
+          "events": 3992
+        },
+        {
+          "hour": "2026-10-18 11:00:00+00:00",
+          "type": "log",
+          "events": 973
+        },
+        {
+          "hour": "2026-10-18 11:00:00+00:00",
+          "type": "new",
+          "events": 185
+        },
+        {
+          "hour": "2026-10-18 12:00:00+00:00",
+          "type": "categorize",
+          "events": 4579
+        },
+        {
+          "hour": "2026-10-18 12:00:00+00:00",
+          "type": "edit",
+          "events": 7088
+        },
+        {
+          "hour": "2026-10-18 12:00:00+00:00",
+          "type": "log",
+          "events": 689
+        },
+        {
+          "hour": "2026-10-18 12:00:00+00:00",
+          "type": "new",
+          "events": 212
+        },
+        {
+          "hour": "2026-10-18 13:00:00+00:00",
+          "type": "categorize",
+          "events": 4427
+        },
+        {
+          "hour": "2026-10-18 13:00:00+00:00",
+          "type": "edit",
+          "events": 7612
+        },
+        {
+          "hour": "2026-10-18 13:00:00+00:00",
+          "type": "log",
+          "events": 929
+        },
+        {
+          "hour": "2026-10-18 13:00:00+00:00",
+          "type": "new",
+          "events": 223
+        },
+        {
+          "hour": "2026-10-18 14:00:00+00:00",
+          "type": "categorize",
+          "events": 5133
+        },
+        {
+          "hour": "2026-10-18 14:00:00+00:00",
+          "type": "edit",
+          "events": 8199
+        },
+        {
+          "hour": "2026-10-18 14:00:00+00:00",
+          "type": "log",
+          "events": 805
+        },
+        {
+          "hour": "2026-10-18 14:00:00+00:00",
+          "type": "new",
+          "events": 232
+        },
+        {
+          "hour": "2026-10-18 15:00:00+00:00",
+          "type": "categorize",
+          "events": 4908
+        },
+        {
+          "hour": "2026-10-18 15:00:00+00:00",
+          "type": "edit",
+          "events": 7783
+        },
+        {
+          "hour": "2026-10-18 15:00:00+00:00",
+          "type": "log",
+          "events": 823
+        },
+        {
+          "hour": "2026-10-18 15:00:00+00:00",
+          "type": "new",
+          "events": 289
+        },
+        {
+          "hour": "2026-10-18 16:00:00+00:00",
+          "type": "categorize",
+          "events": 4064
+        },
+        {
+          "hour": "2026-10-18 16:00:00+00:00",
+          "type": "edit",
+          "events": 6463
+        },
+        {
+          "hour": "2026-10-18 16:00:00+00:00",
+          "type": "log",
+          "events": 925
+        },
+        {
+          "hour": "2026-10-18 16:00:00+00:00",
+          "type": "new",
+          "events": 275
+        },
+        {
+          "hour": "2026-10-18 17:00:00+00:00",
+          "type": "categorize",
+          "events": 3659
+        },
+        {
+          "hour": "2026-10-18 17:00:00+00:00",
+          "type": "edit",
+          "events": 6045
+        },
+        {
+          "hour": "2026-10-18 17:00:00+00:00",
+          "type": "log",
+          "events": 922
+        },
+        {
+          "hour": "2026-10-18 17:00:00+00:00",
+          "type": "new",
+          "events": 271
+        },
+        {
+          "hour": "2026-10-18 18:00:00+00:00",
+          "type": "categorize",
+          "events": 3279
+        },
+        {
+          "hour": "2026-10-18 18:00:00+00:00",
+          "type": "edit",
+          "events": 6256
+        },
+        {
+          "hour": "2026-10-18 18:00:00+00:00",
+          "type": "log",
+          "events": 880
+        },
+        {
+          "hour": "2026-10-18 18:00:00+00:00",
+          "type": "new",
+          "events": 299
+        },
+        {
+          "hour": "2026-10-18 19:00:00+00:00",
+          "type": "categorize",
+          "events": 4162
+        },
+        {
+          "hour": "2026-10-18 19:00:00+00:00",
+          "type": "edit",
+          "events": 6694
+        },
+        {
+          "hour": "2026-10-18 19:00:00+00:00",
+          "type": "log",
+          "events": 833
+        },
+        {
+          "hour": "2026-10-18 19:00:00+00:00",
+          "type": "new",
+          "events": 303
+        },
+        {
+          "hour": "2026-10-18 20:00:00+00:00",
+          "type": "categorize",
+          "events": 4308
+        },
+        {
+          "hour": "2026-10-18 20:00:00+00:00",
+          "type": "edit",
+          "events": 7644
+        },
+        {
+          "hour": "2026-10-18 20:00:00+00:00",
+          "type": "log",
+          "events": 860
+        },
+        {
+          "hour": "2026-10-18 20:00:00+00:00",
+          "type": "new",
+          "events": 315
+        },
+        {
+          "hour": "2026-10-18 21:00:00+00:00",
+          "type": "categorize",
+          "events": 3385
+        },
+        {
+          "hour": "2026-10-18 21:00:00+00:00",
+          "type": "edit",
+          "events": 5779
+        },
+        {
+          "hour": "2026-10-18 21:00:00+00:00",
+          "type": "log",
+          "events": 1169
+        },
+        {
+          "hour": "2026-10-18 21:00:00+00:00",
+          "type": "new",
+          "events": 309
+        },
+        {
+          "hour": "2026-10-18 22:00:00+00:00",
+          "type": "categorize",
+          "events": 3427
+        },
+        {
+          "hour": "2026-10-18 22:00:00+00:00",
+          "type": "edit",
+          "events": 5594
+        },
+        {
+          "hour": "2026-10-18 22:00:00+00:00",
+          "type": "log",
+          "events": 853
+        },
+        {
+          "hour": "2026-10-18 22:00:00+00:00",
+          "type": "new",
+          "events": 233
+        },
+        {
+          "hour": "2026-10-18 23:00:00+00:00",
+          "type": "categorize",
+          "events": 3321
+        },
+        {
+          "hour": "2026-10-18 23:00:00+00:00",
+          "type": "edit",
+          "events": 5226
+        },
+        {
+          "hour": "2026-10-18 23:00:00+00:00",
+          "type": "log",
+          "events": 751
+        },
+        {
+          "hour": "2026-10-18 23:00:00+00:00",
+          "type": "new",
+          "events": 242
+        }
+      ]
+    },
+    "results_equal": true,
+    "selected_unique_events": 256559,
+    "selected_parquet_bytes": 19564891,
+    "all_raw_gzip_bytes": 383035860,
+    "all_parquet_bytes": 185615436,
+    "size_note": "all_* totals use the same complete source coverage. Selected Parquet is a day; raw gzip cannot be attributed by event day without a separate materialized day selection."
+  },
+  "parquet_metadata": [
+    {
+      "file": "data\\duckdb\\parquet\\events\\event_date=2026-10-12\\data_0.parquet",
+      "row_group": 0,
+      "rows": 70134,
+      "compressed_bytes": 5296812
+    },
+    {
+      "file": "data\\duckdb\\parquet\\events\\event_date=2026-10-12\\data_0.parquet",
+      "row_group": 1,
+      "rows": 70740,
+      "compressed_bytes": 5345337
+    },
+    {
+      "file": "data\\duckdb\\parquet\\events\\event_date=2026-10-12\\data_0.parquet",
+      "row_group": 2,
+      "rows": 70604,
+      "compressed_bytes": 5333297
+    },
+    {
+      "file": "data\\duckdb\\parquet\\events\\event_date=2026-10-12\\data_0.parquet",
+      "row_group": 3,
+      "rows": 70030,
+      "compressed_bytes": 5288547
+    },
+    {
+      "file": "data\\duckdb\\parquet\\events\\event_date=2026-10-12\\data_0.parquet",
+      "row_group": 4,
+      "rows": 42091,
+      "compressed_bytes": 3197594
+    },
+    {
+      "file": "data\\duckdb\\parquet\\events\\event_date=2026-10-13\\data_0.parquet",
+      "row_group": 0,
+      "rows": 62147,
+      "compressed_bytes": 4745206
+    },
+    {
+      "file": "data\\duckdb\\parquet\\events\\event_date=2026-10-13\\data_0.parquet",
+      "row_group": 1,
+      "rows": 61795,
+      "compressed_bytes": 4722796
+    },
+    {
+      "file": "data\\duckdb\\parquet\\events\\event_date=2026-10-13\\data_0.parquet",
+      "row_group": 2,
+      "rows": 62513,
+      "compressed_bytes": 4773414
+    },
+    {
+      "file": "data\\duckdb\\parquet\\events\\event_date=2026-10-13\\data_0.parquet",
+      "row_group": 3,
+      "rows": 62025,
+      "compressed_bytes": 4741413
+    },
+    {
+      "file": "data\\duckdb\\parquet\\events\\event_date=2026-10-13\\data_0.parquet",
+      "row_group": 4,
+      "rows": 37027,
+      "compressed_bytes": 2883807
+    },
+    {
+      "file": "data\\duckdb\\parquet\\events\\event_date=2026-10-14\\data_0.parquet",
+      "row_group": 0,
+      "rows": 73545,
+      "compressed_bytes": 5549910
+    },
+    {
+      "file": "data\\duckdb\\parquet\\events\\event_date=2026-10-14\\data_0.parquet",
+      "row_group": 1,
+      "rows": 73635,
+      "compressed_bytes": 5561383
+    },
+    {
+      "file": "data\\duckdb\\parquet\\events\\event_date=2026-10-14\\data_0.parquet",
+      "row_group": 2,
+      "rows": 73944,
+      "compressed_bytes": 5582784
+    },
+    {
+      "file": "data\\duckdb\\parquet\\events\\event_date=2026-10-14\\data_0.parquet",
+      "row_group": 3,
+      "rows": 73740,
+      "compressed_bytes": 5571140
+    },
+    {
+      "file": "data\\duckdb\\parquet\\events\\event_date=2026-10-14\\data_0.parquet",
+      "row_group": 4,
+      "rows": 44148,
+      "compressed_bytes": 3359442
+    },
+    {
+      "file": "data\\duckdb\\parquet\\events\\event_date=2026-10-15\\data_0.parquet",
+      "row_group": 0,
+      "rows": 75334,
+      "compressed_bytes": 5649301
+    },
+    {
+      "file": "data\\duckdb\\parquet\\events\\event_date=2026-10-15\\data_0.parquet",
+      "row_group": 1,
+      "rows": 75694,
+      "compressed_bytes": 5677178
+    },
+    {
+      "file": "data\\duckdb\\parquet\\events\\event_date=2026-10-15\\data_0.parquet",
+      "row_group": 2,
+      "rows": 75803,
+      "compressed_bytes": 5683978
+    },
+    {
+      "file": "data\\duckdb\\parquet\\events\\event_date=2026-10-15\\data_0.parquet",
+      "row_group": 3,
+      "rows": 76149,
+      "compressed_bytes": 5710502
+    },
+    {
+      "file": "data\\duckdb\\parquet\\events\\event_date=2026-10-15\\data_0.parquet",
+      "row_group": 4,
+      "rows": 45216,
+      "compressed_bytes": 3419402
+    },
+    {
+      "file": "data\\duckdb\\parquet\\events\\event_date=2026-10-16\\data_0.parquet",
+      "row_group": 0,
+      "rows": 120247,
+      "compressed_bytes": 9096499
+    },
+    {
+      "file": "data\\duckdb\\parquet\\events\\event_date=2026-10-16\\data_0.parquet",
+      "row_group": 1,
+      "rows": 91000,
+      "compressed_bytes": 6903465
+    },
+    {
+      "file": "data\\duckdb\\parquet\\events\\event_date=2026-10-16\\data_0.parquet",
+      "row_group": 2,
+      "rows": 65224,
+      "compressed_bytes": 4969478
+    },
+    {
+      "file": "data\\duckdb\\parquet\\events\\event_date=2026-10-17\\data_0.parquet",
+      "row_group": 0,
+      "rows": 69956,
+      "compressed_bytes": 5270456
+    },
+    {
+      "file": "data\\duckdb\\parquet\\events\\event_date=2026-10-17\\data_0.parquet",
+      "row_group": 1,
+      "rows": 69985,
+      "compressed_bytes": 5269248
+    },
+    {
+      "file": "data\\duckdb\\parquet\\events\\event_date=2026-10-17\\data_0.parquet",
+      "row_group": 2,
+      "rows": 69590,
+      "compressed_bytes": 5245685
+    },
+    {
+      "file": "data\\duckdb\\parquet\\events\\event_date=2026-10-17\\data_0.parquet",
+      "row_group": 3,
+      "rows": 69894,
+      "compressed_bytes": 5261887
+    },
+    {
+      "file": "data\\duckdb\\parquet\\events\\event_date=2026-10-17\\data_0.parquet",
+      "row_group": 4,
+      "rows": 41701,
+      "compressed_bytes": 3158329
+    },
+    {
+      "file": "data\\duckdb\\parquet\\events\\event_date=2026-10-18\\data_0.parquet",
+      "row_group": 0,
+      "rows": 111936,
+      "compressed_bytes": 8479851
+    },
+    {
+      "file": "data\\duckdb\\parquet\\events\\event_date=2026-10-18\\data_0.parquet",
+      "row_group": 1,
+      "rows": 84207,
+      "compressed_bytes": 6397641
+    },
+    {
+      "file": "data\\duckdb\\parquet\\events\\event_date=2026-10-18\\data_0.parquet",
+      "row_group": 2,
+      "rows": 60416,
+      "compressed_bytes": 4614878
+    },
+    {
+      "file": "data\\duckdb\\parquet\\events\\event_date=2026-10-19\\data_0.parquet",
+      "row_group": 0,
+      "rows": 113586,
+      "compressed_bytes": 8722910
+    },
+    {
+      "file": "data\\duckdb\\parquet\\events\\event_date=2026-10-19\\data_0.parquet",
+      "row_group": 1,
+      "rows": 113539,
+      "compressed_bytes": 8714968
+    },
+    {
+      "file": "data\\duckdb\\parquet\\events\\event_date=2026-10-19\\data_0.parquet",
+      "row_group": 2,
+      "rows": 33813,
+      "compressed_bytes": 2675783
+    },
+    {
+      "file": "data\\duckdb\\parquet\\events\\event_date=2026-10-20\\data_0.parquet",
+      "row_group": 0,
+      "rows": 13987,
+      "compressed_bytes": 1036906
+    },
+    {
+      "file": "data\\duckdb\\parquet\\events\\event_date=2026-10-20\\data_1.parquet",
+      "row_group": 0,
+      "rows": 13773,
+      "compressed_bytes": 1022821
+    }
+  ],
+  "codec_matrix": {
+    "day_utc": "2026-10-18",
+    "combinations": 12,
+    "rows": [
+      {
+        "codec": "uncompressed",
+        "row_group_size": 2048,
+        "bytes": 44986586,
+        "median_seconds": 0.045157200016546994,
+        "seconds": [
+          0.044875299965497106,
+          0.04623909998917952,
+          0.045157200016546994
+        ],
+        "rows": 256559,
+        "metadata": [
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 0,
+            "rows": 2048,
+            "compressed_bytes": 356115
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 1,
+            "rows": 2048,
+            "compressed_bytes": 356776
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 2,
+            "rows": 2048,
+            "compressed_bytes": 356196
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 3,
+            "rows": 2048,
+            "compressed_bytes": 356676
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 4,
+            "rows": 2048,
+            "compressed_bytes": 358152
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 5,
+            "rows": 2048,
+            "compressed_bytes": 355630
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 6,
+            "rows": 2631,
+            "compressed_bytes": 456333
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 7,
+            "rows": 2048,
+            "compressed_bytes": 357751
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 8,
+            "rows": 2048,
+            "compressed_bytes": 356777
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 9,
+            "rows": 2048,
+            "compressed_bytes": 355813
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 10,
+            "rows": 2048,
+            "compressed_bytes": 356527
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 11,
+            "rows": 2048,
+            "compressed_bytes": 356054
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 12,
+            "rows": 570,
+            "compressed_bytes": 99752
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 13,
+            "rows": 2048,
+            "compressed_bytes": 357596
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 14,
+            "rows": 2048,
+            "compressed_bytes": 357069
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 15,
+            "rows": 2048,
+            "compressed_bytes": 356930
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 16,
+            "rows": 2048,
+            "compressed_bytes": 354848
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 17,
+            "rows": 2048,
+            "compressed_bytes": 355331
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 18,
+            "rows": 2048,
+            "compressed_bytes": 356999
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 19,
+            "rows": 2913,
+            "compressed_bytes": 506303
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 20,
+            "rows": 2048,
+            "compressed_bytes": 358125
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 21,
+            "rows": 2048,
+            "compressed_bytes": 354911
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 22,
+            "rows": 2048,
+            "compressed_bytes": 357627
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 23,
+            "rows": 2048,
+            "compressed_bytes": 356538
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 24,
+            "rows": 2048,
+            "compressed_bytes": 356441
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 25,
+            "rows": 673,
+            "compressed_bytes": 117130
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 26,
+            "rows": 2048,
+            "compressed_bytes": 355897
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 27,
+            "rows": 2048,
+            "compressed_bytes": 356535
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 28,
+            "rows": 2048,
+            "compressed_bytes": 357496
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 29,
+            "rows": 2048,
+            "compressed_bytes": 356859
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 30,
+            "rows": 2048,
+            "compressed_bytes": 355778
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 31,
+            "rows": 2048,
+            "compressed_bytes": 356312
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 32,
+            "rows": 583,
+            "compressed_bytes": 103188
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 33,
+            "rows": 2048,
+            "compressed_bytes": 356294
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 34,
+            "rows": 2048,
+            "compressed_bytes": 356540
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 35,
+            "rows": 2048,
+            "compressed_bytes": 357067
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 36,
+            "rows": 2048,
+            "compressed_bytes": 357806
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 37,
+            "rows": 2048,
+            "compressed_bytes": 358402
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 38,
+            "rows": 2048,
+            "compressed_bytes": 357439
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 39,
+            "rows": 555,
+            "compressed_bytes": 97719
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 40,
+            "rows": 2048,
+            "compressed_bytes": 355904
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 41,
+            "rows": 2048,
+            "compressed_bytes": 355763
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 42,
+            "rows": 2048,
+            "compressed_bytes": 356666
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 43,
+            "rows": 2048,
+            "compressed_bytes": 357189
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 44,
+            "rows": 2048,
+            "compressed_bytes": 356773
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 45,
+            "rows": 2048,
+            "compressed_bytes": 357755
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 46,
+            "rows": 2733,
+            "compressed_bytes": 476991
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 47,
+            "rows": 2048,
+            "compressed_bytes": 357333
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 48,
+            "rows": 2048,
+            "compressed_bytes": 356214
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 49,
+            "rows": 2048,
+            "compressed_bytes": 356777
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 50,
+            "rows": 2048,
+            "compressed_bytes": 357317
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 51,
+            "rows": 2048,
+            "compressed_bytes": 356753
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 52,
+            "rows": 760,
+            "compressed_bytes": 132777
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 53,
+            "rows": 2048,
+            "compressed_bytes": 356787
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 54,
+            "rows": 2048,
+            "compressed_bytes": 356004
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 55,
+            "rows": 2048,
+            "compressed_bytes": 355685
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 56,
+            "rows": 2048,
+            "compressed_bytes": 357304
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 57,
+            "rows": 2048,
+            "compressed_bytes": 356107
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 58,
+            "rows": 2048,
+            "compressed_bytes": 356927
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 59,
+            "rows": 538,
+            "compressed_bytes": 94561
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 60,
+            "rows": 2048,
+            "compressed_bytes": 356591
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 61,
+            "rows": 2048,
+            "compressed_bytes": 357627
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 62,
+            "rows": 2048,
+            "compressed_bytes": 356970
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 63,
+            "rows": 2048,
+            "compressed_bytes": 357268
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 64,
+            "rows": 2048,
+            "compressed_bytes": 356293
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 65,
+            "rows": 2048,
+            "compressed_bytes": 358858
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 66,
+            "rows": 612,
+            "compressed_bytes": 107731
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 67,
+            "rows": 2048,
+            "compressed_bytes": 356574
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 68,
+            "rows": 2048,
+            "compressed_bytes": 354998
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 69,
+            "rows": 2048,
+            "compressed_bytes": 356217
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 70,
+            "rows": 997,
+            "compressed_bytes": 174232
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 71,
+            "rows": 2048,
+            "compressed_bytes": 357385
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 72,
+            "rows": 2048,
+            "compressed_bytes": 356216
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 73,
+            "rows": 2048,
+            "compressed_bytes": 356288
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 74,
+            "rows": 2048,
+            "compressed_bytes": 355614
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 75,
+            "rows": 2048,
+            "compressed_bytes": 356057
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 76,
+            "rows": 2048,
+            "compressed_bytes": 357468
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 77,
+            "rows": 659,
+            "compressed_bytes": 115082
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 78,
+            "rows": 2048,
+            "compressed_bytes": 356747
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 79,
+            "rows": 2048,
+            "compressed_bytes": 355948
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 80,
+            "rows": 2048,
+            "compressed_bytes": 356379
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 81,
+            "rows": 2048,
+            "compressed_bytes": 356085
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 82,
+            "rows": 2048,
+            "compressed_bytes": 357135
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 83,
+            "rows": 2048,
+            "compressed_bytes": 355912
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 84,
+            "rows": 491,
+            "compressed_bytes": 85715
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 85,
+            "rows": 2048,
+            "compressed_bytes": 356430
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 86,
+            "rows": 2048,
+            "compressed_bytes": 357526
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 87,
+            "rows": 2048,
+            "compressed_bytes": 356505
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 88,
+            "rows": 2048,
+            "compressed_bytes": 356278
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 89,
+            "rows": 2048,
+            "compressed_bytes": 357087
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 90,
+            "rows": 2048,
+            "compressed_bytes": 356696
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 91,
+            "rows": 676,
+            "compressed_bytes": 117989
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 92,
+            "rows": 2048,
+            "compressed_bytes": 356997
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 93,
+            "rows": 2048,
+            "compressed_bytes": 356358
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 94,
+            "rows": 2048,
+            "compressed_bytes": 357691
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 95,
+            "rows": 2048,
+            "compressed_bytes": 357742
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 96,
+            "rows": 2048,
+            "compressed_bytes": 356110
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 97,
+            "rows": 2048,
+            "compressed_bytes": 355067
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 98,
+            "rows": 2623,
+            "compressed_bytes": 457157
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 99,
+            "rows": 2048,
+            "compressed_bytes": 355841
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 100,
+            "rows": 2048,
+            "compressed_bytes": 355111
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 101,
+            "rows": 2048,
+            "compressed_bytes": 356900
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 102,
+            "rows": 2048,
+            "compressed_bytes": 357271
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 103,
+            "rows": 2048,
+            "compressed_bytes": 356007
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 104,
+            "rows": 693,
+            "compressed_bytes": 121008
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 105,
+            "rows": 2048,
+            "compressed_bytes": 357282
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 106,
+            "rows": 2048,
+            "compressed_bytes": 357179
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 107,
+            "rows": 2048,
+            "compressed_bytes": 356774
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 108,
+            "rows": 2048,
+            "compressed_bytes": 356642
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 109,
+            "rows": 2048,
+            "compressed_bytes": 356998
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 110,
+            "rows": 2048,
+            "compressed_bytes": 355935
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 111,
+            "rows": 2638,
+            "compressed_bytes": 459499
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 112,
+            "rows": 2048,
+            "compressed_bytes": 356897
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 113,
+            "rows": 2048,
+            "compressed_bytes": 356347
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 114,
+            "rows": 2048,
+            "compressed_bytes": 356524
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 115,
+            "rows": 2048,
+            "compressed_bytes": 355934
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 116,
+            "rows": 2048,
+            "compressed_bytes": 356516
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 117,
+            "rows": 2639,
+            "compressed_bytes": 458355
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 118,
+            "rows": 2048,
+            "compressed_bytes": 355712
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 119,
+            "rows": 2048,
+            "compressed_bytes": 357000
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 120,
+            "rows": 2048,
+            "compressed_bytes": 357593
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 121,
+            "rows": 2048,
+            "compressed_bytes": 357302
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 122,
+            "rows": 2048,
+            "compressed_bytes": 356021
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 123,
+            "rows": 669,
+            "compressed_bytes": 117303
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 124,
+            "rows": 2048,
+            "compressed_bytes": 356673
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 125,
+            "rows": 2048,
+            "compressed_bytes": 356490
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 126,
+            "rows": 2048,
+            "compressed_bytes": 355383
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 127,
+            "rows": 2048,
+            "compressed_bytes": 355611
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 128,
+            "rows": 2048,
+            "compressed_bytes": 356890
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 129,
+            "rows": 2048,
+            "compressed_bytes": 355561
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 130,
+            "rows": 2787,
+            "compressed_bytes": 484274
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-2048.parquet",
+            "row_group": 131,
+            "rows": 1791,
+            "compressed_bytes": 312275
+          }
+        ]
+      },
+      {
+        "codec": "uncompressed",
+        "row_group_size": 8192,
+        "bytes": 44666289,
+        "median_seconds": 0.03563850000500679,
+        "seconds": [
+          0.03563850000500679,
+          0.037784499989356846,
+          0.03536999999778345
+        ],
+        "rows": 256559,
+        "metadata": [
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-8192.parquet",
+            "row_group": 0,
+            "rows": 8192,
+            "compressed_bytes": 1423372
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-8192.parquet",
+            "row_group": 1,
+            "rows": 8775,
+            "compressed_bytes": 1525199
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-8192.parquet",
+            "row_group": 2,
+            "rows": 8192,
+            "compressed_bytes": 1422680
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-8192.parquet",
+            "row_group": 3,
+            "rows": 8762,
+            "compressed_bytes": 1522946
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-8192.parquet",
+            "row_group": 4,
+            "rows": 9057,
+            "compressed_bytes": 1574385
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-8192.parquet",
+            "row_group": 5,
+            "rows": 8192,
+            "compressed_bytes": 1423110
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-8192.parquet",
+            "row_group": 6,
+            "rows": 8865,
+            "compressed_bytes": 1540495
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-8192.parquet",
+            "row_group": 7,
+            "rows": 8775,
+            "compressed_bytes": 1524464
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-8192.parquet",
+            "row_group": 8,
+            "rows": 8192,
+            "compressed_bytes": 1428319
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-8192.parquet",
+            "row_group": 9,
+            "rows": 8747,
+            "compressed_bytes": 1520442
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-8192.parquet",
+            "row_group": 10,
+            "rows": 8877,
+            "compressed_bytes": 1546443
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-8192.parquet",
+            "row_group": 11,
+            "rows": 8192,
+            "compressed_bytes": 1424598
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-8192.parquet",
+            "row_group": 12,
+            "rows": 8952,
+            "compressed_bytes": 1555062
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-8192.parquet",
+            "row_group": 13,
+            "rows": 8730,
+            "compressed_bytes": 1518128
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-8192.parquet",
+            "row_group": 14,
+            "rows": 8192,
+            "compressed_bytes": 1427043
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-8192.parquet",
+            "row_group": 15,
+            "rows": 9801,
+            "compressed_bytes": 1703233
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-8192.parquet",
+            "row_group": 16,
+            "rows": 8192,
+            "compressed_bytes": 1421974
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-8192.parquet",
+            "row_group": 17,
+            "rows": 8851,
+            "compressed_bytes": 1538669
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-8192.parquet",
+            "row_group": 18,
+            "rows": 6635,
+            "compressed_bytes": 1152502
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-8192.parquet",
+            "row_group": 19,
+            "rows": 8192,
+            "compressed_bytes": 1424394
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-8192.parquet",
+            "row_group": 20,
+            "rows": 8868,
+            "compressed_bytes": 1541627
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-8192.parquet",
+            "row_group": 21,
+            "rows": 8192,
+            "compressed_bytes": 1423868
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-8192.parquet",
+            "row_group": 22,
+            "rows": 8767,
+            "compressed_bytes": 1522588
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-8192.parquet",
+            "row_group": 23,
+            "rows": 8885,
+            "compressed_bytes": 1545308
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-8192.parquet",
+            "row_group": 24,
+            "rows": 8192,
+            "compressed_bytes": 1423915
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-8192.parquet",
+            "row_group": 25,
+            "rows": 8782,
+            "compressed_bytes": 1526644
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-8192.parquet",
+            "row_group": 26,
+            "rows": 8783,
+            "compressed_bytes": 1524056
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-8192.parquet",
+            "row_group": 27,
+            "rows": 8192,
+            "compressed_bytes": 1425314
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-8192.parquet",
+            "row_group": 28,
+            "rows": 8861,
+            "compressed_bytes": 1538612
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-8192.parquet",
+            "row_group": 29,
+            "rows": 8674,
+            "compressed_bytes": 1506852
+          }
+        ]
+      },
+      {
+        "codec": "uncompressed",
+        "row_group_size": 32768,
+        "bytes": 44591355,
+        "median_seconds": 0.03506789996754378,
+        "seconds": [
+          0.034168199985288084,
+          0.03630979999434203,
+          0.03506789996754378
+        ],
+        "rows": 256559,
+        "metadata": [
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-32768.parquet",
+            "row_group": 0,
+            "rows": 33921,
+            "compressed_bytes": 5890934
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-32768.parquet",
+            "row_group": 1,
+            "rows": 32841,
+            "compressed_bytes": 5703294
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-32768.parquet",
+            "row_group": 2,
+            "rows": 34008,
+            "compressed_bytes": 5916223
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-32768.parquet",
+            "row_group": 3,
+            "rows": 34678,
+            "compressed_bytes": 6026194
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-32768.parquet",
+            "row_group": 4,
+            "rows": 32867,
+            "compressed_bytes": 5709173
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-32768.parquet",
+            "row_group": 5,
+            "rows": 32664,
+            "compressed_bytes": 5672763
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-32768.parquet",
+            "row_group": 6,
+            "rows": 33949,
+            "compressed_bytes": 5897785
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\uncompressed-32768.parquet",
+            "row_group": 7,
+            "rows": 21631,
+            "compressed_bytes": 3756062
+          }
+        ]
+      },
+      {
+        "codec": "snappy",
+        "row_group_size": 2048,
+        "bytes": 34035617,
+        "median_seconds": 0.047173500002827495,
+        "seconds": [
+          0.047173500002827495,
+          0.046120000013615936,
+          0.04822360002435744
+        ],
+        "rows": 256559,
+        "metadata": [
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 0,
+            "rows": 2048,
+            "compressed_bytes": 269447
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 1,
+            "rows": 2048,
+            "compressed_bytes": 268864
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 2,
+            "rows": 2048,
+            "compressed_bytes": 268733
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 3,
+            "rows": 2048,
+            "compressed_bytes": 269922
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 4,
+            "rows": 2048,
+            "compressed_bytes": 269722
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 5,
+            "rows": 2048,
+            "compressed_bytes": 268473
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 6,
+            "rows": 583,
+            "compressed_bytes": 78849
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 7,
+            "rows": 2048,
+            "compressed_bytes": 268284
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 8,
+            "rows": 2048,
+            "compressed_bytes": 269399
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 9,
+            "rows": 2048,
+            "compressed_bytes": 267529
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 10,
+            "rows": 2048,
+            "compressed_bytes": 268309
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 11,
+            "rows": 2048,
+            "compressed_bytes": 268506
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 12,
+            "rows": 2048,
+            "compressed_bytes": 269564
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 13,
+            "rows": 570,
+            "compressed_bytes": 77120
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 14,
+            "rows": 2048,
+            "compressed_bytes": 268592
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 15,
+            "rows": 2048,
+            "compressed_bytes": 268771
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 16,
+            "rows": 2048,
+            "compressed_bytes": 268629
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 17,
+            "rows": 2048,
+            "compressed_bytes": 268419
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 18,
+            "rows": 2048,
+            "compressed_bytes": 267579
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 19,
+            "rows": 2048,
+            "compressed_bytes": 269672
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 20,
+            "rows": 865,
+            "compressed_bytes": 115769
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 21,
+            "rows": 2048,
+            "compressed_bytes": 268463
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 22,
+            "rows": 2048,
+            "compressed_bytes": 268645
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 23,
+            "rows": 2048,
+            "compressed_bytes": 268851
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 24,
+            "rows": 2048,
+            "compressed_bytes": 269023
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 25,
+            "rows": 2048,
+            "compressed_bytes": 269248
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 26,
+            "rows": 2048,
+            "compressed_bytes": 269095
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 27,
+            "rows": 673,
+            "compressed_bytes": 90537
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 28,
+            "rows": 2048,
+            "compressed_bytes": 269163
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 29,
+            "rows": 2048,
+            "compressed_bytes": 269926
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 30,
+            "rows": 2048,
+            "compressed_bytes": 269951
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 31,
+            "rows": 2048,
+            "compressed_bytes": 269219
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 32,
+            "rows": 2048,
+            "compressed_bytes": 269103
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 33,
+            "rows": 2048,
+            "compressed_bytes": 269595
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 34,
+            "rows": 2631,
+            "compressed_bytes": 345474
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 35,
+            "rows": 2048,
+            "compressed_bytes": 268727
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 36,
+            "rows": 2048,
+            "compressed_bytes": 268980
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 37,
+            "rows": 2048,
+            "compressed_bytes": 269688
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 38,
+            "rows": 2048,
+            "compressed_bytes": 269219
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 39,
+            "rows": 2048,
+            "compressed_bytes": 268570
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 40,
+            "rows": 555,
+            "compressed_bytes": 76268
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 41,
+            "rows": 2048,
+            "compressed_bytes": 268885
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 42,
+            "rows": 2048,
+            "compressed_bytes": 269533
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 43,
+            "rows": 2048,
+            "compressed_bytes": 268410
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 44,
+            "rows": 2048,
+            "compressed_bytes": 268737
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 45,
+            "rows": 2048,
+            "compressed_bytes": 269154
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 46,
+            "rows": 2048,
+            "compressed_bytes": 269592
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 47,
+            "rows": 2733,
+            "compressed_bytes": 358037
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 48,
+            "rows": 2048,
+            "compressed_bytes": 269220
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 49,
+            "rows": 2048,
+            "compressed_bytes": 268835
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 50,
+            "rows": 2048,
+            "compressed_bytes": 268088
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 51,
+            "rows": 2048,
+            "compressed_bytes": 269795
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 52,
+            "rows": 2048,
+            "compressed_bytes": 268507
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 53,
+            "rows": 760,
+            "compressed_bytes": 101786
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 54,
+            "rows": 2048,
+            "compressed_bytes": 269454
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 55,
+            "rows": 2048,
+            "compressed_bytes": 268745
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 56,
+            "rows": 2048,
+            "compressed_bytes": 269093
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 57,
+            "rows": 2048,
+            "compressed_bytes": 269234
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 58,
+            "rows": 2048,
+            "compressed_bytes": 269629
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 59,
+            "rows": 2048,
+            "compressed_bytes": 269479
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 60,
+            "rows": 2586,
+            "compressed_bytes": 338474
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 61,
+            "rows": 2048,
+            "compressed_bytes": 269375
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 62,
+            "rows": 2048,
+            "compressed_bytes": 269876
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 63,
+            "rows": 2048,
+            "compressed_bytes": 268239
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 64,
+            "rows": 2048,
+            "compressed_bytes": 268187
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 65,
+            "rows": 2048,
+            "compressed_bytes": 269588
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 66,
+            "rows": 612,
+            "compressed_bytes": 83839
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 67,
+            "rows": 2048,
+            "compressed_bytes": 268639
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 68,
+            "rows": 2048,
+            "compressed_bytes": 268718
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 69,
+            "rows": 2048,
+            "compressed_bytes": 268454
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 70,
+            "rows": 997,
+            "compressed_bytes": 132217
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 71,
+            "rows": 2048,
+            "compressed_bytes": 268889
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 72,
+            "rows": 2048,
+            "compressed_bytes": 268065
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 73,
+            "rows": 2048,
+            "compressed_bytes": 269848
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 74,
+            "rows": 2048,
+            "compressed_bytes": 268100
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 75,
+            "rows": 2048,
+            "compressed_bytes": 268353
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 76,
+            "rows": 2048,
+            "compressed_bytes": 268980
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 77,
+            "rows": 659,
+            "compressed_bytes": 89313
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 78,
+            "rows": 2048,
+            "compressed_bytes": 269443
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 79,
+            "rows": 2048,
+            "compressed_bytes": 268763
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 80,
+            "rows": 2048,
+            "compressed_bytes": 268004
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 81,
+            "rows": 2048,
+            "compressed_bytes": 268140
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 82,
+            "rows": 2048,
+            "compressed_bytes": 269689
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 83,
+            "rows": 2048,
+            "compressed_bytes": 269423
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 84,
+            "rows": 491,
+            "compressed_bytes": 66536
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 85,
+            "rows": 2048,
+            "compressed_bytes": 268550
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 86,
+            "rows": 2048,
+            "compressed_bytes": 269336
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 87,
+            "rows": 2048,
+            "compressed_bytes": 269886
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 88,
+            "rows": 2048,
+            "compressed_bytes": 268194
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 89,
+            "rows": 2048,
+            "compressed_bytes": 269417
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 90,
+            "rows": 2048,
+            "compressed_bytes": 269470
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 91,
+            "rows": 676,
+            "compressed_bytes": 91497
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 92,
+            "rows": 2048,
+            "compressed_bytes": 269072
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 93,
+            "rows": 2048,
+            "compressed_bytes": 268930
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 94,
+            "rows": 2048,
+            "compressed_bytes": 269342
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 95,
+            "rows": 2048,
+            "compressed_bytes": 269151
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 96,
+            "rows": 2048,
+            "compressed_bytes": 268383
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 97,
+            "rows": 2048,
+            "compressed_bytes": 267778
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 98,
+            "rows": 575,
+            "compressed_bytes": 78453
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 99,
+            "rows": 2048,
+            "compressed_bytes": 268989
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 100,
+            "rows": 2048,
+            "compressed_bytes": 268399
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 101,
+            "rows": 2048,
+            "compressed_bytes": 267598
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 102,
+            "rows": 2048,
+            "compressed_bytes": 268405
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 103,
+            "rows": 2048,
+            "compressed_bytes": 270035
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 104,
+            "rows": 2048,
+            "compressed_bytes": 268940
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 105,
+            "rows": 693,
+            "compressed_bytes": 93182
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 106,
+            "rows": 2048,
+            "compressed_bytes": 269238
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 107,
+            "rows": 2048,
+            "compressed_bytes": 269363
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 108,
+            "rows": 2048,
+            "compressed_bytes": 269213
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 109,
+            "rows": 2048,
+            "compressed_bytes": 270004
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 110,
+            "rows": 2048,
+            "compressed_bytes": 268481
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 111,
+            "rows": 2048,
+            "compressed_bytes": 268836
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 112,
+            "rows": 590,
+            "compressed_bytes": 80407
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 113,
+            "rows": 2048,
+            "compressed_bytes": 268474
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 114,
+            "rows": 2048,
+            "compressed_bytes": 268896
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 115,
+            "rows": 2048,
+            "compressed_bytes": 268560
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 116,
+            "rows": 2048,
+            "compressed_bytes": 269172
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 117,
+            "rows": 2048,
+            "compressed_bytes": 269534
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 118,
+            "rows": 2048,
+            "compressed_bytes": 268382
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 119,
+            "rows": 591,
+            "compressed_bytes": 79973
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 120,
+            "rows": 2048,
+            "compressed_bytes": 269427
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 121,
+            "rows": 2048,
+            "compressed_bytes": 268047
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 122,
+            "rows": 2048,
+            "compressed_bytes": 269908
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 123,
+            "rows": 2048,
+            "compressed_bytes": 268788
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 124,
+            "rows": 2048,
+            "compressed_bytes": 269673
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 125,
+            "rows": 2048,
+            "compressed_bytes": 268763
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 126,
+            "rows": 2717,
+            "compressed_bytes": 355140
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 127,
+            "rows": 2048,
+            "compressed_bytes": 268635
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 128,
+            "rows": 2048,
+            "compressed_bytes": 268360
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 129,
+            "rows": 2048,
+            "compressed_bytes": 269114
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 130,
+            "rows": 2048,
+            "compressed_bytes": 269305
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 131,
+            "rows": 2048,
+            "compressed_bytes": 268812
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 132,
+            "rows": 2787,
+            "compressed_bytes": 364345
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-2048.parquet",
+            "row_group": 133,
+            "rows": 1791,
+            "compressed_bytes": 235160
+          }
+        ]
+      },
+      {
+        "codec": "snappy",
+        "row_group_size": 8192,
+        "bytes": 33332825,
+        "median_seconds": 0.03689930000109598,
+        "seconds": [
+          0.03689930000109598,
+          0.03958809998584911,
+          0.03588029998354614
+        ],
+        "rows": 256559,
+        "metadata": [
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-8192.parquet",
+            "row_group": 0,
+            "rows": 8192,
+            "compressed_bytes": 1063520
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-8192.parquet",
+            "row_group": 1,
+            "rows": 8775,
+            "compressed_bytes": 1137072
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-8192.parquet",
+            "row_group": 2,
+            "rows": 8192,
+            "compressed_bytes": 1060245
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-8192.parquet",
+            "row_group": 3,
+            "rows": 8762,
+            "compressed_bytes": 1133972
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-8192.parquet",
+            "row_group": 4,
+            "rows": 9057,
+            "compressed_bytes": 1171453
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-8192.parquet",
+            "row_group": 5,
+            "rows": 8192,
+            "compressed_bytes": 1062395
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-8192.parquet",
+            "row_group": 6,
+            "rows": 8865,
+            "compressed_bytes": 1149558
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-8192.parquet",
+            "row_group": 7,
+            "rows": 8775,
+            "compressed_bytes": 1139427
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-8192.parquet",
+            "row_group": 8,
+            "rows": 8192,
+            "compressed_bytes": 1063166
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-8192.parquet",
+            "row_group": 9,
+            "rows": 8747,
+            "compressed_bytes": 1136505
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-8192.parquet",
+            "row_group": 10,
+            "rows": 8877,
+            "compressed_bytes": 1153126
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-8192.parquet",
+            "row_group": 11,
+            "rows": 8192,
+            "compressed_bytes": 1061871
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-8192.parquet",
+            "row_group": 12,
+            "rows": 8952,
+            "compressed_bytes": 1159139
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-8192.parquet",
+            "row_group": 13,
+            "rows": 8730,
+            "compressed_bytes": 1132273
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-8192.parquet",
+            "row_group": 14,
+            "rows": 8192,
+            "compressed_bytes": 1061879
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-8192.parquet",
+            "row_group": 15,
+            "rows": 9801,
+            "compressed_bytes": 1272071
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-8192.parquet",
+            "row_group": 16,
+            "rows": 8192,
+            "compressed_bytes": 1061368
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-8192.parquet",
+            "row_group": 17,
+            "rows": 8851,
+            "compressed_bytes": 1146779
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-8192.parquet",
+            "row_group": 18,
+            "rows": 6635,
+            "compressed_bytes": 860612
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-8192.parquet",
+            "row_group": 19,
+            "rows": 8192,
+            "compressed_bytes": 1062620
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-8192.parquet",
+            "row_group": 20,
+            "rows": 8868,
+            "compressed_bytes": 1150346
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-8192.parquet",
+            "row_group": 21,
+            "rows": 8192,
+            "compressed_bytes": 1061029
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-8192.parquet",
+            "row_group": 22,
+            "rows": 8767,
+            "compressed_bytes": 1133977
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-8192.parquet",
+            "row_group": 23,
+            "rows": 8885,
+            "compressed_bytes": 1152644
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-8192.parquet",
+            "row_group": 24,
+            "rows": 8192,
+            "compressed_bytes": 1063024
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-8192.parquet",
+            "row_group": 25,
+            "rows": 8782,
+            "compressed_bytes": 1137922
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-8192.parquet",
+            "row_group": 26,
+            "rows": 8783,
+            "compressed_bytes": 1138863
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-8192.parquet",
+            "row_group": 27,
+            "rows": 8192,
+            "compressed_bytes": 1062763
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-8192.parquet",
+            "row_group": 28,
+            "rows": 8861,
+            "compressed_bytes": 1148129
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-8192.parquet",
+            "row_group": 29,
+            "rows": 8674,
+            "compressed_bytes": 1125032
+          }
+        ]
+      },
+      {
+        "codec": "snappy",
+        "row_group_size": 32768,
+        "bytes": 33218056,
+        "median_seconds": 0.035190500027965754,
+        "seconds": [
+          0.0377975000301376,
+          0.03496459999587387,
+          0.035190500027965754
+        ],
+        "rows": 256559,
+        "metadata": [
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-32768.parquet",
+            "row_group": 0,
+            "rows": 33921,
+            "compressed_bytes": 4386407
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-32768.parquet",
+            "row_group": 1,
+            "rows": 32841,
+            "compressed_bytes": 4249893
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-32768.parquet",
+            "row_group": 2,
+            "rows": 34008,
+            "compressed_bytes": 4402930
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-32768.parquet",
+            "row_group": 3,
+            "rows": 34678,
+            "compressed_bytes": 4488458
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-32768.parquet",
+            "row_group": 4,
+            "rows": 32867,
+            "compressed_bytes": 4253759
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-32768.parquet",
+            "row_group": 5,
+            "rows": 32664,
+            "compressed_bytes": 4224112
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-32768.parquet",
+            "row_group": 6,
+            "rows": 33949,
+            "compressed_bytes": 4393328
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\snappy-32768.parquet",
+            "row_group": 7,
+            "rows": 21631,
+            "compressed_bytes": 2800249
+          }
+        ]
+      },
+      {
+        "codec": "gzip",
+        "row_group_size": 2048,
+        "bytes": 22479661,
+        "median_seconds": 0.09966210002312437,
+        "seconds": [
+          0.11249180004233494,
+          0.09966210002312437,
+          0.07745399995474145
+        ],
+        "rows": 256559,
+        "metadata": [
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 0,
+            "rows": 2048,
+            "compressed_bytes": 176687
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 1,
+            "rows": 2048,
+            "compressed_bytes": 176815
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 2,
+            "rows": 2048,
+            "compressed_bytes": 176213
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 3,
+            "rows": 2048,
+            "compressed_bytes": 176759
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 4,
+            "rows": 2048,
+            "compressed_bytes": 176592
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 5,
+            "rows": 2048,
+            "compressed_bytes": 176212
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 6,
+            "rows": 583,
+            "compressed_bytes": 53148
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 7,
+            "rows": 2048,
+            "compressed_bytes": 176127
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 8,
+            "rows": 2048,
+            "compressed_bytes": 176770
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 9,
+            "rows": 2048,
+            "compressed_bytes": 175541
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 10,
+            "rows": 2048,
+            "compressed_bytes": 176118
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 11,
+            "rows": 2048,
+            "compressed_bytes": 176078
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 12,
+            "rows": 2048,
+            "compressed_bytes": 176934
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 13,
+            "rows": 570,
+            "compressed_bytes": 51922
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 14,
+            "rows": 2048,
+            "compressed_bytes": 176086
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 15,
+            "rows": 2048,
+            "compressed_bytes": 176154
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 16,
+            "rows": 2048,
+            "compressed_bytes": 176582
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 17,
+            "rows": 2048,
+            "compressed_bytes": 176173
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 18,
+            "rows": 2048,
+            "compressed_bytes": 175562
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 19,
+            "rows": 2048,
+            "compressed_bytes": 176810
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 20,
+            "rows": 865,
+            "compressed_bytes": 77456
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 21,
+            "rows": 2048,
+            "compressed_bytes": 176357
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 22,
+            "rows": 2048,
+            "compressed_bytes": 176055
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 23,
+            "rows": 2048,
+            "compressed_bytes": 176585
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 24,
+            "rows": 2048,
+            "compressed_bytes": 176485
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 25,
+            "rows": 2048,
+            "compressed_bytes": 176806
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 26,
+            "rows": 2048,
+            "compressed_bytes": 176401
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 27,
+            "rows": 673,
+            "compressed_bytes": 60667
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 28,
+            "rows": 2048,
+            "compressed_bytes": 176864
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 29,
+            "rows": 2048,
+            "compressed_bytes": 176681
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 30,
+            "rows": 2048,
+            "compressed_bytes": 177074
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 31,
+            "rows": 2048,
+            "compressed_bytes": 176521
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 32,
+            "rows": 2048,
+            "compressed_bytes": 176609
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 33,
+            "rows": 2048,
+            "compressed_bytes": 176577
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 34,
+            "rows": 583,
+            "compressed_bytes": 53496
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 35,
+            "rows": 2048,
+            "compressed_bytes": 176814
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 36,
+            "rows": 2048,
+            "compressed_bytes": 176564
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 37,
+            "rows": 2048,
+            "compressed_bytes": 176470
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 38,
+            "rows": 2048,
+            "compressed_bytes": 176768
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 39,
+            "rows": 2048,
+            "compressed_bytes": 176732
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 40,
+            "rows": 2048,
+            "compressed_bytes": 176203
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 41,
+            "rows": 555,
+            "compressed_bytes": 51520
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 42,
+            "rows": 2048,
+            "compressed_bytes": 176442
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 43,
+            "rows": 2048,
+            "compressed_bytes": 177081
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 44,
+            "rows": 2048,
+            "compressed_bytes": 176411
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 45,
+            "rows": 2048,
+            "compressed_bytes": 176638
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 46,
+            "rows": 2048,
+            "compressed_bytes": 176961
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 47,
+            "rows": 2048,
+            "compressed_bytes": 176825
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 48,
+            "rows": 685,
+            "compressed_bytes": 62374
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 49,
+            "rows": 2048,
+            "compressed_bytes": 176871
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 50,
+            "rows": 2048,
+            "compressed_bytes": 176828
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 51,
+            "rows": 2048,
+            "compressed_bytes": 176530
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 52,
+            "rows": 2048,
+            "compressed_bytes": 175880
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 53,
+            "rows": 2048,
+            "compressed_bytes": 176959
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 54,
+            "rows": 2048,
+            "compressed_bytes": 176052
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 55,
+            "rows": 760,
+            "compressed_bytes": 68312
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 56,
+            "rows": 2048,
+            "compressed_bytes": 176564
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 57,
+            "rows": 2048,
+            "compressed_bytes": 176414
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 58,
+            "rows": 2048,
+            "compressed_bytes": 176875
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 59,
+            "rows": 2048,
+            "compressed_bytes": 176677
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 60,
+            "rows": 2048,
+            "compressed_bytes": 177280
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 61,
+            "rows": 2048,
+            "compressed_bytes": 176895
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 62,
+            "rows": 538,
+            "compressed_bytes": 49372
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 63,
+            "rows": 2048,
+            "compressed_bytes": 176446
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 64,
+            "rows": 2048,
+            "compressed_bytes": 176666
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 65,
+            "rows": 2048,
+            "compressed_bytes": 177168
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 66,
+            "rows": 2048,
+            "compressed_bytes": 175885
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 67,
+            "rows": 2048,
+            "compressed_bytes": 176007
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 68,
+            "rows": 2048,
+            "compressed_bytes": 176532
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 69,
+            "rows": 612,
+            "compressed_bytes": 56329
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 70,
+            "rows": 2048,
+            "compressed_bytes": 176227
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 71,
+            "rows": 2048,
+            "compressed_bytes": 176915
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 72,
+            "rows": 2048,
+            "compressed_bytes": 176571
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 73,
+            "rows": 997,
+            "compressed_bytes": 88237
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 74,
+            "rows": 2048,
+            "compressed_bytes": 176717
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 75,
+            "rows": 2048,
+            "compressed_bytes": 175805
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 76,
+            "rows": 2048,
+            "compressed_bytes": 177126
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 77,
+            "rows": 2048,
+            "compressed_bytes": 176002
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 78,
+            "rows": 2048,
+            "compressed_bytes": 176130
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 79,
+            "rows": 2048,
+            "compressed_bytes": 176191
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 80,
+            "rows": 659,
+            "compressed_bytes": 60075
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 81,
+            "rows": 2048,
+            "compressed_bytes": 176996
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 82,
+            "rows": 2048,
+            "compressed_bytes": 176195
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 83,
+            "rows": 2048,
+            "compressed_bytes": 175923
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 84,
+            "rows": 2048,
+            "compressed_bytes": 176069
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 85,
+            "rows": 2048,
+            "compressed_bytes": 176633
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 86,
+            "rows": 2048,
+            "compressed_bytes": 176511
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 87,
+            "rows": 491,
+            "compressed_bytes": 45017
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 88,
+            "rows": 2048,
+            "compressed_bytes": 176199
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 89,
+            "rows": 2048,
+            "compressed_bytes": 176434
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 90,
+            "rows": 2048,
+            "compressed_bytes": 176844
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 91,
+            "rows": 2048,
+            "compressed_bytes": 176029
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 92,
+            "rows": 2048,
+            "compressed_bytes": 176991
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 93,
+            "rows": 2048,
+            "compressed_bytes": 176778
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 94,
+            "rows": 676,
+            "compressed_bytes": 61346
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 95,
+            "rows": 2048,
+            "compressed_bytes": 176485
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 96,
+            "rows": 2048,
+            "compressed_bytes": 176694
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 97,
+            "rows": 2048,
+            "compressed_bytes": 176845
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 98,
+            "rows": 2048,
+            "compressed_bytes": 176827
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 99,
+            "rows": 2048,
+            "compressed_bytes": 176117
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 100,
+            "rows": 2048,
+            "compressed_bytes": 175742
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 101,
+            "rows": 575,
+            "compressed_bytes": 52932
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 102,
+            "rows": 2048,
+            "compressed_bytes": 176429
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 103,
+            "rows": 2048,
+            "compressed_bytes": 175948
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 104,
+            "rows": 2048,
+            "compressed_bytes": 175602
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 105,
+            "rows": 2048,
+            "compressed_bytes": 176203
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 106,
+            "rows": 2048,
+            "compressed_bytes": 177072
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 107,
+            "rows": 2048,
+            "compressed_bytes": 176313
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 108,
+            "rows": 693,
+            "compressed_bytes": 62567
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 109,
+            "rows": 2048,
+            "compressed_bytes": 176910
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 110,
+            "rows": 2048,
+            "compressed_bytes": 176849
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 111,
+            "rows": 2048,
+            "compressed_bytes": 176640
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 112,
+            "rows": 2048,
+            "compressed_bytes": 176752
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 113,
+            "rows": 2048,
+            "compressed_bytes": 175953
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 114,
+            "rows": 2048,
+            "compressed_bytes": 176409
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 115,
+            "rows": 590,
+            "compressed_bytes": 54032
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 116,
+            "rows": 2048,
+            "compressed_bytes": 176182
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 117,
+            "rows": 2048,
+            "compressed_bytes": 176521
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 118,
+            "rows": 2048,
+            "compressed_bytes": 176528
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 119,
+            "rows": 2048,
+            "compressed_bytes": 176761
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 120,
+            "rows": 2048,
+            "compressed_bytes": 176783
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 121,
+            "rows": 2048,
+            "compressed_bytes": 176077
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 122,
+            "rows": 2639,
+            "compressed_bytes": 225904
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 123,
+            "rows": 2048,
+            "compressed_bytes": 175927
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 124,
+            "rows": 2048,
+            "compressed_bytes": 177292
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 125,
+            "rows": 2048,
+            "compressed_bytes": 176430
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 126,
+            "rows": 2048,
+            "compressed_bytes": 176931
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 127,
+            "rows": 2048,
+            "compressed_bytes": 176354
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 128,
+            "rows": 669,
+            "compressed_bytes": 60909
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 129,
+            "rows": 2048,
+            "compressed_bytes": 175856
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 130,
+            "rows": 2048,
+            "compressed_bytes": 176232
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 131,
+            "rows": 2048,
+            "compressed_bytes": 176171
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 132,
+            "rows": 2048,
+            "compressed_bytes": 176684
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 133,
+            "rows": 2048,
+            "compressed_bytes": 176761
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 134,
+            "rows": 2048,
+            "compressed_bytes": 176310
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 135,
+            "rows": 2787,
+            "compressed_bytes": 237608
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-2048.parquet",
+            "row_group": 136,
+            "rows": 1791,
+            "compressed_bytes": 155367
+          }
+        ]
+      },
+      {
+        "codec": "gzip",
+        "row_group_size": 8192,
+        "bytes": 21479097,
+        "median_seconds": 0.039393600018229336,
+        "seconds": [
+          0.03901489998679608,
+          0.039393600018229336,
+          0.04100139997899532
+        ],
+        "rows": 256559,
+        "metadata": [
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-8192.parquet",
+            "row_group": 0,
+            "rows": 8192,
+            "compressed_bytes": 684533
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-8192.parquet",
+            "row_group": 1,
+            "rows": 8775,
+            "compressed_bytes": 731484
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-8192.parquet",
+            "row_group": 2,
+            "rows": 8192,
+            "compressed_bytes": 682716
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-8192.parquet",
+            "row_group": 3,
+            "rows": 8762,
+            "compressed_bytes": 729893
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-8192.parquet",
+            "row_group": 4,
+            "rows": 9057,
+            "compressed_bytes": 754353
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-8192.parquet",
+            "row_group": 5,
+            "rows": 8192,
+            "compressed_bytes": 684230
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-8192.parquet",
+            "row_group": 6,
+            "rows": 8865,
+            "compressed_bytes": 739321
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-8192.parquet",
+            "row_group": 7,
+            "rows": 8775,
+            "compressed_bytes": 732974
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-8192.parquet",
+            "row_group": 8,
+            "rows": 8192,
+            "compressed_bytes": 684160
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-8192.parquet",
+            "row_group": 9,
+            "rows": 8747,
+            "compressed_bytes": 731407
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-8192.parquet",
+            "row_group": 10,
+            "rows": 8877,
+            "compressed_bytes": 742167
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-8192.parquet",
+            "row_group": 11,
+            "rows": 8192,
+            "compressed_bytes": 683602
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-8192.parquet",
+            "row_group": 12,
+            "rows": 8952,
+            "compressed_bytes": 746744
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-8192.parquet",
+            "row_group": 13,
+            "rows": 8730,
+            "compressed_bytes": 729320
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-8192.parquet",
+            "row_group": 14,
+            "rows": 8192,
+            "compressed_bytes": 684083
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-8192.parquet",
+            "row_group": 15,
+            "rows": 7753,
+            "compressed_bytes": 647703
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-8192.parquet",
+            "row_group": 16,
+            "rows": 8192,
+            "compressed_bytes": 683713
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-8192.parquet",
+            "row_group": 17,
+            "rows": 8851,
+            "compressed_bytes": 738118
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-8192.parquet",
+            "row_group": 18,
+            "rows": 8192,
+            "compressed_bytes": 683518
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-8192.parquet",
+            "row_group": 19,
+            "rows": 8683,
+            "compressed_bytes": 723866
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-8192.parquet",
+            "row_group": 20,
+            "rows": 8868,
+            "compressed_bytes": 740600
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-8192.parquet",
+            "row_group": 21,
+            "rows": 8192,
+            "compressed_bytes": 683332
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-8192.parquet",
+            "row_group": 22,
+            "rows": 8767,
+            "compressed_bytes": 729929
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-8192.parquet",
+            "row_group": 23,
+            "rows": 8885,
+            "compressed_bytes": 741668
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-8192.parquet",
+            "row_group": 24,
+            "rows": 8192,
+            "compressed_bytes": 683407
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-8192.parquet",
+            "row_group": 25,
+            "rows": 8782,
+            "compressed_bytes": 732413
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-8192.parquet",
+            "row_group": 26,
+            "rows": 8783,
+            "compressed_bytes": 732353
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-8192.parquet",
+            "row_group": 27,
+            "rows": 8192,
+            "compressed_bytes": 684449
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-8192.parquet",
+            "row_group": 28,
+            "rows": 8861,
+            "compressed_bytes": 738497
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-8192.parquet",
+            "row_group": 29,
+            "rows": 8674,
+            "compressed_bytes": 724390
+          }
+        ]
+      },
+      {
+        "codec": "gzip",
+        "row_group_size": 32768,
+        "bytes": 21221416,
+        "median_seconds": 0.03794419998303056,
+        "seconds": [
+          0.037638000037986785,
+          0.038543400005437434,
+          0.03794419998303056
+        ],
+        "rows": 256559,
+        "metadata": [
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-32768.parquet",
+            "row_group": 0,
+            "rows": 33921,
+            "compressed_bytes": 2800472
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-32768.parquet",
+            "row_group": 1,
+            "rows": 32841,
+            "compressed_bytes": 2714370
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-32768.parquet",
+            "row_group": 2,
+            "rows": 34008,
+            "compressed_bytes": 2813375
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-32768.parquet",
+            "row_group": 3,
+            "rows": 34678,
+            "compressed_bytes": 2866695
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-32768.parquet",
+            "row_group": 4,
+            "rows": 32867,
+            "compressed_bytes": 2714739
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-32768.parquet",
+            "row_group": 5,
+            "rows": 34712,
+            "compressed_bytes": 2865708
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-32768.parquet",
+            "row_group": 6,
+            "rows": 33949,
+            "compressed_bytes": 2805160
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\gzip-32768.parquet",
+            "row_group": 7,
+            "rows": 19583,
+            "compressed_bytes": 1621986
+          }
+        ]
+      },
+      {
+        "codec": "zstd",
+        "row_group_size": 2048,
+        "bytes": 21641433,
+        "median_seconds": 0.04952719999710098,
+        "seconds": [
+          0.04952719999710098,
+          0.05056620005052537,
+          0.04813850001664832
+        ],
+        "rows": 256559,
+        "metadata": [
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 0,
+            "rows": 2048,
+            "compressed_bytes": 170097
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 1,
+            "rows": 2048,
+            "compressed_bytes": 170403
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 2,
+            "rows": 2048,
+            "compressed_bytes": 169939
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 3,
+            "rows": 2048,
+            "compressed_bytes": 170636
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 4,
+            "rows": 2048,
+            "compressed_bytes": 170504
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 5,
+            "rows": 2048,
+            "compressed_bytes": 169872
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 6,
+            "rows": 2631,
+            "compressed_bytes": 216420
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 7,
+            "rows": 2048,
+            "compressed_bytes": 170275
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 8,
+            "rows": 2048,
+            "compressed_bytes": 169183
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 9,
+            "rows": 2048,
+            "compressed_bytes": 169660
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 10,
+            "rows": 2048,
+            "compressed_bytes": 169823
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 11,
+            "rows": 2048,
+            "compressed_bytes": 170337
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 12,
+            "rows": 570,
+            "compressed_bytes": 48855
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 13,
+            "rows": 2048,
+            "compressed_bytes": 169639
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 14,
+            "rows": 2048,
+            "compressed_bytes": 169666
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 15,
+            "rows": 2048,
+            "compressed_bytes": 169959
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 16,
+            "rows": 2048,
+            "compressed_bytes": 170098
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 17,
+            "rows": 2048,
+            "compressed_bytes": 169599
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 18,
+            "rows": 2048,
+            "compressed_bytes": 170602
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 19,
+            "rows": 865,
+            "compressed_bytes": 73343
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 20,
+            "rows": 2048,
+            "compressed_bytes": 170008
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 21,
+            "rows": 2048,
+            "compressed_bytes": 169921
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 22,
+            "rows": 2048,
+            "compressed_bytes": 170183
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 23,
+            "rows": 2048,
+            "compressed_bytes": 170197
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 24,
+            "rows": 2048,
+            "compressed_bytes": 170405
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 25,
+            "rows": 2048,
+            "compressed_bytes": 170263
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 26,
+            "rows": 673,
+            "compressed_bytes": 57002
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 27,
+            "rows": 2048,
+            "compressed_bytes": 170306
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 28,
+            "rows": 2048,
+            "compressed_bytes": 170131
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 29,
+            "rows": 2048,
+            "compressed_bytes": 170662
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 30,
+            "rows": 2048,
+            "compressed_bytes": 169925
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 31,
+            "rows": 2048,
+            "compressed_bytes": 170553
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 32,
+            "rows": 2048,
+            "compressed_bytes": 170207
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 33,
+            "rows": 583,
+            "compressed_bytes": 50377
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 34,
+            "rows": 2048,
+            "compressed_bytes": 170540
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 35,
+            "rows": 2048,
+            "compressed_bytes": 170177
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 36,
+            "rows": 2048,
+            "compressed_bytes": 170124
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 37,
+            "rows": 2048,
+            "compressed_bytes": 170309
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 38,
+            "rows": 2048,
+            "compressed_bytes": 170121
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 39,
+            "rows": 2048,
+            "compressed_bytes": 169845
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 40,
+            "rows": 555,
+            "compressed_bytes": 48467
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 41,
+            "rows": 2048,
+            "compressed_bytes": 170034
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 42,
+            "rows": 2048,
+            "compressed_bytes": 170583
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 43,
+            "rows": 2048,
+            "compressed_bytes": 169895
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 44,
+            "rows": 2048,
+            "compressed_bytes": 170248
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 45,
+            "rows": 2048,
+            "compressed_bytes": 170499
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 46,
+            "rows": 2048,
+            "compressed_bytes": 170300
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 47,
+            "rows": 685,
+            "compressed_bytes": 58812
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 48,
+            "rows": 2048,
+            "compressed_bytes": 170659
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 49,
+            "rows": 2048,
+            "compressed_bytes": 170131
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 50,
+            "rows": 2048,
+            "compressed_bytes": 170103
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 51,
+            "rows": 2048,
+            "compressed_bytes": 169562
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 52,
+            "rows": 2048,
+            "compressed_bytes": 170773
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 53,
+            "rows": 2048,
+            "compressed_bytes": 169895
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 54,
+            "rows": 760,
+            "compressed_bytes": 64281
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 55,
+            "rows": 2048,
+            "compressed_bytes": 170039
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 56,
+            "rows": 2048,
+            "compressed_bytes": 169923
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 57,
+            "rows": 2048,
+            "compressed_bytes": 170339
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 58,
+            "rows": 2048,
+            "compressed_bytes": 170233
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 59,
+            "rows": 2048,
+            "compressed_bytes": 170948
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 60,
+            "rows": 2048,
+            "compressed_bytes": 170524
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 61,
+            "rows": 538,
+            "compressed_bytes": 46377
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 62,
+            "rows": 2048,
+            "compressed_bytes": 170182
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 63,
+            "rows": 2048,
+            "compressed_bytes": 170278
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 64,
+            "rows": 2048,
+            "compressed_bytes": 170890
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 65,
+            "rows": 2048,
+            "compressed_bytes": 169602
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 66,
+            "rows": 2048,
+            "compressed_bytes": 169712
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 67,
+            "rows": 2048,
+            "compressed_bytes": 169942
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 68,
+            "rows": 612,
+            "compressed_bytes": 53036
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 69,
+            "rows": 2048,
+            "compressed_bytes": 169833
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 70,
+            "rows": 2048,
+            "compressed_bytes": 170329
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 71,
+            "rows": 2048,
+            "compressed_bytes": 170134
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 72,
+            "rows": 997,
+            "compressed_bytes": 83515
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 73,
+            "rows": 2048,
+            "compressed_bytes": 170014
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 74,
+            "rows": 2048,
+            "compressed_bytes": 169228
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 75,
+            "rows": 2048,
+            "compressed_bytes": 170773
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 76,
+            "rows": 2048,
+            "compressed_bytes": 169372
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 77,
+            "rows": 2048,
+            "compressed_bytes": 169633
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 78,
+            "rows": 2048,
+            "compressed_bytes": 169814
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 79,
+            "rows": 659,
+            "compressed_bytes": 56509
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 80,
+            "rows": 2048,
+            "compressed_bytes": 170695
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 81,
+            "rows": 2048,
+            "compressed_bytes": 169710
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 82,
+            "rows": 2048,
+            "compressed_bytes": 169287
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 83,
+            "rows": 2048,
+            "compressed_bytes": 169676
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 84,
+            "rows": 2048,
+            "compressed_bytes": 170253
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 85,
+            "rows": 2048,
+            "compressed_bytes": 170157
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 86,
+            "rows": 491,
+            "compressed_bytes": 42291
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 87,
+            "rows": 2048,
+            "compressed_bytes": 169734
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 88,
+            "rows": 2048,
+            "compressed_bytes": 170033
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 89,
+            "rows": 2048,
+            "compressed_bytes": 170521
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 90,
+            "rows": 2048,
+            "compressed_bytes": 169740
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 91,
+            "rows": 2048,
+            "compressed_bytes": 170519
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 92,
+            "rows": 2048,
+            "compressed_bytes": 170393
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 93,
+            "rows": 2724,
+            "compressed_bytes": 224605
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 94,
+            "rows": 2048,
+            "compressed_bytes": 170146
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 95,
+            "rows": 2048,
+            "compressed_bytes": 170361
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 96,
+            "rows": 2048,
+            "compressed_bytes": 170529
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 97,
+            "rows": 2048,
+            "compressed_bytes": 169901
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 98,
+            "rows": 2048,
+            "compressed_bytes": 169446
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 99,
+            "rows": 575,
+            "compressed_bytes": 49808
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 100,
+            "rows": 2048,
+            "compressed_bytes": 169896
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 101,
+            "rows": 2048,
+            "compressed_bytes": 169664
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 102,
+            "rows": 2048,
+            "compressed_bytes": 169419
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 103,
+            "rows": 2048,
+            "compressed_bytes": 169743
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 104,
+            "rows": 2048,
+            "compressed_bytes": 170958
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 105,
+            "rows": 2048,
+            "compressed_bytes": 170019
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 106,
+            "rows": 693,
+            "compressed_bytes": 59012
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 107,
+            "rows": 2048,
+            "compressed_bytes": 170118
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 108,
+            "rows": 2048,
+            "compressed_bytes": 170411
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 109,
+            "rows": 2048,
+            "compressed_bytes": 170361
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 110,
+            "rows": 2048,
+            "compressed_bytes": 170381
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 111,
+            "rows": 2048,
+            "compressed_bytes": 169767
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 112,
+            "rows": 2048,
+            "compressed_bytes": 170206
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 113,
+            "rows": 590,
+            "compressed_bytes": 50808
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 114,
+            "rows": 2048,
+            "compressed_bytes": 169930
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 115,
+            "rows": 2048,
+            "compressed_bytes": 170012
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 116,
+            "rows": 2048,
+            "compressed_bytes": 170161
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 117,
+            "rows": 2048,
+            "compressed_bytes": 170388
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 118,
+            "rows": 2048,
+            "compressed_bytes": 170471
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 119,
+            "rows": 2048,
+            "compressed_bytes": 169761
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 120,
+            "rows": 2639,
+            "compressed_bytes": 217681
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 121,
+            "rows": 2048,
+            "compressed_bytes": 169460
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 122,
+            "rows": 2048,
+            "compressed_bytes": 170524
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 123,
+            "rows": 2048,
+            "compressed_bytes": 169884
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 124,
+            "rows": 2048,
+            "compressed_bytes": 170056
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 125,
+            "rows": 2048,
+            "compressed_bytes": 170042
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 126,
+            "rows": 669,
+            "compressed_bytes": 57351
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 127,
+            "rows": 2048,
+            "compressed_bytes": 170084
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 128,
+            "rows": 2048,
+            "compressed_bytes": 169545
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 129,
+            "rows": 2048,
+            "compressed_bytes": 169858
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 130,
+            "rows": 2048,
+            "compressed_bytes": 170391
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 131,
+            "rows": 2048,
+            "compressed_bytes": 170157
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 132,
+            "rows": 2048,
+            "compressed_bytes": 170159
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 133,
+            "rows": 2787,
+            "compressed_bytes": 229104
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-2048.parquet",
+            "row_group": 134,
+            "rows": 1791,
+            "compressed_bytes": 148336
+          }
+        ]
+      },
+      {
+        "codec": "zstd",
+        "row_group_size": 8192,
+        "bytes": 20616980,
+        "median_seconds": 0.03905079996911809,
+        "seconds": [
+          0.04054010001709685,
+          0.03905079996911809,
+          0.038082599989138544
+        ],
+        "rows": 256559,
+        "metadata": [
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-8192.parquet",
+            "row_group": 0,
+            "rows": 8192,
+            "compressed_bytes": 657325
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-8192.parquet",
+            "row_group": 1,
+            "rows": 8775,
+            "compressed_bytes": 702661
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-8192.parquet",
+            "row_group": 2,
+            "rows": 8192,
+            "compressed_bytes": 655138
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-8192.parquet",
+            "row_group": 3,
+            "rows": 8762,
+            "compressed_bytes": 700689
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-8192.parquet",
+            "row_group": 4,
+            "rows": 9057,
+            "compressed_bytes": 724219
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-8192.parquet",
+            "row_group": 5,
+            "rows": 8192,
+            "compressed_bytes": 656966
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-8192.parquet",
+            "row_group": 6,
+            "rows": 8865,
+            "compressed_bytes": 708953
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-8192.parquet",
+            "row_group": 7,
+            "rows": 8775,
+            "compressed_bytes": 702835
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-8192.parquet",
+            "row_group": 8,
+            "rows": 8192,
+            "compressed_bytes": 656401
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-8192.parquet",
+            "row_group": 9,
+            "rows": 8747,
+            "compressed_bytes": 701415
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-8192.parquet",
+            "row_group": 10,
+            "rows": 8877,
+            "compressed_bytes": 711641
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-8192.parquet",
+            "row_group": 11,
+            "rows": 8192,
+            "compressed_bytes": 656524
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-8192.parquet",
+            "row_group": 12,
+            "rows": 8952,
+            "compressed_bytes": 716217
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-8192.parquet",
+            "row_group": 13,
+            "rows": 8730,
+            "compressed_bytes": 699746
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-8192.parquet",
+            "row_group": 14,
+            "rows": 8192,
+            "compressed_bytes": 657064
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-8192.parquet",
+            "row_group": 15,
+            "rows": 9801,
+            "compressed_bytes": 782396
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-8192.parquet",
+            "row_group": 16,
+            "rows": 8192,
+            "compressed_bytes": 655246
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-8192.parquet",
+            "row_group": 17,
+            "rows": 8851,
+            "compressed_bytes": 708248
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-8192.parquet",
+            "row_group": 18,
+            "rows": 6635,
+            "compressed_bytes": 535043
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-8192.parquet",
+            "row_group": 19,
+            "rows": 8192,
+            "compressed_bytes": 655875
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-8192.parquet",
+            "row_group": 20,
+            "rows": 8868,
+            "compressed_bytes": 711509
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-8192.parquet",
+            "row_group": 21,
+            "rows": 8192,
+            "compressed_bytes": 656291
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-8192.parquet",
+            "row_group": 22,
+            "rows": 8767,
+            "compressed_bytes": 700429
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-8192.parquet",
+            "row_group": 23,
+            "rows": 8885,
+            "compressed_bytes": 711365
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-8192.parquet",
+            "row_group": 24,
+            "rows": 8192,
+            "compressed_bytes": 656795
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-8192.parquet",
+            "row_group": 25,
+            "rows": 8782,
+            "compressed_bytes": 702609
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-8192.parquet",
+            "row_group": 26,
+            "rows": 8783,
+            "compressed_bytes": 703129
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-8192.parquet",
+            "row_group": 27,
+            "rows": 8192,
+            "compressed_bytes": 656580
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-8192.parquet",
+            "row_group": 28,
+            "rows": 8861,
+            "compressed_bytes": 708773
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-8192.parquet",
+            "row_group": 29,
+            "rows": 8674,
+            "compressed_bytes": 694813
+          }
+        ]
+      },
+      {
+        "codec": "zstd",
+        "row_group_size": 32768,
+        "bytes": 20066421,
+        "median_seconds": 0.03615559998434037,
+        "seconds": [
+          0.03615559998434037,
+          0.03627290000440553,
+          0.036143000004813075
+        ],
+        "rows": 256559,
+        "metadata": [
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-32768.parquet",
+            "row_group": 0,
+            "rows": 33921,
+            "compressed_bytes": 2646019
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-32768.parquet",
+            "row_group": 1,
+            "rows": 32841,
+            "compressed_bytes": 2565212
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-32768.parquet",
+            "row_group": 2,
+            "rows": 34008,
+            "compressed_bytes": 2655563
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-32768.parquet",
+            "row_group": 3,
+            "rows": 34678,
+            "compressed_bytes": 2706947
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-32768.parquet",
+            "row_group": 4,
+            "rows": 32867,
+            "compressed_bytes": 2565648
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-32768.parquet",
+            "row_group": 5,
+            "rows": 32664,
+            "compressed_bytes": 2554352
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-32768.parquet",
+            "row_group": 6,
+            "rows": 33949,
+            "compressed_bytes": 2652159
+          },
+          {
+            "file": "data\\duckdb\\lab2_matrix\\zstd-32768.parquet",
+            "row_group": 7,
+            "rows": 21631,
+            "compressed_bytes": 1701602
+          }
+        ]
+      }
+    ],
+    "note": "One complete existing event day, identical typed V2 records and query for every combination; actual metadata reports rows and compressed bytes per group."
+  },
+  "cli_benchmark_script": "data\\lab2\\pipeline-final.benchmark.sql",
+  "cli_timer_on_transcript": "data\\lab2\\pipeline-final.timer-on.txt",
+  "cli_timer_on": {
+    "raw_seconds": [
+      7.106,
+      6.708,
+      7.027
+    ],
+    "parquet_seconds": [
+      0.09,
+      0.049,
+      0.048
+    ],
+    "raw_median_seconds": 7.027,
+    "parquet_median_seconds": 0.049
+  }
+}

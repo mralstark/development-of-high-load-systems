@@ -66,6 +66,17 @@ class LoadingTests(unittest.TestCase):
             self.assertEqual([call.args[1] for call in runner.duck.call_args_list],
                              ["repeat-before", "repeat-load", "repeat-after"])
 
+    def test_pruning_accepts_actual_cli_text_explain_in_json_mode(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            runner = Runner(Path(temporary)/"proof")
+            runner.duck = Mock(side_effect=[
+                "HTTPFS HTTP Stats\n in: 24.2 MiB\nTotal Files Read: 32",
+                "HTTPFS HTTP Stats\n in: 3.0 MiB\nTotal Files Read: 1"])
+            result = runner.pruning("2026-10-18")
+            self.assertTrue(result["pruning_confirmed"])
+            self.assertEqual(result["all-days"]["files_read"], 32)
+            self.assertEqual(result["one-day"]["files_read"], 1)
+
     def test_repeat_duplicate_count_is_saved_as_failure_not_success(self):
         with tempfile.TemporaryDirectory() as temporary:
             runner = Runner(Path(temporary)/"proof")

@@ -174,8 +174,8 @@ class Runner:
         result = {}
         for tag,where in [("all-days", ""), ("one-day", predicate)]:
             query = QUERY+where+" GROUP BY 1,2 ORDER BY 1,2;"
-            rows = self.duck("EXPLAIN ANALYZE "+query, "explain-"+tag, rows=True)
-            plan = "\n".join(str(v) for row in rows for v in row.values())
+            # The pinned CLI renders EXPLAIN as a text plan even with -json.
+            plan = self.duck("EXPLAIN ANALYZE "+query, "explain-"+tag)
             (self.evidence / ("plan-"+tag+".txt")).write_text(plan, encoding="utf-8")
             result[tag] = dict(query=query, **profile_stats(plan))
         result["day"] = day

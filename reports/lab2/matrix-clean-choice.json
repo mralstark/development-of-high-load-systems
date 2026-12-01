@@ -1,0 +1,4836 @@
+{
+  "day_utc": "2026-10-18",
+  "source_contacts": 0,
+  "raw": "E:\\CodexLabs\\variant025\\lab2-4\\data\\raw",
+  "output": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice",
+  "status": "complete",
+  "duckdb_version": "1.5.5",
+  "input": {
+    "raw_files": 366,
+    "all_raw_rows_validated": true,
+    "selected_rows": 256559,
+    "selected_unique_keys": 256559,
+    "selected_non_null_bot": 256559,
+    "schema": "V2 projection from jobs/to_parquet.sql; bot included",
+    "order": "event_time,event_key"
+  },
+  "matrix": {
+    "combinations": 16,
+    "rows": [
+      {
+        "codec": "uncompressed",
+        "row_group_size": 2048,
+        "bytes": 44414771,
+        "seconds": [
+          0.04804269998567179,
+          0.042467899969778955,
+          0.043659100017976016
+        ],
+        "median_seconds": 0.043659100017976016,
+        "rows": 256559,
+        "result_groups": 96,
+        "write_seconds": 2.7712519000051543,
+        "actual_row_groups": 126,
+        "metadata": [
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 0,
+            "rows": 2048,
+            "compressed_bytes": 359057
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 1,
+            "rows": 2048,
+            "compressed_bytes": 360615
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 2,
+            "rows": 2048,
+            "compressed_bytes": 363578
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 3,
+            "rows": 2048,
+            "compressed_bytes": 337552
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 4,
+            "rows": 2048,
+            "compressed_bytes": 341478
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 5,
+            "rows": 2048,
+            "compressed_bytes": 345104
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 6,
+            "rows": 2048,
+            "compressed_bytes": 326651
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 7,
+            "rows": 2048,
+            "compressed_bytes": 340336
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 8,
+            "rows": 2048,
+            "compressed_bytes": 361612
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 9,
+            "rows": 2048,
+            "compressed_bytes": 338224
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 10,
+            "rows": 2048,
+            "compressed_bytes": 324441
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 11,
+            "rows": 2048,
+            "compressed_bytes": 338082
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 12,
+            "rows": 2048,
+            "compressed_bytes": 338482
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 13,
+            "rows": 2048,
+            "compressed_bytes": 365512
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 14,
+            "rows": 2048,
+            "compressed_bytes": 345563
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 15,
+            "rows": 2048,
+            "compressed_bytes": 358491
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 16,
+            "rows": 2048,
+            "compressed_bytes": 357987
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 17,
+            "rows": 2048,
+            "compressed_bytes": 354448
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 18,
+            "rows": 2048,
+            "compressed_bytes": 335692
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 19,
+            "rows": 2048,
+            "compressed_bytes": 337050
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 20,
+            "rows": 2048,
+            "compressed_bytes": 355919
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 21,
+            "rows": 2048,
+            "compressed_bytes": 357630
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 22,
+            "rows": 2048,
+            "compressed_bytes": 355022
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 23,
+            "rows": 2048,
+            "compressed_bytes": 357057
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 24,
+            "rows": 2048,
+            "compressed_bytes": 353566
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 25,
+            "rows": 2048,
+            "compressed_bytes": 354741
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 26,
+            "rows": 2048,
+            "compressed_bytes": 355233
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 27,
+            "rows": 2048,
+            "compressed_bytes": 354421
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 28,
+            "rows": 2048,
+            "compressed_bytes": 357938
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 29,
+            "rows": 2048,
+            "compressed_bytes": 342028
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 30,
+            "rows": 2048,
+            "compressed_bytes": 343604
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 31,
+            "rows": 2048,
+            "compressed_bytes": 358266
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 32,
+            "rows": 2048,
+            "compressed_bytes": 356032
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 33,
+            "rows": 2048,
+            "compressed_bytes": 354207
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 34,
+            "rows": 2048,
+            "compressed_bytes": 354838
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 35,
+            "rows": 2048,
+            "compressed_bytes": 357014
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 36,
+            "rows": 2048,
+            "compressed_bytes": 358874
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 37,
+            "rows": 2048,
+            "compressed_bytes": 352732
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 38,
+            "rows": 2048,
+            "compressed_bytes": 322812
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 39,
+            "rows": 2048,
+            "compressed_bytes": 352909
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 40,
+            "rows": 2048,
+            "compressed_bytes": 354206
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 41,
+            "rows": 2048,
+            "compressed_bytes": 355965
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 42,
+            "rows": 2048,
+            "compressed_bytes": 353000
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 43,
+            "rows": 2048,
+            "compressed_bytes": 352167
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 44,
+            "rows": 2048,
+            "compressed_bytes": 351393
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 45,
+            "rows": 2048,
+            "compressed_bytes": 351024
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 46,
+            "rows": 2048,
+            "compressed_bytes": 349602
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 47,
+            "rows": 2048,
+            "compressed_bytes": 357699
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 48,
+            "rows": 2048,
+            "compressed_bytes": 351760
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 49,
+            "rows": 2048,
+            "compressed_bytes": 352282
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 50,
+            "rows": 2048,
+            "compressed_bytes": 344508
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 51,
+            "rows": 2048,
+            "compressed_bytes": 295076
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 52,
+            "rows": 2048,
+            "compressed_bytes": 352979
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 53,
+            "rows": 2048,
+            "compressed_bytes": 354562
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 54,
+            "rows": 2048,
+            "compressed_bytes": 355232
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 55,
+            "rows": 2048,
+            "compressed_bytes": 330017
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 56,
+            "rows": 2048,
+            "compressed_bytes": 355882
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 57,
+            "rows": 2048,
+            "compressed_bytes": 356745
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 58,
+            "rows": 2048,
+            "compressed_bytes": 357505
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 59,
+            "rows": 2048,
+            "compressed_bytes": 356092
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 60,
+            "rows": 2048,
+            "compressed_bytes": 334829
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 61,
+            "rows": 2048,
+            "compressed_bytes": 333074
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 62,
+            "rows": 2048,
+            "compressed_bytes": 355146
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 63,
+            "rows": 2048,
+            "compressed_bytes": 357281
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 64,
+            "rows": 2048,
+            "compressed_bytes": 357058
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 65,
+            "rows": 2048,
+            "compressed_bytes": 355833
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 66,
+            "rows": 2048,
+            "compressed_bytes": 358170
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 67,
+            "rows": 2048,
+            "compressed_bytes": 354308
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 68,
+            "rows": 2048,
+            "compressed_bytes": 357180
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 69,
+            "rows": 2048,
+            "compressed_bytes": 360931
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 70,
+            "rows": 2048,
+            "compressed_bytes": 359017
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 71,
+            "rows": 2048,
+            "compressed_bytes": 358330
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 72,
+            "rows": 2048,
+            "compressed_bytes": 357029
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 73,
+            "rows": 2048,
+            "compressed_bytes": 358150
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 74,
+            "rows": 2048,
+            "compressed_bytes": 359759
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 75,
+            "rows": 2048,
+            "compressed_bytes": 358943
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 76,
+            "rows": 2048,
+            "compressed_bytes": 329920
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 77,
+            "rows": 2048,
+            "compressed_bytes": 330180
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 78,
+            "rows": 2048,
+            "compressed_bytes": 355590
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 79,
+            "rows": 2048,
+            "compressed_bytes": 352354
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 80,
+            "rows": 2048,
+            "compressed_bytes": 355793
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 81,
+            "rows": 2048,
+            "compressed_bytes": 355561
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 82,
+            "rows": 2048,
+            "compressed_bytes": 358168
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 83,
+            "rows": 2048,
+            "compressed_bytes": 357200
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 84,
+            "rows": 2048,
+            "compressed_bytes": 356716
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 85,
+            "rows": 2048,
+            "compressed_bytes": 355117
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 86,
+            "rows": 2048,
+            "compressed_bytes": 352688
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 87,
+            "rows": 2048,
+            "compressed_bytes": 352271
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 88,
+            "rows": 2048,
+            "compressed_bytes": 355041
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 89,
+            "rows": 2048,
+            "compressed_bytes": 356070
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 90,
+            "rows": 2048,
+            "compressed_bytes": 354688
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 91,
+            "rows": 2048,
+            "compressed_bytes": 353996
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 92,
+            "rows": 2048,
+            "compressed_bytes": 357957
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 93,
+            "rows": 2048,
+            "compressed_bytes": 359604
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 94,
+            "rows": 2048,
+            "compressed_bytes": 354607
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 95,
+            "rows": 2048,
+            "compressed_bytes": 356527
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 96,
+            "rows": 2048,
+            "compressed_bytes": 356325
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 97,
+            "rows": 2048,
+            "compressed_bytes": 353418
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 98,
+            "rows": 2048,
+            "compressed_bytes": 354028
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 99,
+            "rows": 2048,
+            "compressed_bytes": 356540
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 100,
+            "rows": 2048,
+            "compressed_bytes": 358294
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 101,
+            "rows": 2048,
+            "compressed_bytes": 355773
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 102,
+            "rows": 2048,
+            "compressed_bytes": 357625
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 103,
+            "rows": 2048,
+            "compressed_bytes": 357951
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 104,
+            "rows": 2048,
+            "compressed_bytes": 357221
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 105,
+            "rows": 2048,
+            "compressed_bytes": 359681
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 106,
+            "rows": 2048,
+            "compressed_bytes": 360683
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 107,
+            "rows": 2048,
+            "compressed_bytes": 354226
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 108,
+            "rows": 2048,
+            "compressed_bytes": 353653
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 109,
+            "rows": 2048,
+            "compressed_bytes": 356774
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 110,
+            "rows": 2048,
+            "compressed_bytes": 351689
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 111,
+            "rows": 2048,
+            "compressed_bytes": 352620
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 112,
+            "rows": 2048,
+            "compressed_bytes": 352672
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 113,
+            "rows": 2048,
+            "compressed_bytes": 347128
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 114,
+            "rows": 2048,
+            "compressed_bytes": 354498
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 115,
+            "rows": 2048,
+            "compressed_bytes": 353068
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 116,
+            "rows": 2048,
+            "compressed_bytes": 353777
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 117,
+            "rows": 2048,
+            "compressed_bytes": 355192
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 118,
+            "rows": 2048,
+            "compressed_bytes": 357796
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 119,
+            "rows": 2048,
+            "compressed_bytes": 355683
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 120,
+            "rows": 2048,
+            "compressed_bytes": 354130
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 121,
+            "rows": 2048,
+            "compressed_bytes": 358084
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 122,
+            "rows": 2048,
+            "compressed_bytes": 356447
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 123,
+            "rows": 2048,
+            "compressed_bytes": 352488
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 124,
+            "rows": 2048,
+            "compressed_bytes": 351638
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-2048.parquet",
+            "row_group": 125,
+            "rows": 559,
+            "compressed_bytes": 97784
+          }
+        ]
+      },
+      {
+        "codec": "uncompressed",
+        "row_group_size": 8192,
+        "bytes": 42169110,
+        "seconds": [
+          0.03552259999560192,
+          0.03561150003224611,
+          0.03570639999816194
+        ],
+        "median_seconds": 0.03561150003224611,
+        "rows": 256559,
+        "result_groups": 96,
+        "write_seconds": 0.4711729999980889,
+        "actual_row_groups": 32,
+        "metadata": [
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-8192.parquet",
+            "row_group": 0,
+            "rows": 8192,
+            "compressed_bytes": 1352704
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-8192.parquet",
+            "row_group": 1,
+            "rows": 8192,
+            "compressed_bytes": 1356564
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-8192.parquet",
+            "row_group": 2,
+            "rows": 8192,
+            "compressed_bytes": 1356058
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-8192.parquet",
+            "row_group": 3,
+            "rows": 8192,
+            "compressed_bytes": 1369865
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-8192.parquet",
+            "row_group": 4,
+            "rows": 8192,
+            "compressed_bytes": 1334383
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-8192.parquet",
+            "row_group": 5,
+            "rows": 8192,
+            "compressed_bytes": 1330676
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-8192.parquet",
+            "row_group": 6,
+            "rows": 8192,
+            "compressed_bytes": 1325778
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-8192.parquet",
+            "row_group": 7,
+            "rows": 8192,
+            "compressed_bytes": 1363088
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-8192.parquet",
+            "row_group": 8,
+            "rows": 8192,
+            "compressed_bytes": 1351936
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-8192.parquet",
+            "row_group": 9,
+            "rows": 8192,
+            "compressed_bytes": 1317452
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-8192.parquet",
+            "row_group": 10,
+            "rows": 8192,
+            "compressed_bytes": 1322490
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-8192.parquet",
+            "row_group": 11,
+            "rows": 8192,
+            "compressed_bytes": 1314668
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-8192.parquet",
+            "row_group": 12,
+            "rows": 8192,
+            "compressed_bytes": 1287688
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-8192.parquet",
+            "row_group": 13,
+            "rows": 8192,
+            "compressed_bytes": 1322253
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-8192.parquet",
+            "row_group": 14,
+            "rows": 8192,
+            "compressed_bytes": 1340156
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-8192.parquet",
+            "row_group": 15,
+            "rows": 8192,
+            "compressed_bytes": 1333757
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-8192.parquet",
+            "row_group": 16,
+            "rows": 8192,
+            "compressed_bytes": 1339419
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-8192.parquet",
+            "row_group": 17,
+            "rows": 8192,
+            "compressed_bytes": 1349221
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-8192.parquet",
+            "row_group": 18,
+            "rows": 8192,
+            "compressed_bytes": 1345119
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-8192.parquet",
+            "row_group": 19,
+            "rows": 8192,
+            "compressed_bytes": 1339626
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-8192.parquet",
+            "row_group": 20,
+            "rows": 8192,
+            "compressed_bytes": 1335393
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-8192.parquet",
+            "row_group": 21,
+            "rows": 8192,
+            "compressed_bytes": 1325600
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-8192.parquet",
+            "row_group": 22,
+            "rows": 8192,
+            "compressed_bytes": 1417950
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-8192.parquet",
+            "row_group": 23,
+            "rows": 8192,
+            "compressed_bytes": 1426484
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-8192.parquet",
+            "row_group": 24,
+            "rows": 8192,
+            "compressed_bytes": 1331147
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-8192.parquet",
+            "row_group": 25,
+            "rows": 8192,
+            "compressed_bytes": 1338942
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-8192.parquet",
+            "row_group": 26,
+            "rows": 8192,
+            "compressed_bytes": 1342477
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-8192.parquet",
+            "row_group": 27,
+            "rows": 8192,
+            "compressed_bytes": 1326760
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-8192.parquet",
+            "row_group": 28,
+            "rows": 8192,
+            "compressed_bytes": 1323572
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-8192.parquet",
+            "row_group": 29,
+            "rows": 8192,
+            "compressed_bytes": 1331190
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-8192.parquet",
+            "row_group": 30,
+            "rows": 8192,
+            "compressed_bytes": 1332057
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-8192.parquet",
+            "row_group": 31,
+            "rows": 2607,
+            "compressed_bytes": 448941
+          }
+        ]
+      },
+      {
+        "codec": "uncompressed",
+        "row_group_size": 32768,
+        "bytes": 41771636,
+        "seconds": [
+          0.0337998999748379,
+          0.033972500008530915,
+          0.03340459999162704
+        ],
+        "median_seconds": 0.0337998999748379,
+        "rows": 256559,
+        "result_groups": 96,
+        "write_seconds": 0.4802274000248872,
+        "actual_row_groups": 8,
+        "metadata": [
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-32768.parquet",
+            "row_group": 0,
+            "rows": 32768,
+            "compressed_bytes": 5420738
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-32768.parquet",
+            "row_group": 1,
+            "rows": 32768,
+            "compressed_bytes": 5335527
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-32768.parquet",
+            "row_group": 2,
+            "rows": 32768,
+            "compressed_bytes": 5293649
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-32768.parquet",
+            "row_group": 3,
+            "rows": 32768,
+            "compressed_bytes": 5265886
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-32768.parquet",
+            "row_group": 4,
+            "rows": 32768,
+            "compressed_bytes": 5354354
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-32768.parquet",
+            "row_group": 5,
+            "rows": 32768,
+            "compressed_bytes": 5308383
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-32768.parquet",
+            "row_group": 6,
+            "rows": 32768,
+            "compressed_bytes": 5320958
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-32768.parquet",
+            "row_group": 7,
+            "rows": 27183,
+            "compressed_bytes": 4391162
+          }
+        ]
+      },
+      {
+        "codec": "uncompressed",
+        "row_group_size": 122880,
+        "bytes": 41690771,
+        "seconds": [
+          0.03401629999279976,
+          0.03489750000881031,
+          0.033769499976187944
+        ],
+        "median_seconds": 0.03401629999279976,
+        "rows": 256559,
+        "result_groups": 96,
+        "write_seconds": 0.39900529995793477,
+        "actual_row_groups": 3,
+        "metadata": [
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-122880.parquet",
+            "row_group": 0,
+            "rows": 122880,
+            "compressed_bytes": 19970579
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-122880.parquet",
+            "row_group": 1,
+            "rows": 122880,
+            "compressed_bytes": 19925532
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\uncompressed-122880.parquet",
+            "row_group": 2,
+            "rows": 10799,
+            "compressed_bytes": 1750223
+          }
+        ]
+      },
+      {
+        "codec": "snappy",
+        "row_group_size": 2048,
+        "bytes": 30641298,
+        "seconds": [
+          0.04790269996738061,
+          0.04394180001690984,
+          0.044758400006685406
+        ],
+        "median_seconds": 0.044758400006685406,
+        "rows": 256559,
+        "result_groups": 96,
+        "write_seconds": 0.5430104999686591,
+        "actual_row_groups": 126,
+        "metadata": [
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 0,
+            "rows": 2048,
+            "compressed_bytes": 242296
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 1,
+            "rows": 2048,
+            "compressed_bytes": 240819
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 2,
+            "rows": 2048,
+            "compressed_bytes": 245441
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 3,
+            "rows": 2048,
+            "compressed_bytes": 236621
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 4,
+            "rows": 2048,
+            "compressed_bytes": 235068
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 5,
+            "rows": 2048,
+            "compressed_bytes": 240499
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 6,
+            "rows": 2048,
+            "compressed_bytes": 232636
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 7,
+            "rows": 2048,
+            "compressed_bytes": 235614
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 8,
+            "rows": 2048,
+            "compressed_bytes": 240106
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 9,
+            "rows": 2048,
+            "compressed_bytes": 227485
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 10,
+            "rows": 2048,
+            "compressed_bytes": 225005
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 11,
+            "rows": 2048,
+            "compressed_bytes": 227540
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 12,
+            "rows": 2048,
+            "compressed_bytes": 223738
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 13,
+            "rows": 2048,
+            "compressed_bytes": 239591
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 14,
+            "rows": 2048,
+            "compressed_bytes": 237500
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 15,
+            "rows": 2048,
+            "compressed_bytes": 242411
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 16,
+            "rows": 2048,
+            "compressed_bytes": 237331
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 17,
+            "rows": 2048,
+            "compressed_bytes": 239598
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 18,
+            "rows": 2048,
+            "compressed_bytes": 227640
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 19,
+            "rows": 2048,
+            "compressed_bytes": 229520
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 20,
+            "rows": 2048,
+            "compressed_bytes": 242776
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 21,
+            "rows": 2048,
+            "compressed_bytes": 242382
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 22,
+            "rows": 2048,
+            "compressed_bytes": 241692
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 23,
+            "rows": 2048,
+            "compressed_bytes": 235900
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 24,
+            "rows": 2048,
+            "compressed_bytes": 244003
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 25,
+            "rows": 2048,
+            "compressed_bytes": 246458
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 26,
+            "rows": 2048,
+            "compressed_bytes": 246805
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 27,
+            "rows": 2048,
+            "compressed_bytes": 244823
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 28,
+            "rows": 2048,
+            "compressed_bytes": 242833
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 29,
+            "rows": 2048,
+            "compressed_bytes": 236609
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 30,
+            "rows": 2048,
+            "compressed_bytes": 223889
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 31,
+            "rows": 2048,
+            "compressed_bytes": 239219
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 32,
+            "rows": 2048,
+            "compressed_bytes": 244589
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 33,
+            "rows": 2048,
+            "compressed_bytes": 243866
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 34,
+            "rows": 2048,
+            "compressed_bytes": 243259
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 35,
+            "rows": 2048,
+            "compressed_bytes": 236272
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 36,
+            "rows": 2048,
+            "compressed_bytes": 244169
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 37,
+            "rows": 2048,
+            "compressed_bytes": 243549
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 38,
+            "rows": 2048,
+            "compressed_bytes": 229296
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 39,
+            "rows": 2048,
+            "compressed_bytes": 237340
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 40,
+            "rows": 2048,
+            "compressed_bytes": 243408
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 41,
+            "rows": 2048,
+            "compressed_bytes": 241902
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 42,
+            "rows": 2048,
+            "compressed_bytes": 241604
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 43,
+            "rows": 2048,
+            "compressed_bytes": 245300
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 44,
+            "rows": 2048,
+            "compressed_bytes": 243840
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 45,
+            "rows": 2048,
+            "compressed_bytes": 249460
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 46,
+            "rows": 2048,
+            "compressed_bytes": 246411
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 47,
+            "rows": 2048,
+            "compressed_bytes": 246247
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 48,
+            "rows": 2048,
+            "compressed_bytes": 245366
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 49,
+            "rows": 2048,
+            "compressed_bytes": 244912
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 50,
+            "rows": 2048,
+            "compressed_bytes": 236679
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 51,
+            "rows": 2048,
+            "compressed_bytes": 219783
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 52,
+            "rows": 2048,
+            "compressed_bytes": 242715
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 53,
+            "rows": 2048,
+            "compressed_bytes": 247033
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 54,
+            "rows": 2048,
+            "compressed_bytes": 245043
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 55,
+            "rows": 2048,
+            "compressed_bytes": 234480
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 56,
+            "rows": 2048,
+            "compressed_bytes": 241278
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 57,
+            "rows": 2048,
+            "compressed_bytes": 244430
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 58,
+            "rows": 2048,
+            "compressed_bytes": 242749
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 59,
+            "rows": 2048,
+            "compressed_bytes": 243104
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 60,
+            "rows": 2048,
+            "compressed_bytes": 236502
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 61,
+            "rows": 2048,
+            "compressed_bytes": 238534
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 62,
+            "rows": 2048,
+            "compressed_bytes": 245570
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 63,
+            "rows": 2048,
+            "compressed_bytes": 244385
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 64,
+            "rows": 2048,
+            "compressed_bytes": 244382
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 65,
+            "rows": 2048,
+            "compressed_bytes": 242115
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 66,
+            "rows": 2048,
+            "compressed_bytes": 243900
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 67,
+            "rows": 2048,
+            "compressed_bytes": 241935
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 68,
+            "rows": 2048,
+            "compressed_bytes": 243292
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 69,
+            "rows": 2048,
+            "compressed_bytes": 241293
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 70,
+            "rows": 2048,
+            "compressed_bytes": 244692
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 71,
+            "rows": 2048,
+            "compressed_bytes": 244137
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 72,
+            "rows": 2048,
+            "compressed_bytes": 243505
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 73,
+            "rows": 2048,
+            "compressed_bytes": 243687
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 74,
+            "rows": 2048,
+            "compressed_bytes": 244247
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 75,
+            "rows": 2048,
+            "compressed_bytes": 244524
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 76,
+            "rows": 2048,
+            "compressed_bytes": 237588
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 77,
+            "rows": 2048,
+            "compressed_bytes": 237207
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 78,
+            "rows": 2048,
+            "compressed_bytes": 243702
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 79,
+            "rows": 2048,
+            "compressed_bytes": 243512
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 80,
+            "rows": 2048,
+            "compressed_bytes": 247033
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 81,
+            "rows": 2048,
+            "compressed_bytes": 247069
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 82,
+            "rows": 2048,
+            "compressed_bytes": 247616
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 83,
+            "rows": 2048,
+            "compressed_bytes": 246233
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 84,
+            "rows": 2048,
+            "compressed_bytes": 244473
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 85,
+            "rows": 2048,
+            "compressed_bytes": 240323
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 86,
+            "rows": 2048,
+            "compressed_bytes": 242888
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 87,
+            "rows": 2048,
+            "compressed_bytes": 246149
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 88,
+            "rows": 2048,
+            "compressed_bytes": 247372
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 89,
+            "rows": 2048,
+            "compressed_bytes": 246592
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 90,
+            "rows": 2048,
+            "compressed_bytes": 246057
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 91,
+            "rows": 2048,
+            "compressed_bytes": 245402
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 92,
+            "rows": 2048,
+            "compressed_bytes": 248724
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 93,
+            "rows": 2048,
+            "compressed_bytes": 249670
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 94,
+            "rows": 2048,
+            "compressed_bytes": 246682
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 95,
+            "rows": 2048,
+            "compressed_bytes": 248838
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 96,
+            "rows": 2048,
+            "compressed_bytes": 245849
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 97,
+            "rows": 2048,
+            "compressed_bytes": 246987
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 98,
+            "rows": 2048,
+            "compressed_bytes": 246340
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 99,
+            "rows": 2048,
+            "compressed_bytes": 245166
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 100,
+            "rows": 2048,
+            "compressed_bytes": 245916
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 101,
+            "rows": 2048,
+            "compressed_bytes": 245862
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 102,
+            "rows": 2048,
+            "compressed_bytes": 247630
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 103,
+            "rows": 2048,
+            "compressed_bytes": 240893
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 104,
+            "rows": 2048,
+            "compressed_bytes": 245296
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 105,
+            "rows": 2048,
+            "compressed_bytes": 246138
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 106,
+            "rows": 2048,
+            "compressed_bytes": 244601
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 107,
+            "rows": 2048,
+            "compressed_bytes": 245883
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 108,
+            "rows": 2048,
+            "compressed_bytes": 247205
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 109,
+            "rows": 2048,
+            "compressed_bytes": 240795
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 110,
+            "rows": 2048,
+            "compressed_bytes": 246543
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 111,
+            "rows": 2048,
+            "compressed_bytes": 247276
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 112,
+            "rows": 2048,
+            "compressed_bytes": 247160
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 113,
+            "rows": 2048,
+            "compressed_bytes": 241722
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 114,
+            "rows": 2048,
+            "compressed_bytes": 244684
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 115,
+            "rows": 2048,
+            "compressed_bytes": 245457
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 116,
+            "rows": 2048,
+            "compressed_bytes": 245359
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 117,
+            "rows": 2048,
+            "compressed_bytes": 245947
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 118,
+            "rows": 2048,
+            "compressed_bytes": 242654
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 119,
+            "rows": 2048,
+            "compressed_bytes": 246339
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 120,
+            "rows": 2048,
+            "compressed_bytes": 246357
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 121,
+            "rows": 2048,
+            "compressed_bytes": 240810
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 122,
+            "rows": 2048,
+            "compressed_bytes": 244522
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 123,
+            "rows": 2048,
+            "compressed_bytes": 245039
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 124,
+            "rows": 2048,
+            "compressed_bytes": 245216
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-2048.parquet",
+            "row_group": 125,
+            "rows": 559,
+            "compressed_bytes": 69986
+          }
+        ]
+      },
+      {
+        "codec": "snappy",
+        "row_group_size": 8192,
+        "bytes": 29772760,
+        "seconds": [
+          0.04095699999015778,
+          0.036910700029693544,
+          0.03665949997957796
+        ],
+        "median_seconds": 0.036910700029693544,
+        "rows": 256559,
+        "result_groups": 96,
+        "write_seconds": 0.4859641999937594,
+        "actual_row_groups": 32,
+        "metadata": [
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-8192.parquet",
+            "row_group": 0,
+            "rows": 8192,
+            "compressed_bytes": 941227
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-8192.parquet",
+            "row_group": 1,
+            "rows": 8192,
+            "compressed_bytes": 925730
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-8192.parquet",
+            "row_group": 2,
+            "rows": 8192,
+            "compressed_bytes": 903291
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-8192.parquet",
+            "row_group": 3,
+            "rows": 8192,
+            "compressed_bytes": 925238
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-8192.parquet",
+            "row_group": 4,
+            "rows": 8192,
+            "compressed_bytes": 914771
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-8192.parquet",
+            "row_group": 5,
+            "rows": 8192,
+            "compressed_bytes": 937176
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-8192.parquet",
+            "row_group": 6,
+            "rows": 8192,
+            "compressed_bytes": 955724
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-8192.parquet",
+            "row_group": 7,
+            "rows": 8192,
+            "compressed_bytes": 923899
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-8192.parquet",
+            "row_group": 8,
+            "rows": 8192,
+            "compressed_bytes": 946528
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-8192.parquet",
+            "row_group": 9,
+            "rows": 8192,
+            "compressed_bytes": 935733
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-8192.parquet",
+            "row_group": 10,
+            "rows": 8192,
+            "compressed_bytes": 947445
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-8192.parquet",
+            "row_group": 11,
+            "rows": 8192,
+            "compressed_bytes": 962063
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-8192.parquet",
+            "row_group": 12,
+            "rows": 8192,
+            "compressed_bytes": 928374
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-8192.parquet",
+            "row_group": 13,
+            "rows": 8192,
+            "compressed_bytes": 945477
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-8192.parquet",
+            "row_group": 14,
+            "rows": 8192,
+            "compressed_bytes": 948373
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-8192.parquet",
+            "row_group": 15,
+            "rows": 8192,
+            "compressed_bytes": 946473
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-8192.parquet",
+            "row_group": 16,
+            "rows": 8192,
+            "compressed_bytes": 948141
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-8192.parquet",
+            "row_group": 17,
+            "rows": 8192,
+            "compressed_bytes": 947677
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-8192.parquet",
+            "row_group": 18,
+            "rows": 8192,
+            "compressed_bytes": 949917
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-8192.parquet",
+            "row_group": 19,
+            "rows": 8192,
+            "compressed_bytes": 942581
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-8192.parquet",
+            "row_group": 20,
+            "rows": 8192,
+            "compressed_bytes": 961903
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-8192.parquet",
+            "row_group": 21,
+            "rows": 8192,
+            "compressed_bytes": 948627
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-8192.parquet",
+            "row_group": 22,
+            "rows": 8192,
+            "compressed_bytes": 973266
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-8192.parquet",
+            "row_group": 23,
+            "rows": 8192,
+            "compressed_bytes": 981413
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-8192.parquet",
+            "row_group": 24,
+            "rows": 8192,
+            "compressed_bytes": 957879
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-8192.parquet",
+            "row_group": 25,
+            "rows": 8192,
+            "compressed_bytes": 954407
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-8192.parquet",
+            "row_group": 26,
+            "rows": 8192,
+            "compressed_bytes": 956261
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-8192.parquet",
+            "row_group": 27,
+            "rows": 8192,
+            "compressed_bytes": 954900
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-8192.parquet",
+            "row_group": 28,
+            "rows": 8192,
+            "compressed_bytes": 954267
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-8192.parquet",
+            "row_group": 29,
+            "rows": 8192,
+            "compressed_bytes": 953964
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-8192.parquet",
+            "row_group": 30,
+            "rows": 8192,
+            "compressed_bytes": 952219
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-8192.parquet",
+            "row_group": 31,
+            "rows": 2607,
+            "compressed_bytes": 312164
+          }
+        ]
+      },
+      {
+        "codec": "snappy",
+        "row_group_size": 32768,
+        "bytes": 29493724,
+        "seconds": [
+          0.0334650999866426,
+          0.03321030002553016,
+          0.033335099986288697
+        ],
+        "median_seconds": 0.033335099986288697,
+        "rows": 256559,
+        "result_groups": 96,
+        "write_seconds": 0.4672236000187695,
+        "actual_row_groups": 8,
+        "metadata": [
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-32768.parquet",
+            "row_group": 0,
+            "rows": 32768,
+            "compressed_bytes": 3674524
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-32768.parquet",
+            "row_group": 1,
+            "rows": 32768,
+            "compressed_bytes": 3704421
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-32768.parquet",
+            "row_group": 2,
+            "rows": 32768,
+            "compressed_bytes": 3770987
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-32768.parquet",
+            "row_group": 3,
+            "rows": 32768,
+            "compressed_bytes": 3743339
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-32768.parquet",
+            "row_group": 4,
+            "rows": 32768,
+            "compressed_bytes": 3761372
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-32768.parquet",
+            "row_group": 5,
+            "rows": 32768,
+            "compressed_bytes": 3811395
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-32768.parquet",
+            "row_group": 6,
+            "rows": 32768,
+            "compressed_bytes": 3803124
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-32768.parquet",
+            "row_group": 7,
+            "rows": 27183,
+            "compressed_bytes": 3143592
+          }
+        ]
+      },
+      {
+        "codec": "snappy",
+        "row_group_size": 122880,
+        "bytes": 29398245,
+        "seconds": [
+          0.03412590001244098,
+          0.034019800019450486,
+          0.03416089998790994
+        ],
+        "median_seconds": 0.03412590001244098,
+        "rows": 256559,
+        "result_groups": 96,
+        "write_seconds": 0.4177028000121936,
+        "actual_row_groups": 3,
+        "metadata": [
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-122880.parquet",
+            "row_group": 0,
+            "rows": 122880,
+            "compressed_bytes": 13929242
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-122880.parquet",
+            "row_group": 1,
+            "rows": 122880,
+            "compressed_bytes": 14170651
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\snappy-122880.parquet",
+            "row_group": 2,
+            "rows": 10799,
+            "compressed_bytes": 1253917
+          }
+        ]
+      },
+      {
+        "codec": "gzip",
+        "row_group_size": 2048,
+        "bytes": 19103616,
+        "seconds": [
+          0.05018800002289936,
+          0.0501335000153631,
+          0.04771329998038709
+        ],
+        "median_seconds": 0.0501335000153631,
+        "rows": 256559,
+        "result_groups": 96,
+        "write_seconds": 1.4816522999899462,
+        "actual_row_groups": 126,
+        "metadata": [
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 0,
+            "rows": 2048,
+            "compressed_bytes": 149563
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 1,
+            "rows": 2048,
+            "compressed_bytes": 149034
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 2,
+            "rows": 2048,
+            "compressed_bytes": 151637
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 3,
+            "rows": 2048,
+            "compressed_bytes": 146730
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 4,
+            "rows": 2048,
+            "compressed_bytes": 145630
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 5,
+            "rows": 2048,
+            "compressed_bytes": 149602
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 6,
+            "rows": 2048,
+            "compressed_bytes": 144089
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 7,
+            "rows": 2048,
+            "compressed_bytes": 145993
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 8,
+            "rows": 2048,
+            "compressed_bytes": 148816
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 9,
+            "rows": 2048,
+            "compressed_bytes": 141145
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 10,
+            "rows": 2048,
+            "compressed_bytes": 140060
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 11,
+            "rows": 2048,
+            "compressed_bytes": 140390
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 12,
+            "rows": 2048,
+            "compressed_bytes": 137411
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 13,
+            "rows": 2048,
+            "compressed_bytes": 148591
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 14,
+            "rows": 2048,
+            "compressed_bytes": 147845
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 15,
+            "rows": 2048,
+            "compressed_bytes": 150041
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 16,
+            "rows": 2048,
+            "compressed_bytes": 146301
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 17,
+            "rows": 2048,
+            "compressed_bytes": 148488
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 18,
+            "rows": 2048,
+            "compressed_bytes": 139983
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 19,
+            "rows": 2048,
+            "compressed_bytes": 141200
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 20,
+            "rows": 2048,
+            "compressed_bytes": 150197
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 21,
+            "rows": 2048,
+            "compressed_bytes": 149721
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 22,
+            "rows": 2048,
+            "compressed_bytes": 149259
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 23,
+            "rows": 2048,
+            "compressed_bytes": 146537
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 24,
+            "rows": 2048,
+            "compressed_bytes": 151173
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 25,
+            "rows": 2048,
+            "compressed_bytes": 152452
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 26,
+            "rows": 2048,
+            "compressed_bytes": 152841
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 27,
+            "rows": 2048,
+            "compressed_bytes": 151464
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 28,
+            "rows": 2048,
+            "compressed_bytes": 150129
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 29,
+            "rows": 2048,
+            "compressed_bytes": 146297
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 30,
+            "rows": 2048,
+            "compressed_bytes": 138485
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 31,
+            "rows": 2048,
+            "compressed_bytes": 147487
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 32,
+            "rows": 2048,
+            "compressed_bytes": 151341
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 33,
+            "rows": 2048,
+            "compressed_bytes": 150851
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 34,
+            "rows": 2048,
+            "compressed_bytes": 150029
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 35,
+            "rows": 2048,
+            "compressed_bytes": 147190
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 36,
+            "rows": 2048,
+            "compressed_bytes": 150719
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 37,
+            "rows": 2048,
+            "compressed_bytes": 150735
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 38,
+            "rows": 2048,
+            "compressed_bytes": 142701
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 39,
+            "rows": 2048,
+            "compressed_bytes": 146928
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 40,
+            "rows": 2048,
+            "compressed_bytes": 150786
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 41,
+            "rows": 2048,
+            "compressed_bytes": 149715
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 42,
+            "rows": 2048,
+            "compressed_bytes": 149020
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 43,
+            "rows": 2048,
+            "compressed_bytes": 152077
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 44,
+            "rows": 2048,
+            "compressed_bytes": 151239
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 45,
+            "rows": 2048,
+            "compressed_bytes": 154931
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 46,
+            "rows": 2048,
+            "compressed_bytes": 153541
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 47,
+            "rows": 2048,
+            "compressed_bytes": 153682
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 48,
+            "rows": 2048,
+            "compressed_bytes": 151671
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 49,
+            "rows": 2048,
+            "compressed_bytes": 152105
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 50,
+            "rows": 2048,
+            "compressed_bytes": 146716
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 51,
+            "rows": 2048,
+            "compressed_bytes": 137718
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 52,
+            "rows": 2048,
+            "compressed_bytes": 150056
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 53,
+            "rows": 2048,
+            "compressed_bytes": 153331
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 54,
+            "rows": 2048,
+            "compressed_bytes": 151599
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 55,
+            "rows": 2048,
+            "compressed_bytes": 145810
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 56,
+            "rows": 2048,
+            "compressed_bytes": 149675
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 57,
+            "rows": 2048,
+            "compressed_bytes": 151135
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 58,
+            "rows": 2048,
+            "compressed_bytes": 150344
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 59,
+            "rows": 2048,
+            "compressed_bytes": 150524
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 60,
+            "rows": 2048,
+            "compressed_bytes": 146948
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 61,
+            "rows": 2048,
+            "compressed_bytes": 149015
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 62,
+            "rows": 2048,
+            "compressed_bytes": 152066
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 63,
+            "rows": 2048,
+            "compressed_bytes": 151938
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 64,
+            "rows": 2048,
+            "compressed_bytes": 151317
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 65,
+            "rows": 2048,
+            "compressed_bytes": 149761
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 66,
+            "rows": 2048,
+            "compressed_bytes": 151009
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 67,
+            "rows": 2048,
+            "compressed_bytes": 150171
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 68,
+            "rows": 2048,
+            "compressed_bytes": 150655
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 69,
+            "rows": 2048,
+            "compressed_bytes": 149624
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 70,
+            "rows": 2048,
+            "compressed_bytes": 151153
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 71,
+            "rows": 2048,
+            "compressed_bytes": 150622
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 72,
+            "rows": 2048,
+            "compressed_bytes": 151069
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 73,
+            "rows": 2048,
+            "compressed_bytes": 151008
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 74,
+            "rows": 2048,
+            "compressed_bytes": 150751
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 75,
+            "rows": 2048,
+            "compressed_bytes": 151292
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 76,
+            "rows": 2048,
+            "compressed_bytes": 149258
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 77,
+            "rows": 2048,
+            "compressed_bytes": 148384
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 78,
+            "rows": 2048,
+            "compressed_bytes": 150295
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 79,
+            "rows": 2048,
+            "compressed_bytes": 150958
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 80,
+            "rows": 2048,
+            "compressed_bytes": 153081
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 81,
+            "rows": 2048,
+            "compressed_bytes": 153143
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 82,
+            "rows": 2048,
+            "compressed_bytes": 153603
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 83,
+            "rows": 2048,
+            "compressed_bytes": 152293
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 84,
+            "rows": 2048,
+            "compressed_bytes": 151459
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 85,
+            "rows": 2048,
+            "compressed_bytes": 148417
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 86,
+            "rows": 2048,
+            "compressed_bytes": 150614
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 87,
+            "rows": 2048,
+            "compressed_bytes": 152765
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 88,
+            "rows": 2048,
+            "compressed_bytes": 152999
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 89,
+            "rows": 2048,
+            "compressed_bytes": 152431
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 90,
+            "rows": 2048,
+            "compressed_bytes": 152275
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 91,
+            "rows": 2048,
+            "compressed_bytes": 152483
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 92,
+            "rows": 2048,
+            "compressed_bytes": 154245
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 93,
+            "rows": 2048,
+            "compressed_bytes": 154657
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 94,
+            "rows": 2048,
+            "compressed_bytes": 153224
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 95,
+            "rows": 2048,
+            "compressed_bytes": 154771
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 96,
+            "rows": 2048,
+            "compressed_bytes": 152656
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 97,
+            "rows": 2048,
+            "compressed_bytes": 153261
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 98,
+            "rows": 2048,
+            "compressed_bytes": 152128
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 99,
+            "rows": 2048,
+            "compressed_bytes": 151849
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 100,
+            "rows": 2048,
+            "compressed_bytes": 152810
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 101,
+            "rows": 2048,
+            "compressed_bytes": 152251
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 102,
+            "rows": 2048,
+            "compressed_bytes": 153080
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 103,
+            "rows": 2048,
+            "compressed_bytes": 148628
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 104,
+            "rows": 2048,
+            "compressed_bytes": 152113
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 105,
+            "rows": 2048,
+            "compressed_bytes": 152499
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 106,
+            "rows": 2048,
+            "compressed_bytes": 151310
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 107,
+            "rows": 2048,
+            "compressed_bytes": 152662
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 108,
+            "rows": 2048,
+            "compressed_bytes": 153283
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 109,
+            "rows": 2048,
+            "compressed_bytes": 148794
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 110,
+            "rows": 2048,
+            "compressed_bytes": 153268
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 111,
+            "rows": 2048,
+            "compressed_bytes": 153709
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 112,
+            "rows": 2048,
+            "compressed_bytes": 153182
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 113,
+            "rows": 2048,
+            "compressed_bytes": 150620
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 114,
+            "rows": 2048,
+            "compressed_bytes": 151232
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 115,
+            "rows": 2048,
+            "compressed_bytes": 151722
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 116,
+            "rows": 2048,
+            "compressed_bytes": 151884
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 117,
+            "rows": 2048,
+            "compressed_bytes": 151906
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 118,
+            "rows": 2048,
+            "compressed_bytes": 150313
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 119,
+            "rows": 2048,
+            "compressed_bytes": 152726
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 120,
+            "rows": 2048,
+            "compressed_bytes": 152430
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 121,
+            "rows": 2048,
+            "compressed_bytes": 148887
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 122,
+            "rows": 2048,
+            "compressed_bytes": 151027
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 123,
+            "rows": 2048,
+            "compressed_bytes": 152268
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 124,
+            "rows": 2048,
+            "compressed_bytes": 152251
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-2048.parquet",
+            "row_group": 125,
+            "rows": 559,
+            "compressed_bytes": 44614
+          }
+        ]
+      },
+      {
+        "codec": "gzip",
+        "row_group_size": 8192,
+        "bytes": 18291103,
+        "seconds": [
+          0.03938740002922714,
+          0.04349089995957911,
+          0.0395101000322029
+        ],
+        "median_seconds": 0.0395101000322029,
+        "rows": 256559,
+        "result_groups": 96,
+        "write_seconds": 1.5244812999735586,
+        "actual_row_groups": 32,
+        "metadata": [
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-8192.parquet",
+            "row_group": 0,
+            "rows": 8192,
+            "compressed_bytes": 577412
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-8192.parquet",
+            "row_group": 1,
+            "rows": 8192,
+            "compressed_bytes": 566595
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-8192.parquet",
+            "row_group": 2,
+            "rows": 8192,
+            "compressed_bytes": 551079
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-8192.parquet",
+            "row_group": 3,
+            "rows": 8192,
+            "compressed_bytes": 565438
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-8192.parquet",
+            "row_group": 4,
+            "rows": 8192,
+            "compressed_bytes": 556759
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-8192.parquet",
+            "row_group": 5,
+            "rows": 8192,
+            "compressed_bytes": 574206
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-8192.parquet",
+            "row_group": 6,
+            "rows": 8192,
+            "compressed_bytes": 586080
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-8192.parquet",
+            "row_group": 7,
+            "rows": 8192,
+            "compressed_bytes": 564291
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-8192.parquet",
+            "row_group": 8,
+            "rows": 8192,
+            "compressed_bytes": 578893
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-8192.parquet",
+            "row_group": 9,
+            "rows": 8192,
+            "compressed_bytes": 571774
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-8192.parquet",
+            "row_group": 10,
+            "rows": 8192,
+            "compressed_bytes": 579786
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-8192.parquet",
+            "row_group": 11,
+            "rows": 8192,
+            "compressed_bytes": 592302
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-8192.parquet",
+            "row_group": 12,
+            "rows": 8192,
+            "compressed_bytes": 569607
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-8192.parquet",
+            "row_group": 13,
+            "rows": 8192,
+            "compressed_bytes": 579956
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-8192.parquet",
+            "row_group": 14,
+            "rows": 8192,
+            "compressed_bytes": 582606
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-8192.parquet",
+            "row_group": 15,
+            "rows": 8192,
+            "compressed_bytes": 581102
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-8192.parquet",
+            "row_group": 16,
+            "rows": 8192,
+            "compressed_bytes": 581742
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-8192.parquet",
+            "row_group": 17,
+            "rows": 8192,
+            "compressed_bytes": 582080
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-8192.parquet",
+            "row_group": 18,
+            "rows": 8192,
+            "compressed_bytes": 583099
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-8192.parquet",
+            "row_group": 19,
+            "rows": 8192,
+            "compressed_bytes": 577900
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-8192.parquet",
+            "row_group": 20,
+            "rows": 8192,
+            "compressed_bytes": 589133
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-8192.parquet",
+            "row_group": 21,
+            "rows": 8192,
+            "compressed_bytes": 581241
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-8192.parquet",
+            "row_group": 22,
+            "rows": 8192,
+            "compressed_bytes": 591736
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-8192.parquet",
+            "row_group": 23,
+            "rows": 8192,
+            "compressed_bytes": 597837
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-8192.parquet",
+            "row_group": 24,
+            "rows": 8192,
+            "compressed_bytes": 587579
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-8192.parquet",
+            "row_group": 25,
+            "rows": 8192,
+            "compressed_bytes": 586055
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-8192.parquet",
+            "row_group": 26,
+            "rows": 8192,
+            "compressed_bytes": 586932
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-8192.parquet",
+            "row_group": 27,
+            "rows": 8192,
+            "compressed_bytes": 586957
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-8192.parquet",
+            "row_group": 28,
+            "rows": 8192,
+            "compressed_bytes": 585132
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-8192.parquet",
+            "row_group": 29,
+            "rows": 8192,
+            "compressed_bytes": 585360
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-8192.parquet",
+            "row_group": 30,
+            "rows": 8192,
+            "compressed_bytes": 582540
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-8192.parquet",
+            "row_group": 31,
+            "rows": 2607,
+            "compressed_bytes": 192195
+          }
+        ]
+      },
+      {
+        "codec": "gzip",
+        "row_group_size": 32768,
+        "bytes": 18014634,
+        "seconds": [
+          0.03673789999447763,
+          0.04271890001837164,
+          0.04290599998785183
+        ],
+        "median_seconds": 0.04271890001837164,
+        "rows": 256559,
+        "result_groups": 96,
+        "write_seconds": 1.5225143000134267,
+        "actual_row_groups": 8,
+        "metadata": [
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-32768.parquet",
+            "row_group": 0,
+            "rows": 32768,
+            "compressed_bytes": 2235445
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-32768.parquet",
+            "row_group": 1,
+            "rows": 32768,
+            "compressed_bytes": 2252810
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-32768.parquet",
+            "row_group": 2,
+            "rows": 32768,
+            "compressed_bytes": 2300115
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-32768.parquet",
+            "row_group": 3,
+            "rows": 32768,
+            "compressed_bytes": 2286243
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-32768.parquet",
+            "row_group": 4,
+            "rows": 32768,
+            "compressed_bytes": 2295626
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-32768.parquet",
+            "row_group": 5,
+            "rows": 32768,
+            "compressed_bytes": 2324457
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-32768.parquet",
+            "row_group": 6,
+            "rows": 32768,
+            "compressed_bytes": 2322990
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-32768.parquet",
+            "row_group": 7,
+            "rows": 27183,
+            "compressed_bytes": 1915985
+          }
+        ]
+      },
+      {
+        "codec": "gzip",
+        "row_group_size": 122880,
+        "bytes": 17917977,
+        "seconds": [
+          0.03774369996972382,
+          0.03739459998905659,
+          0.038030499999877065
+        ],
+        "median_seconds": 0.03774369996972382,
+        "rows": 256559,
+        "result_groups": 96,
+        "write_seconds": 1.5881044000270776,
+        "actual_row_groups": 3,
+        "metadata": [
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-122880.parquet",
+            "row_group": 0,
+            "rows": 122880,
+            "compressed_bytes": 8473633
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-122880.parquet",
+            "row_group": 1,
+            "rows": 122880,
+            "compressed_bytes": 8633982
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\gzip-122880.parquet",
+            "row_group": 2,
+            "rows": 10799,
+            "compressed_bytes": 765919
+          }
+        ]
+      },
+      {
+        "codec": "zstd",
+        "row_group_size": 2048,
+        "bytes": 17712460,
+        "seconds": [
+          0.045542199979536235,
+          0.04793319996679202,
+          0.04656540002906695
+        ],
+        "median_seconds": 0.04656540002906695,
+        "rows": 256559,
+        "result_groups": 96,
+        "write_seconds": 0.5544118999969214,
+        "actual_row_groups": 126,
+        "metadata": [
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 0,
+            "rows": 2048,
+            "compressed_bytes": 138670
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 1,
+            "rows": 2048,
+            "compressed_bytes": 137578
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 2,
+            "rows": 2048,
+            "compressed_bytes": 140590
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 3,
+            "rows": 2048,
+            "compressed_bytes": 135214
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 4,
+            "rows": 2048,
+            "compressed_bytes": 133928
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 5,
+            "rows": 2048,
+            "compressed_bytes": 138037
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 6,
+            "rows": 2048,
+            "compressed_bytes": 132715
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 7,
+            "rows": 2048,
+            "compressed_bytes": 134375
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 8,
+            "rows": 2048,
+            "compressed_bytes": 137600
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 9,
+            "rows": 2048,
+            "compressed_bytes": 129761
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 10,
+            "rows": 2048,
+            "compressed_bytes": 128802
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 11,
+            "rows": 2048,
+            "compressed_bytes": 130942
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 12,
+            "rows": 2048,
+            "compressed_bytes": 128619
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 13,
+            "rows": 2048,
+            "compressed_bytes": 137435
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 14,
+            "rows": 2048,
+            "compressed_bytes": 136825
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 15,
+            "rows": 2048,
+            "compressed_bytes": 138870
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 16,
+            "rows": 2048,
+            "compressed_bytes": 135329
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 17,
+            "rows": 2048,
+            "compressed_bytes": 137515
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 18,
+            "rows": 2048,
+            "compressed_bytes": 129615
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 19,
+            "rows": 2048,
+            "compressed_bytes": 130792
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 20,
+            "rows": 2048,
+            "compressed_bytes": 139199
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 21,
+            "rows": 2048,
+            "compressed_bytes": 138574
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 22,
+            "rows": 2048,
+            "compressed_bytes": 138577
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 23,
+            "rows": 2048,
+            "compressed_bytes": 135335
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 24,
+            "rows": 2048,
+            "compressed_bytes": 140160
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 25,
+            "rows": 2048,
+            "compressed_bytes": 141440
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 26,
+            "rows": 2048,
+            "compressed_bytes": 141775
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 27,
+            "rows": 2048,
+            "compressed_bytes": 140460
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 28,
+            "rows": 2048,
+            "compressed_bytes": 138941
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 29,
+            "rows": 2048,
+            "compressed_bytes": 134340
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 30,
+            "rows": 2048,
+            "compressed_bytes": 126902
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 31,
+            "rows": 2048,
+            "compressed_bytes": 136323
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 32,
+            "rows": 2048,
+            "compressed_bytes": 140495
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 33,
+            "rows": 2048,
+            "compressed_bytes": 139851
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 34,
+            "rows": 2048,
+            "compressed_bytes": 139154
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 35,
+            "rows": 2048,
+            "compressed_bytes": 135557
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 36,
+            "rows": 2048,
+            "compressed_bytes": 140118
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 37,
+            "rows": 2048,
+            "compressed_bytes": 139709
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 38,
+            "rows": 2048,
+            "compressed_bytes": 131872
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 39,
+            "rows": 2048,
+            "compressed_bytes": 136102
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 40,
+            "rows": 2048,
+            "compressed_bytes": 139847
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 41,
+            "rows": 2048,
+            "compressed_bytes": 138683
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 42,
+            "rows": 2048,
+            "compressed_bytes": 138284
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 43,
+            "rows": 2048,
+            "compressed_bytes": 140737
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 44,
+            "rows": 2048,
+            "compressed_bytes": 140148
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 45,
+            "rows": 2048,
+            "compressed_bytes": 143807
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 46,
+            "rows": 2048,
+            "compressed_bytes": 142327
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 47,
+            "rows": 2048,
+            "compressed_bytes": 142554
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 48,
+            "rows": 2048,
+            "compressed_bytes": 140350
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 49,
+            "rows": 2048,
+            "compressed_bytes": 140860
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 50,
+            "rows": 2048,
+            "compressed_bytes": 136543
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 51,
+            "rows": 2048,
+            "compressed_bytes": 127742
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 52,
+            "rows": 2048,
+            "compressed_bytes": 139499
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 53,
+            "rows": 2048,
+            "compressed_bytes": 142236
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 54,
+            "rows": 2048,
+            "compressed_bytes": 140448
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 55,
+            "rows": 2048,
+            "compressed_bytes": 134892
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 56,
+            "rows": 2048,
+            "compressed_bytes": 138229
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 57,
+            "rows": 2048,
+            "compressed_bytes": 139644
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 58,
+            "rows": 2048,
+            "compressed_bytes": 138896
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 59,
+            "rows": 2048,
+            "compressed_bytes": 139236
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 60,
+            "rows": 2048,
+            "compressed_bytes": 135412
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 61,
+            "rows": 2048,
+            "compressed_bytes": 137074
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 62,
+            "rows": 2048,
+            "compressed_bytes": 140736
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 63,
+            "rows": 2048,
+            "compressed_bytes": 140534
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 64,
+            "rows": 2048,
+            "compressed_bytes": 140067
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 65,
+            "rows": 2048,
+            "compressed_bytes": 138353
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 66,
+            "rows": 2048,
+            "compressed_bytes": 139653
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 67,
+            "rows": 2048,
+            "compressed_bytes": 138847
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 68,
+            "rows": 2048,
+            "compressed_bytes": 139225
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 69,
+            "rows": 2048,
+            "compressed_bytes": 138526
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 70,
+            "rows": 2048,
+            "compressed_bytes": 140014
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 71,
+            "rows": 2048,
+            "compressed_bytes": 139286
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 72,
+            "rows": 2048,
+            "compressed_bytes": 139813
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 73,
+            "rows": 2048,
+            "compressed_bytes": 139875
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 74,
+            "rows": 2048,
+            "compressed_bytes": 139443
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 75,
+            "rows": 2048,
+            "compressed_bytes": 140108
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 76,
+            "rows": 2048,
+            "compressed_bytes": 137436
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 77,
+            "rows": 2048,
+            "compressed_bytes": 136738
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 78,
+            "rows": 2048,
+            "compressed_bytes": 139036
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 79,
+            "rows": 2048,
+            "compressed_bytes": 139711
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 80,
+            "rows": 2048,
+            "compressed_bytes": 142175
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 81,
+            "rows": 2048,
+            "compressed_bytes": 141908
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 82,
+            "rows": 2048,
+            "compressed_bytes": 142380
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 83,
+            "rows": 2048,
+            "compressed_bytes": 141244
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 84,
+            "rows": 2048,
+            "compressed_bytes": 140382
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 85,
+            "rows": 2048,
+            "compressed_bytes": 137589
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 86,
+            "rows": 2048,
+            "compressed_bytes": 139758
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 87,
+            "rows": 2048,
+            "compressed_bytes": 141570
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 88,
+            "rows": 2048,
+            "compressed_bytes": 142248
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 89,
+            "rows": 2048,
+            "compressed_bytes": 141530
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 90,
+            "rows": 2048,
+            "compressed_bytes": 141158
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 91,
+            "rows": 2048,
+            "compressed_bytes": 141217
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 92,
+            "rows": 2048,
+            "compressed_bytes": 143376
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 93,
+            "rows": 2048,
+            "compressed_bytes": 143603
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 94,
+            "rows": 2048,
+            "compressed_bytes": 142031
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 95,
+            "rows": 2048,
+            "compressed_bytes": 143383
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 96,
+            "rows": 2048,
+            "compressed_bytes": 141467
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 97,
+            "rows": 2048,
+            "compressed_bytes": 142079
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 98,
+            "rows": 2048,
+            "compressed_bytes": 141036
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 99,
+            "rows": 2048,
+            "compressed_bytes": 140635
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 100,
+            "rows": 2048,
+            "compressed_bytes": 141482
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 101,
+            "rows": 2048,
+            "compressed_bytes": 141270
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 102,
+            "rows": 2048,
+            "compressed_bytes": 142102
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 103,
+            "rows": 2048,
+            "compressed_bytes": 137919
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 104,
+            "rows": 2048,
+            "compressed_bytes": 141158
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 105,
+            "rows": 2048,
+            "compressed_bytes": 141162
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 106,
+            "rows": 2048,
+            "compressed_bytes": 139844
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 107,
+            "rows": 2048,
+            "compressed_bytes": 141693
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 108,
+            "rows": 2048,
+            "compressed_bytes": 142233
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 109,
+            "rows": 2048,
+            "compressed_bytes": 137497
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 110,
+            "rows": 2048,
+            "compressed_bytes": 142121
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 111,
+            "rows": 2048,
+            "compressed_bytes": 142513
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 112,
+            "rows": 2048,
+            "compressed_bytes": 142159
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 113,
+            "rows": 2048,
+            "compressed_bytes": 139854
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 114,
+            "rows": 2048,
+            "compressed_bytes": 140178
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 115,
+            "rows": 2048,
+            "compressed_bytes": 140539
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 116,
+            "rows": 2048,
+            "compressed_bytes": 140837
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 117,
+            "rows": 2048,
+            "compressed_bytes": 141148
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 118,
+            "rows": 2048,
+            "compressed_bytes": 139060
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 119,
+            "rows": 2048,
+            "compressed_bytes": 141773
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 120,
+            "rows": 2048,
+            "compressed_bytes": 141297
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 121,
+            "rows": 2048,
+            "compressed_bytes": 138125
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 122,
+            "rows": 2048,
+            "compressed_bytes": 140056
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 123,
+            "rows": 2048,
+            "compressed_bytes": 141130
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 124,
+            "rows": 2048,
+            "compressed_bytes": 141067
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-2048.parquet",
+            "row_group": 125,
+            "rows": 559,
+            "compressed_bytes": 40782
+          }
+        ]
+      },
+      {
+        "codec": "zstd",
+        "row_group_size": 8192,
+        "bytes": 16934206,
+        "seconds": [
+          0.03766259999247268,
+          0.038081200036685914,
+          0.04116640001302585
+        ],
+        "median_seconds": 0.038081200036685914,
+        "rows": 256559,
+        "result_groups": 96,
+        "write_seconds": 0.5403601999860257,
+        "actual_row_groups": 32,
+        "metadata": [
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-8192.parquet",
+            "row_group": 0,
+            "rows": 8192,
+            "compressed_bytes": 533236
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-8192.parquet",
+            "row_group": 1,
+            "rows": 8192,
+            "compressed_bytes": 522549
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-8192.parquet",
+            "row_group": 2,
+            "rows": 8192,
+            "compressed_bytes": 509851
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-8192.parquet",
+            "row_group": 3,
+            "rows": 8192,
+            "compressed_bytes": 525404
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-8192.parquet",
+            "row_group": 4,
+            "rows": 8192,
+            "compressed_bytes": 515601
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-8192.parquet",
+            "row_group": 5,
+            "rows": 8192,
+            "compressed_bytes": 531409
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-8192.parquet",
+            "row_group": 6,
+            "rows": 8192,
+            "compressed_bytes": 542474
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-8192.parquet",
+            "row_group": 7,
+            "rows": 8192,
+            "compressed_bytes": 520097
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-8192.parquet",
+            "row_group": 8,
+            "rows": 8192,
+            "compressed_bytes": 536355
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-8192.parquet",
+            "row_group": 9,
+            "rows": 8192,
+            "compressed_bytes": 530497
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-8192.parquet",
+            "row_group": 10,
+            "rows": 8192,
+            "compressed_bytes": 535976
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-8192.parquet",
+            "row_group": 11,
+            "rows": 8192,
+            "compressed_bytes": 550966
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-8192.parquet",
+            "row_group": 12,
+            "rows": 8192,
+            "compressed_bytes": 530262
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-8192.parquet",
+            "row_group": 13,
+            "rows": 8192,
+            "compressed_bytes": 537757
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-8192.parquet",
+            "row_group": 14,
+            "rows": 8192,
+            "compressed_bytes": 537307
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-8192.parquet",
+            "row_group": 15,
+            "rows": 8192,
+            "compressed_bytes": 535898
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-8192.parquet",
+            "row_group": 16,
+            "rows": 8192,
+            "compressed_bytes": 537864
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-8192.parquet",
+            "row_group": 17,
+            "rows": 8192,
+            "compressed_bytes": 537455
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-8192.parquet",
+            "row_group": 18,
+            "rows": 8192,
+            "compressed_bytes": 537847
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-8192.parquet",
+            "row_group": 19,
+            "rows": 8192,
+            "compressed_bytes": 532848
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-8192.parquet",
+            "row_group": 20,
+            "rows": 8192,
+            "compressed_bytes": 545095
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-8192.parquet",
+            "row_group": 21,
+            "rows": 8192,
+            "compressed_bytes": 537836
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-8192.parquet",
+            "row_group": 22,
+            "rows": 8192,
+            "compressed_bytes": 548728
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-8192.parquet",
+            "row_group": 23,
+            "rows": 8192,
+            "compressed_bytes": 553012
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-8192.parquet",
+            "row_group": 24,
+            "rows": 8192,
+            "compressed_bytes": 543557
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-8192.parquet",
+            "row_group": 25,
+            "rows": 8192,
+            "compressed_bytes": 542293
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-8192.parquet",
+            "row_group": 26,
+            "rows": 8192,
+            "compressed_bytes": 543322
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-8192.parquet",
+            "row_group": 27,
+            "rows": 8192,
+            "compressed_bytes": 543196
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-8192.parquet",
+            "row_group": 28,
+            "rows": 8192,
+            "compressed_bytes": 541413
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-8192.parquet",
+            "row_group": 29,
+            "rows": 8192,
+            "compressed_bytes": 541362
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-8192.parquet",
+            "row_group": 30,
+            "rows": 8192,
+            "compressed_bytes": 538617
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-8192.parquet",
+            "row_group": 31,
+            "rows": 2607,
+            "compressed_bytes": 178427
+          }
+        ]
+      },
+      {
+        "codec": "zstd",
+        "row_group_size": 32768,
+        "bytes": 16624281,
+        "seconds": [
+          0.03494840004714206,
+          0.03596150001976639,
+          0.0368418000289239
+        ],
+        "median_seconds": 0.03596150001976639,
+        "rows": 256559,
+        "result_groups": 96,
+        "write_seconds": 0.51714670000365,
+        "actual_row_groups": 8,
+        "metadata": [
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-32768.parquet",
+            "row_group": 0,
+            "rows": 32768,
+            "compressed_bytes": 2064758
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-32768.parquet",
+            "row_group": 1,
+            "rows": 32768,
+            "compressed_bytes": 2076151
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-32768.parquet",
+            "row_group": 2,
+            "rows": 32768,
+            "compressed_bytes": 2127502
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-32768.parquet",
+            "row_group": 3,
+            "rows": 32768,
+            "compressed_bytes": 2112048
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-32768.parquet",
+            "row_group": 4,
+            "rows": 32768,
+            "compressed_bytes": 2112922
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-32768.parquet",
+            "row_group": 5,
+            "rows": 32768,
+            "compressed_bytes": 2141695
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-32768.parquet",
+            "row_group": 6,
+            "rows": 32768,
+            "compressed_bytes": 2143673
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-32768.parquet",
+            "row_group": 7,
+            "rows": 27183,
+            "compressed_bytes": 1764569
+          }
+        ]
+      },
+      {
+        "codec": "zstd",
+        "row_group_size": 122880,
+        "bytes": 16479784,
+        "seconds": [
+          0.03652610001154244,
+          0.036658699973486364,
+          0.03684570000041276
+        ],
+        "median_seconds": 0.036658699973486364,
+        "rows": 256559,
+        "result_groups": 96,
+        "write_seconds": 0.4810271000023931,
+        "actual_row_groups": 3,
+        "metadata": [
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-122880.parquet",
+            "row_group": 0,
+            "rows": 122880,
+            "compressed_bytes": 7802745
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-122880.parquet",
+            "row_group": 1,
+            "rows": 122880,
+            "compressed_bytes": 7924819
+          },
+          {
+            "file": "E:\\CodexLabs\\variant025\\lab2-4\\data\\duckdb\\lab2_matrix_clean_choice\\zstd-122880.parquet",
+            "row_group": 2,
+            "rows": 10799,
+            "compressed_bytes": 707779
+          }
+        ]
+      }
+    ],
+    "results_equal": true,
+    "query_result": [
+      {
+        "hour": "2026-10-18 00:00:00+00:00",
+        "type": "categorize",
+        "events": 4302
+      },
+      {
+        "hour": "2026-10-18 00:00:00+00:00",
+        "type": "edit",
+        "events": 6126
+      },
+      {
+        "hour": "2026-10-18 00:00:00+00:00",
+        "type": "log",
+        "events": 1039
+      },
+      {
+        "hour": "2026-10-18 00:00:00+00:00",
+        "type": "new",
+        "events": 637
+      },
+      {
+        "hour": "2026-10-18 01:00:00+00:00",
+        "type": "categorize",
+        "events": 7230
+      },
+      {
+        "hour": "2026-10-18 01:00:00+00:00",
+        "type": "edit",
+        "events": 6250
+      },
+      {
+        "hour": "2026-10-18 01:00:00+00:00",
+        "type": "log",
+        "events": 632
+      },
+      {
+        "hour": "2026-10-18 01:00:00+00:00",
+        "type": "new",
+        "events": 834
+      },
+      {
+        "hour": "2026-10-18 02:00:00+00:00",
+        "type": "categorize",
+        "events": 4259
+      },
+      {
+        "hour": "2026-10-18 02:00:00+00:00",
+        "type": "edit",
+        "events": 5427
+      },
+      {
+        "hour": "2026-10-18 02:00:00+00:00",
+        "type": "log",
+        "events": 731
+      },
+      {
+        "hour": "2026-10-18 02:00:00+00:00",
+        "type": "new",
+        "events": 391
+      },
+      {
+        "hour": "2026-10-18 03:00:00+00:00",
+        "type": "categorize",
+        "events": 4181
+      },
+      {
+        "hour": "2026-10-18 03:00:00+00:00",
+        "type": "edit",
+        "events": 4676
+      },
+      {
+        "hour": "2026-10-18 03:00:00+00:00",
+        "type": "log",
+        "events": 607
+      },
+      {
+        "hour": "2026-10-18 03:00:00+00:00",
+        "type": "new",
+        "events": 390
+      },
+      {
+        "hour": "2026-10-18 04:00:00+00:00",
+        "type": "categorize",
+        "events": 2423
+      },
+      {
+        "hour": "2026-10-18 04:00:00+00:00",
+        "type": "edit",
+        "events": 4120
+      },
+      {
+        "hour": "2026-10-18 04:00:00+00:00",
+        "type": "log",
+        "events": 587
+      },
+      {
+        "hour": "2026-10-18 04:00:00+00:00",
+        "type": "new",
+        "events": 200
+      },
+      {
+        "hour": "2026-10-18 05:00:00+00:00",
+        "type": "categorize",
+        "events": 4131
+      },
+      {
+        "hour": "2026-10-18 05:00:00+00:00",
+        "type": "edit",
+        "events": 4695
+      },
+      {
+        "hour": "2026-10-18 05:00:00+00:00",
+        "type": "log",
+        "events": 627
+      },
+      {
+        "hour": "2026-10-18 05:00:00+00:00",
+        "type": "new",
+        "events": 325
+      },
+      {
+        "hour": "2026-10-18 06:00:00+00:00",
+        "type": "categorize",
+        "events": 2342
+      },
+      {
+        "hour": "2026-10-18 06:00:00+00:00",
+        "type": "edit",
+        "events": 3687
+      },
+      {
+        "hour": "2026-10-18 06:00:00+00:00",
+        "type": "log",
+        "events": 527
+      },
+      {
+        "hour": "2026-10-18 06:00:00+00:00",
+        "type": "new",
+        "events": 142
+      },
+      {
+        "hour": "2026-10-18 07:00:00+00:00",
+        "type": "categorize",
+        "events": 3298
+      },
+      {
+        "hour": "2026-10-18 07:00:00+00:00",
+        "type": "edit",
+        "events": 5065
+      },
+      {
+        "hour": "2026-10-18 07:00:00+00:00",
+        "type": "log",
+        "events": 547
+      },
+      {
+        "hour": "2026-10-18 07:00:00+00:00",
+        "type": "new",
+        "events": 121
+      },
+      {
+        "hour": "2026-10-18 08:00:00+00:00",
+        "type": "categorize",
+        "events": 2698
+      },
+      {
+        "hour": "2026-10-18 08:00:00+00:00",
+        "type": "edit",
+        "events": 3774
+      },
+      {
+        "hour": "2026-10-18 08:00:00+00:00",
+        "type": "log",
+        "events": 565
+      },
+      {
+        "hour": "2026-10-18 08:00:00+00:00",
+        "type": "new",
+        "events": 280
+      },
+      {
+        "hour": "2026-10-18 09:00:00+00:00",
+        "type": "categorize",
+        "events": 2100
+      },
+      {
+        "hour": "2026-10-18 09:00:00+00:00",
+        "type": "edit",
+        "events": 4596
+      },
+      {
+        "hour": "2026-10-18 09:00:00+00:00",
+        "type": "log",
+        "events": 709
+      },
+      {
+        "hour": "2026-10-18 09:00:00+00:00",
+        "type": "new",
+        "events": 166
+      },
+      {
+        "hour": "2026-10-18 10:00:00+00:00",
+        "type": "categorize",
+        "events": 2514
+      },
+      {
+        "hour": "2026-10-18 10:00:00+00:00",
+        "type": "edit",
+        "events": 5330
+      },
+      {
+        "hour": "2026-10-18 10:00:00+00:00",
+        "type": "log",
+        "events": 2745
+      },
+      {
+        "hour": "2026-10-18 10:00:00+00:00",
+        "type": "new",
+        "events": 187
+      },
+      {
+        "hour": "2026-10-18 11:00:00+00:00",
+        "type": "categorize",
+        "events": 2519
+      },
+      {
+        "hour": "2026-10-18 11:00:00+00:00",
+        "type": "edit",
+        "events": 3992
+      },
+      {
+        "hour": "2026-10-18 11:00:00+00:00",
+        "type": "log",
+        "events": 973
+      },
+      {
+        "hour": "2026-10-18 11:00:00+00:00",
+        "type": "new",
+        "events": 185
+      },
+      {
+        "hour": "2026-10-18 12:00:00+00:00",
+        "type": "categorize",
+        "events": 4579
+      },
+      {
+        "hour": "2026-10-18 12:00:00+00:00",
+        "type": "edit",
+        "events": 7088
+      },
+      {
+        "hour": "2026-10-18 12:00:00+00:00",
+        "type": "log",
+        "events": 689
+      },
+      {
+        "hour": "2026-10-18 12:00:00+00:00",
+        "type": "new",
+        "events": 212
+      },
+      {
+        "hour": "2026-10-18 13:00:00+00:00",
+        "type": "categorize",
+        "events": 4427
+      },
+      {
+        "hour": "2026-10-18 13:00:00+00:00",
+        "type": "edit",
+        "events": 7612
+      },
+      {
+        "hour": "2026-10-18 13:00:00+00:00",
+        "type": "log",
+        "events": 929
+      },
+      {
+        "hour": "2026-10-18 13:00:00+00:00",
+        "type": "new",
+        "events": 223
+      },
+      {
+        "hour": "2026-10-18 14:00:00+00:00",
+        "type": "categorize",
+        "events": 5133
+      },
+      {
+        "hour": "2026-10-18 14:00:00+00:00",
+        "type": "edit",
+        "events": 8199
+      },
+      {
+        "hour": "2026-10-18 14:00:00+00:00",
+        "type": "log",
+        "events": 805
+      },
+      {
+        "hour": "2026-10-18 14:00:00+00:00",
+        "type": "new",
+        "events": 232
+      },
+      {
+        "hour": "2026-10-18 15:00:00+00:00",
+        "type": "categorize",
+        "events": 4908
+      },
+      {
+        "hour": "2026-10-18 15:00:00+00:00",
+        "type": "edit",
+        "events": 7783
+      },
+      {
+        "hour": "2026-10-18 15:00:00+00:00",
+        "type": "log",
+        "events": 823
+      },
+      {
+        "hour": "2026-10-18 15:00:00+00:00",
+        "type": "new",
+        "events": 289
+      },
+      {
+        "hour": "2026-10-18 16:00:00+00:00",
+        "type": "categorize",
+        "events": 4064
+      },
+      {
+        "hour": "2026-10-18 16:00:00+00:00",
+        "type": "edit",
+        "events": 6463
+      },
+      {
+        "hour": "2026-10-18 16:00:00+00:00",
+        "type": "log",
+        "events": 925
+      },
+      {
+        "hour": "2026-10-18 16:00:00+00:00",
+        "type": "new",
+        "events": 275
+      },
+      {
+        "hour": "2026-10-18 17:00:00+00:00",
+        "type": "categorize",
+        "events": 3659
+      },
+      {
+        "hour": "2026-10-18 17:00:00+00:00",
+        "type": "edit",
+        "events": 6045
+      },
+      {
+        "hour": "2026-10-18 17:00:00+00:00",
+        "type": "log",
+        "events": 922
+      },
+      {
+        "hour": "2026-10-18 17:00:00+00:00",
+        "type": "new",
+        "events": 271
+      },
+      {
+        "hour": "2026-10-18 18:00:00+00:00",
+        "type": "categorize",
+        "events": 3279
+      },
+      {
+        "hour": "2026-10-18 18:00:00+00:00",
+        "type": "edit",
+        "events": 6256
+      },
+      {
+        "hour": "2026-10-18 18:00:00+00:00",
+        "type": "log",
+        "events": 880
+      },
+      {
+        "hour": "2026-10-18 18:00:00+00:00",
+        "type": "new",
+        "events": 299
+      },
+      {
+        "hour": "2026-10-18 19:00:00+00:00",
+        "type": "categorize",
+        "events": 4162
+      },
+      {
+        "hour": "2026-10-18 19:00:00+00:00",
+        "type": "edit",
+        "events": 6694
+      },
+      {
+        "hour": "2026-10-18 19:00:00+00:00",
+        "type": "log",
+        "events": 833
+      },
+      {
+        "hour": "2026-10-18 19:00:00+00:00",
+        "type": "new",
+        "events": 303
+      },
+      {
+        "hour": "2026-10-18 20:00:00+00:00",
+        "type": "categorize",
+        "events": 4308
+      },
+      {
+        "hour": "2026-10-18 20:00:00+00:00",
+        "type": "edit",
+        "events": 7644
+      },
+      {
+        "hour": "2026-10-18 20:00:00+00:00",
+        "type": "log",
+        "events": 860
+      },
+      {
+        "hour": "2026-10-18 20:00:00+00:00",
+        "type": "new",
+        "events": 315
+      },
+      {
+        "hour": "2026-10-18 21:00:00+00:00",
+        "type": "categorize",
+        "events": 3385
+      },
+      {
+        "hour": "2026-10-18 21:00:00+00:00",
+        "type": "edit",
+        "events": 5779
+      },
+      {
+        "hour": "2026-10-18 21:00:00+00:00",
+        "type": "log",
+        "events": 1169
+      },
+      {
+        "hour": "2026-10-18 21:00:00+00:00",
+        "type": "new",
+        "events": 309
+      },
+      {
+        "hour": "2026-10-18 22:00:00+00:00",
+        "type": "categorize",
+        "events": 3427
+      },
+      {
+        "hour": "2026-10-18 22:00:00+00:00",
+        "type": "edit",
+        "events": 5594
+      },
+      {
+        "hour": "2026-10-18 22:00:00+00:00",
+        "type": "log",
+        "events": 853
+      },
+      {
+        "hour": "2026-10-18 22:00:00+00:00",
+        "type": "new",
+        "events": 233
+      },
+      {
+        "hour": "2026-10-18 23:00:00+00:00",
+        "type": "categorize",
+        "events": 3321
+      },
+      {
+        "hour": "2026-10-18 23:00:00+00:00",
+        "type": "edit",
+        "events": 5226
+      },
+      {
+        "hour": "2026-10-18 23:00:00+00:00",
+        "type": "log",
+        "events": 751
+      },
+      {
+        "hour": "2026-10-18 23:00:00+00:00",
+        "type": "new",
+        "events": 242
+      }
+    ],
+    "timer": "Python perf_counter, median of three complete query executions",
+    "cache_policy": "Same process, sequential runs; operating-system cache is not cleared",
+    "note": "One complete existing event day, identical V2 records and event_time,event_key order in every file. Metadata reports actual groups, rows and compressed bytes; this is an additional experiment, not a rewrite of the earlier 12-combination report."
+  }
+}

@@ -65,6 +65,32 @@ class AvroTests(unittest.TestCase):
 
 @unittest.skipUnless(importlib.util.find_spec('duckdb'), 'install schemas/requirements.txt for DuckDB checks')
 class ParquetTests(unittest.TestCase):
+    def test_extra_matrix_uses_one_complete_v2_day_and_validates_all_raw(self):
+        from lab2_run import connect
+        from lab2_matrix import prepare_day,experiment
+        with tempfile.TemporaryDirectory() as folder:
+            root=Path(folder);source=root/'raw/history';source.mkdir(parents=True)
+            path=source/'events.jsonl.gz'
+            rows=[sample('selected'),sample('other','2026-10-19')]
+            with gzip.open(path,'wt',encoding='utf-8') as stream:
+                for row in rows:stream.write(json.dumps(row)+'\n')
+            con=connect(root/'tmp')
+            try:
+                selected=prepare_day(con,root/'raw','2026-10-18')
+                self.assertEqual(selected['selected_rows'],1)
+                self.assertEqual(selected['selected_non_null_bot'],1)
+                result=experiment(con,root/'matrix',[2048])
+                self.assertEqual(result['combinations'],4)
+                self.assertTrue(result['results_equal'])
+                self.assertTrue(all(r['rows']==1 and r['actual_row_groups']==1 for r in result['rows']))
+                rows[1]['wiki']='outside-variant'
+                with gzip.open(path,'wt',encoding='utf-8') as stream:
+                    for row in rows:stream.write(json.dumps(row)+'\n')
+                # The invalid other day is not hidden by the materialization filter.
+                with self.assertRaisesRegex(Exception,'violate variant 025'):
+                    prepare_day(con,root/'raw','2026-10-18')
+            finally:con.close()
+
     def test_auto_inference_bounds_readers_and_represents_both_layers(self):
         from lab2_run import connect,auto_inference
         with tempfile.TemporaryDirectory() as folder:
