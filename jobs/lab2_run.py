@@ -157,13 +157,48 @@ def conversion(con, raw, output):
 
 def inspection(con, paths):
     inferred = con.execute("DESCRIBE SELECT * FROM read_json_auto(?,format='newline_delimited',compression='gzip',"
-                           "union_by_name=true,hive_partitioning=false,sample_size=20480)",
+                           "union_by_name=true,hive_partitioning=false,sample_size=64)",
                            [[str(p) for p in paths]]).fetchall()
     hourly = con.execute("SELECT date_trunc('hour',event_time),count(*) FROM lab2_raw GROUP BY 1 ORDER BY 1").fetchall()
-    return dict(auto_inference_sample_size=20480,
+    return dict(auto_inference_sample_size=64,
+                inference_note="Limited samples with union_by_name across source files, not full-data validation. A large per-file sample exhausted the 512MB budget; conversion uses explicit types on every row.",
                 inferred_fields=[dict(field=r[0], duckdb_type=r[1], nullable=r[2]) for r in inferred],
                 typed_event_time="TIMESTAMP WITH TIME ZONE, UTC; values retain millisecond precision",
                 hourly_counts=[dict(hour=str(h), events=n) for h,n in hourly])
+
+
+def reuse_conversion(con, raw, output):
+    """Read-only resume: recheck counts/schema, never invent lost prior-run hashes."""
+    paths = files_in(raw)
+    con.execute("SET VARIABLE raw_files=?", [[p.as_posix() for p in paths]])
+    con.execute("SET VARIABLE parquet_root=?", [Path(output).resolve().as_posix()])
+    prefix, _, _ = split_sql()
+    con.execute(prefix.split("CREATE OR REPLACE TEMP TABLE lab2_events AS", 1)[0])
+    glob = Path(output).resolve().as_posix()+"/**/*.parquet"
+    con.execute("CREATE OR REPLACE TEMP VIEW lab2_events AS SELECT * FROM read_parquet("+
+                sql_string(glob)+",union_by_name=true,hive_partitioning=true)")
+    source_rows, source_unique = con.execute("SELECT count(*),count(DISTINCT event_key) FROM lab2_raw").fetchone()
+    rows, unique, new_day = con.execute("SELECT count(*),count(DISTINCT event_key),max(event_date) FROM lab2_events").fetchone()
+    if rows != source_unique or rows != unique:
+        raise ValueError("existing Parquet does not reconcile with current immutable raw")
+    old_bot = con.execute("SELECT count(bot) FROM lab2_events WHERE event_date<?", [new_day]).fetchone()[0]
+    old_files, new_files = [], []
+    for path in parquet_files(output):
+        columns = {r[0] for r in con.execute("DESCRIBE SELECT * FROM read_parquet(?,hive_partitioning=false)", [str(path)]).fetchall()}
+        if "event_date="+str(new_day) in path.parts:
+            if "bot" not in columns:raise ValueError("existing V2 file lacks bot")
+            new_files.append(path)
+        else:
+            if "bot" in columns:raise ValueError("existing V1 file unexpectedly has bot")
+            old_files.append(path)
+    if old_bot or not old_files or not new_files:
+        raise ValueError("existing mixed schema/default check failed")
+    return dict(mode="resume_existing_read_only",raw_files=len(paths),raw_rows=source_rows,
+                unique_source_keys=source_unique,parquet_rows=rows,unique_parquet_keys=unique,
+                parquet_files=len(old_files)+len(new_files),new_v2_day=str(new_day),
+                old_physical_files_have_no_bot=True,old_bot_values_null=True,
+                older_partitions_unchanged_after_v2=None,repeat_did_not_append=None,
+                note="Read-only checks do not reconstruct a lost earlier hash/idempotency proof. Run full conversion to record those stages.")
 
 
 def benchmarks(con, raw, output, day):
@@ -225,6 +260,7 @@ def main(argv=None):
     parser.add_argument("--matrix", action="store_true")
     parser.add_argument("--duckdb-cli", type=Path)
     parser.add_argument("--overwrite-report", action="store_true")
+    parser.add_argument("--skip-conversion", action="store_true", help="read-only resume from existing Parquet; does not claim a new writer/idempotency proof")
     args = parser.parse_args(argv)
     date.fromisoformat(args.day)
     if (args.report.resolve().is_relative_to(args.raw.resolve()) or
@@ -233,22 +269,48 @@ def main(argv=None):
         parser.error("report must be outside raw, Parquet output and frozen LR1 evidence")
     if args.report.exists() and not args.overwrite_report:
         parser.error("report exists; use a new name or --overwrite-report")
+    if args.skip_conversion and args.matrix:
+        parser.error("matrix compares typed raw V2 records; omit --skip-conversion for that experiment")
     args.report.parent.mkdir(parents=True, exist_ok=True)
     con = connect(args.parquet.parent.parent/"tmp")
+    report, stage = {}, "initialization"
+
+    def checkpoint():
+        partial = args.report.with_suffix(".partial.json")
+        temporary = partial.with_suffix(partial.suffix+".tmp")
+        temporary.write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
+        temporary.replace(partial)
+
     try:
         import duckdb
         report = dict(duckdb_version=duckdb.__version__, source_contacts=0,
-                      raw=str(args.raw.resolve()), parquet=str(args.parquet.resolve()),
-                      conversion=conversion(con,args.raw,args.parquet))
+                      raw=str(args.raw.resolve()), parquet=str(args.parquet.resolve()),status="in_progress")
+        stage = "conversion"
+        report["conversion"] = (reuse_conversion if args.skip_conversion else conversion)(con,args.raw,args.parquet)
+        report["completed_stage"] = stage
+        checkpoint()
+        stage = "inspection"
         report["inspection"] = inspection(con,files_in(args.raw))
+        report["completed_stage"] = stage
+        checkpoint()
+        stage = "benchmarks"
         report["benchmarks"] = benchmarks(con,args.raw,args.parquet,args.day)
+        report["completed_stage"] = stage
+        checkpoint()
+        stage = "parquet_metadata"
         report["parquet_metadata"] = metadata(con,parquet_files(args.parquet))
+        report["completed_stage"] = stage
+        checkpoint()
         if args.matrix:
+            stage = "codec_matrix"
             report["codec_matrix"] = codec_matrix(con,args.parquet,args.day)
+            report["completed_stage"] = stage
+            checkpoint()
         cli_script = args.report.with_suffix(".benchmark.sql")
         write_cli_script(cli_script,args.raw,args.parquet,args.day)
         report["cli_benchmark_script"] = str(cli_script)
         if args.duckdb_cli:
+            stage = "cli_timer_on"
             completed = subprocess.run([str(args.duckdb_cli), "-batch"],input=cli_script.read_text(encoding="utf-8"),
                                        capture_output=True,text=True,encoding="utf-8",check=True)
             transcript = args.report.with_suffix(".timer-on.txt")
@@ -260,6 +322,14 @@ def main(argv=None):
             report["cli_timer_on"] = dict(raw_seconds=elapsed[:3],parquet_seconds=elapsed[3:],
                 raw_median_seconds=statistics.median(elapsed[:3]),
                 parquet_median_seconds=statistics.median(elapsed[3:]))
+        report["completed_stage"] = stage
+        report["status"] = "complete"
+        checkpoint()
+    except BaseException as exc:
+        report["status"] = "failed"
+        report["failure"] = dict(stage=stage,error=type(exc).__name__,detail=str(exc)[:1000])
+        checkpoint()
+        raise
     finally:
         con.close()
     args.report.write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")

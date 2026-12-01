@@ -7,6 +7,7 @@ from pathlib import Path
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'schemas'))
@@ -64,6 +65,26 @@ class AvroTests(unittest.TestCase):
 
 @unittest.skipUnless(importlib.util.find_spec('duckdb'), 'install schemas/requirements.txt for DuckDB checks')
 class ParquetTests(unittest.TestCase):
+    def test_completed_conversion_survives_later_failure_in_partial_report(self):
+        from lab2_run import main
+        with tempfile.TemporaryDirectory() as folder:
+            root=Path(folder)
+            for layer,day,key in [('history','2026-10-18','a'),('stream','2026-10-19','b')]:
+                source=root/'raw'/layer;source.mkdir(parents=True)
+                with gzip.open(source/'events.jsonl.gz','wt',encoding='utf-8') as stream:
+                    stream.write(json.dumps(sample(key,day))+"\n")
+            report=root/'report.json'
+            with patch('lab2_run.inspection',side_effect=RuntimeError('simulated later failure')):
+                with self.assertRaisesRegex(RuntimeError,'simulated later failure'):
+                    main(['--raw',str(root/'raw'),'--parquet',str(root/'parquet/events'),
+                          '--report',str(report),'--day','2026-10-18'])
+            saved=json.loads(report.with_suffix('.partial.json').read_text(encoding='utf-8'))
+            self.assertEqual(saved['status'],'failed')
+            self.assertEqual(saved['failure']['stage'],'inspection')
+            self.assertEqual(saved['conversion']['parquet_rows'],2)
+            self.assertTrue(saved['conversion']['repeat_did_not_append'])
+            self.assertFalse(report.exists())
+
     def test_mixed_versions_preserve_old_files_and_repeated_run_has_no_duplicates(self):
         from lab2_run import connect,conversion,benchmarks,inspection
         with tempfile.TemporaryDirectory() as folder:
