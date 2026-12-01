@@ -1,0 +1,4 @@
+duckdb==1.5.5
+fastavro==1.13.1
+boto3==1.44.15
+pytz==2025.2

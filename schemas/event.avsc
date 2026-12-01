@@ -2,7 +2,7 @@
   "type": "record",
   "name": "WikiEvent",
   "namespace": "course.variant025",
-  "doc": "Typed source projection for variant 025. Original JSON fields remain in immutable raw. Version 1 intentionally omits bot.",
+  "doc": "Typed source projection for variant 025. Version 2 adds nullable source field bot with default null.",
   "fields": [
     {
       "name": "event_key",
@@ -157,6 +157,15 @@
           }
         ]
       }
+    },
+    {
+      "name": "bot",
+      "type": [
+        "null",
+        "boolean"
+      ],
+      "default": null,
+      "doc": "Version 2: source bot flag. Old writer data use default null."
     }
   ]
 }
