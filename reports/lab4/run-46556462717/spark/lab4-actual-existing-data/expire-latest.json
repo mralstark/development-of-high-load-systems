@@ -1,0 +1,13 @@
+{
+  "sql": "CALL lake.system.expire_snapshots(table => 'clean.events',\n    older_than => TIMESTAMP '2026-12-01 01:53:33.679661', retain_last => 1)",
+  "rows": [
+    {
+      "deleted_data_files_count": 26,
+      "deleted_position_delete_files_count": 0,
+      "deleted_equality_delete_files_count": 0,
+      "deleted_manifest_files_count": 26,
+      "deleted_manifest_lists_count": 34,
+      "deleted_statistics_files_count": 0
+    }
+  ]
+}

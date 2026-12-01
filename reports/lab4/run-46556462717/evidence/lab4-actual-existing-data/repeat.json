@@ -1,0 +1,28 @@
+{
+  "start": "2026-10-19T23:00:00+00:00",
+  "end": "2026-10-20T00:00:00+00:00",
+  "clean_source": "s3://lake/clean/events/event_date=2026-10-19/*.parquet",
+  "before": {
+    "rows": 2411408,
+    "unique_keys": 2411408,
+    "hour_rows": 13920,
+    "snapshot_id": "672419175057607786",
+    "snapshot_count": 31
+  },
+  "repeated_load": {
+    "period_rows": 13920,
+    "period_unique_keys": 13920,
+    "snapshot_id": "23860555237180570",
+    "snapshot_count": 33
+  },
+  "after": {
+    "rows": 2411408,
+    "unique_keys": 2411408,
+    "hour_rows": 13920,
+    "snapshot_id": "23860555237180570",
+    "snapshot_count": 33
+  },
+  "counts_unchanged": true,
+  "new_snapshot": true,
+  "idempotent": true
+}

@@ -1,0 +1,171 @@
+{
+  "type": "record",
+  "name": "WikiEvent",
+  "namespace": "course.variant025",
+  "doc": "Typed source projection for variant 025. Version 2 adds nullable source field bot with default null.",
+  "fields": [
+    {
+      "name": "event_key",
+      "type": "string",
+      "doc": "Required stable source key, equal to meta.id."
+    },
+    {
+      "name": "event_time",
+      "type": {
+        "type": "long",
+        "logicalType": "timestamp-millis"
+      },
+      "doc": "Required event time: UTC, millisecond precision."
+    },
+    {
+      "name": "received_at",
+      "type": {
+        "type": "long",
+        "logicalType": "timestamp-millis"
+      },
+      "doc": "Required actual collector receive time: UTC milliseconds."
+    },
+    {
+      "name": "source",
+      "type": "string",
+      "doc": "Required source axis: wiki."
+    },
+    {
+      "name": "wiki",
+      "type": "string",
+      "doc": "Required project: enwiki for this variant."
+    },
+    {
+      "name": "type",
+      "type": "string",
+      "doc": "Required source event kind; edit/new/log/categorize are retained."
+    },
+    {
+      "name": "title",
+      "type": [
+        "null",
+        "string"
+      ],
+      "default": null,
+      "doc": "Page title when supplied."
+    },
+    {
+      "name": "namespace",
+      "type": [
+        "null",
+        "long"
+      ],
+      "default": null,
+      "doc": "Namespace identifier; nullable, not a string."
+    },
+    {
+      "name": "user",
+      "type": [
+        "null",
+        "string"
+      ],
+      "default": null,
+      "doc": "Source user name when supplied."
+    },
+    {
+      "name": "minor",
+      "type": [
+        "null",
+        "boolean"
+      ],
+      "default": null,
+      "doc": "Minor-edit flag when supplied."
+    },
+    {
+      "name": "timestamp",
+      "type": [
+        "null",
+        "long"
+      ],
+      "default": null,
+      "doc": "Original Unix seconds, not the event_time millisecond value."
+    },
+    {
+      "name": "length",
+      "type": [
+        "null",
+        {
+          "type": "record",
+          "name": "PageLength",
+          "fields": [
+            {
+              "name": "old",
+              "type": [
+                "null",
+                "long"
+              ],
+              "default": null,
+              "doc": "Old page length when present."
+            },
+            {
+              "name": "new",
+              "type": [
+                "null",
+                "long"
+              ],
+              "default": null,
+              "doc": "New page length when present."
+            }
+          ]
+        }
+      ],
+      "default": null,
+      "doc": "Page sizes are absent for some log records; absence stays null."
+    },
+    {
+      "name": "meta",
+      "doc": "Selected metadata fields. Unmodelled metadata remain in raw.",
+      "type": {
+        "type": "record",
+        "name": "EventMeta",
+        "fields": [
+          {
+            "name": "id",
+            "type": "string",
+            "doc": "Stable UUID source key."
+          },
+          {
+            "name": "dt",
+            "type": {
+              "type": "long",
+              "logicalType": "timestamp-millis"
+            },
+            "doc": "Original event time, decoded to the same UTC instant as event_time."
+          },
+          {
+            "name": "domain",
+            "type": [
+              "null",
+              "string"
+            ],
+            "default": null,
+            "doc": "Source project domain."
+          },
+          {
+            "name": "stream",
+            "type": [
+              "null",
+              "string"
+            ],
+            "default": null,
+            "doc": "Source stream name."
+          }
+        ]
+      }
+    },
+    {
+      "name": "bot",
+      "type": [
+        "null",
+        "boolean"
+      ],
+      "default": null,
+      "doc": "Version 2: source bot flag. Old writer data use default null."
+    }
+  ]
+}

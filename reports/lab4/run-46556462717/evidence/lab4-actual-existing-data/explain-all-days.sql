@@ -1,0 +1,1 @@
+EXPLAIN ANALYZE SELECT date_trunc('hour', event_time) AS hour, type, count(*) AS events FROM lake.clean.events GROUP BY 1,2 ORDER BY 1,2;

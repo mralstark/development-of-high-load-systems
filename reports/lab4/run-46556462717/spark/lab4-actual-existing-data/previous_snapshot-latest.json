@@ -1,0 +1,8 @@
+{
+  "sql": "SELECT count(*) AS n FROM lake.clean.events VERSION AS OF 23860555237180570",
+  "rows": [
+    {
+      "n": 2411408
+    }
+  ]
+}

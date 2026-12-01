@@ -1,22 +1,26 @@
 """Variant 025, LR1: Wikimedia record/backfill, durable raw files and metrics."""
 from collections import Counter
+from contextlib import ExitStack
 from datetime import datetime, timedelta
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import email.utils
 import json
 import os
+from pathlib import Path
 import random
 import signal
 import sqlite3
 import sys
 import threading
 import time
+import zlib
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
 from config import Config, UTC, iso, parse_time
 from storage import Store
 from transport import frontier, messages, since_url
+from lake import LakeUploader
 
 
 def log(level, msg, **fields):
@@ -70,16 +74,53 @@ def normalize(payload, config, received):
         raise ValueError("meta is missing or not an object")
     if meta.get("domain") == "canary":
         return None, "canary"
-    if payload.get("wiki") not in config.filters:
+    if config.filters and payload.get("wiki") not in config.filters:
         return None, "filtered"
     key = meta.get("id")
     if not isinstance(key, str) or not key:
         raise ValueError("meta.id is missing")
-    event_time = iso(parse_time(meta["dt"]))
+    event_time = iso(parse_time(meta.get("dt"), allow_date=False))
     result = dict(payload)
     # Preserve original fields; normalization adds the contract's four fields.
     result.update(event_key=key, event_time=event_time, received_at=iso(received), source=config.source)
     return result, "kept"
+
+
+class PayloadByteMeasurement:
+    """Count canonical source JSONL with bounded streaming gzip, before/after filtering.
+
+    Each committed observation has an independent gzip member. Empty selections
+    have zero bytes, as no file would be written. No payload archive is retained.
+    """
+    version = "canonical-source-jsonl-v1"
+    fields = ("source_jsonl_bytes", "source_gzip_bytes",
+              "kept_source_jsonl_bytes", "kept_source_gzip_bytes")
+
+    def __init__(self):
+        self.compressors = {}
+
+    def add(self, payload, kept, observation, cumulative):
+        data = (json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + "\n").encode("utf-8")
+        for prefix in (("source", "kept_source") if kept else ("source",)):
+            if prefix not in self.compressors:
+                self.compressors[prefix] = zlib.compressobj(level=6, wbits=31)
+            compressed = self.compressors[prefix].compress(data)
+            for name, size in ((prefix + "_jsonl_bytes", len(data)),
+                               (prefix + "_gzip_bytes", len(compressed))):
+                observation[name] += size
+                cumulative[name] += size
+
+    def finish(self, observation, cumulative):
+        for prefix, compressor in self.compressors.items():
+            name = prefix + "_gzip_bytes"
+            size = len(compressor.flush(zlib.Z_FINISH))
+            observation[name] += size
+            cumulative[name] += size
+        # Explicit zeroes distinguish measured empty selections from old records
+        # which did not contain byte measurements at all.
+        for name in self.fields:
+            observation.setdefault(name, 0)
+        self.compressors.clear()
 
 
 def retry_after(value):
@@ -105,6 +146,9 @@ class Collector:
         self.cursor = ""
         self.current_observation = Counter()
         self.observation_from = iso(datetime.now(UTC))
+        self.input_bytes = PayloadByteMeasurement()
+        self.flush_failed = False
+        self.lake = LakeUploader.from_env(config.raw, log)
 
     def on_signal(self, signum, _frame):
         log("info", "stop_requested", signal=signum)
@@ -120,11 +164,38 @@ class Collector:
             self.last_log = now
 
     def flush(self, store):
-        observation = dict(self.current_observation)
-        observation.update(start=self.observation_from, end=iso(datetime.now(UTC)))
-        store.flush(self.cursor, observation)
+        if self.flush_failed:
+            raise RuntimeError("cannot reuse storage after a failed flush; restart for recovery")
+        try:
+            if self.current_observation.get("got"):
+                self.input_bytes.finish(self.current_observation, self.counts)
+            observation = dict(self.current_observation)
+            if observation.get("got"):
+                observation["source_byte_representation"] = PayloadByteMeasurement.version
+            observation.update(start=self.observation_from, end=iso(datetime.now(UTC)))
+            store.flush(self.cursor, observation)
+        except BaseException:
+            # Store may already have closed/published a gzip. A second flush
+            # would mask this failure and cannot safely resume that operation.
+            self.flush_failed = True
+            raise
         self.current_observation.clear()
         self.observation_from = iso(datetime.now(UTC))
+        copied = self.lake.sync()
+        self.metrics.errors["lake"] += copied["failed"]
+
+    def shutdown(self, store, server=None, lock=None):
+        with ExitStack() as cleanup:
+            if lock:
+                cleanup.callback(lock.close)
+            if server:
+                cleanup.callback(server.server_close)
+                cleanup.callback(server.shutdown)
+            cleanup.callback(store.close)
+            if not self.flush_failed:
+                self.flush(store)
+            self.poll_log(force=True)
+        log("info", "stopped", mode=self.config.mode)
 
     def process(self, message, store):
         if message.kind == "error":
@@ -154,6 +225,7 @@ class Collector:
                 self.metrics.events += 1
         self.counts[outcome] += 1
         self.current_observation[outcome] += 1
+        self.input_bytes.add(payload, outcome == "kept", self.current_observation, self.counts)
         if message.cursor:
             self.cursor = message.cursor
         self.poll_log()
@@ -193,7 +265,9 @@ class Collector:
             fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         except BlockingIOError:
             raise ValueError("another record/backfill process already owns the source connection")
-        store = Store(cfg.raw, cfg.mode, cfg.checkpoint_name, cfg.max_bytes, log)
+        store = Store(cfg.raw, cfg.mode, cfg.checkpoint_name, cfg.max_bytes, log, out_dir=cfg.out_dir,
+                      before_delete=self.lake.before_delete if self.lake.enabled else None)
+        self.metrics.errors["lake"] += self.lake.sync()["failed"]
         self.cursor = store.cursor()
         if cfg.mode == "backfill" and store.completed():
             log("info", "history_already_complete", checkpoint=cfg.checkpoint_name)
@@ -202,7 +276,8 @@ class Collector:
             return
         server = self.metrics.serve(cfg.metrics_port) if cfg.metrics_enabled else None
         log("info", "start", mode=cfg.mode, source=cfg.source, filters=sorted(cfg.filters),
-            checkpoint_available=bool(self.cursor), raw_limit_bytes=cfg.max_bytes)
+            checkpoint_available=bool(self.cursor), raw_limit_bytes=cfg.max_bytes,
+            source_byte_representation=PayloadByteMeasurement.version)
         delay, attempt = cfg.retry_initial, 0
         try:
             while not self.stop.is_set():
@@ -256,19 +331,20 @@ class Collector:
                 self.stop.wait(pause)
                 delay = min(cfg.retry_max, delay * 2)
         finally:
-            self.flush(store)
-            self.poll_log(force=True)
-            store.close()
-            if server:
-                server.shutdown()
-                server.server_close()
-            lock.close()
-            log("info", "stopped", mode=cfg.mode)
+            self.shutdown(store, server, lock)
 
 
 def main():
     try:
-        cfg = Config.from_env(sys.argv[1] if len(sys.argv) > 1 else os.environ.get("COLLECTOR_MODE", "record"))
+        mode = sys.argv[1] if len(sys.argv) > 1 else os.environ.get("COLLECTOR_MODE", "record")
+        if mode in {"--upload-only", "upload-only"}:
+            # A one-off mode for LR3: no Config, SSE, source cursor or metrics
+            # listener is started. Only already closed local raw is copied.
+            uploader = LakeUploader.from_env(Path(os.environ.get("COLLECTOR_RAW_DIR", "/data/raw")), log)
+            result = uploader.sync()
+            log("info" if not result["failed"] else "error", "upload_only_finished", **result)
+            return 1 if result["failed"] else 0
+        cfg = Config.from_env(mode)
         collector = Collector(cfg)
         signal.signal(signal.SIGTERM, collector.on_signal)
         signal.signal(signal.SIGINT, collector.on_signal)

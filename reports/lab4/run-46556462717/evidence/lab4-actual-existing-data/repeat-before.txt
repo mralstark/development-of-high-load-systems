@@ -1,0 +1,13 @@
+┌─────────┐
+│ Success │
+│ boolean │
+├─────────┤
+│ true    │
+└─────────┘
+┌─────────┐
+│ Success │
+│ boolean │
+├─────────┤
+│ true    │
+└─────────┘
+[{"rows":2411408,"unique_keys":2411408,"hour_rows":13920,"snapshot_id":"672419175057607786","snapshot_count":31}]

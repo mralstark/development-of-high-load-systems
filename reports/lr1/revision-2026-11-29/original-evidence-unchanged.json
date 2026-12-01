@@ -1,0 +1,17 @@
+{
+  "original_revision": "37ae20f690e511c3835380d7a55b7b1bb46f2f3f",
+  "unchanged_json_files": [
+    "reports/lr1/backup-verification.json",
+    "reports/lr1/host-observation-summary.json",
+    "reports/lr1/measurement-24h.json",
+    "reports/lr1/memory-recovery.json",
+    "reports/lr1/network-outage.json",
+    "reports/lr1/resource-summary.json",
+    "reports/lr1/restart-audit.json",
+    "reports/lr1/restore-point.json",
+    "reports/lr1/wsl-reboot-audit.json",
+    "reports/lr1/wsl-reboot-check.json"
+  ],
+  "raw_archive_sha256_matches_original": true,
+  "new_source_contacts": 0
+}

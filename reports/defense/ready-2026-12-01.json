@@ -1,0 +1,334 @@
+{
+  "checked_at": "2026-12-01T06:32:05.581754+00:00",
+  "mode": "live_read_only",
+  "source_contacts": 0,
+  "data_writes": 0,
+  "duckdb_memory_limit": "256MB",
+  "threads": 1,
+  "labs": {
+    "2": {
+      "live": true,
+      "parquet_files": 10,
+      "rows": 2439168,
+      "unique_keys": 2439168,
+      "parquet_types": [
+        {
+          "field": "event_key",
+          "type": "VARCHAR"
+        },
+        {
+          "field": "event_time",
+          "type": "TIMESTAMP WITH TIME ZONE"
+        },
+        {
+          "field": "received_at",
+          "type": "TIMESTAMP WITH TIME ZONE"
+        },
+        {
+          "field": "source",
+          "type": "VARCHAR"
+        },
+        {
+          "field": "wiki",
+          "type": "VARCHAR"
+        },
+        {
+          "field": "type",
+          "type": "VARCHAR"
+        },
+        {
+          "field": "title",
+          "type": "VARCHAR"
+        },
+        {
+          "field": "namespace",
+          "type": "BIGINT"
+        },
+        {
+          "field": "user",
+          "type": "VARCHAR"
+        },
+        {
+          "field": "minor",
+          "type": "BOOLEAN"
+        },
+        {
+          "field": "timestamp",
+          "type": "BIGINT"
+        },
+        {
+          "field": "length",
+          "type": "STRUCT(\"old\" BIGINT, \"new\" BIGINT)"
+        },
+        {
+          "field": "meta",
+          "type": "STRUCT(id VARCHAR, dt TIMESTAMP WITH TIME ZONE, \"domain\" VARCHAR, stream VARCHAR)"
+        },
+        {
+          "field": "bot",
+          "type": "BOOLEAN"
+        },
+        {
+          "field": "event_date",
+          "type": "DATE"
+        }
+      ],
+      "bot_by_date": [
+        {
+          "day": "2026-10-12",
+          "rows": 323599,
+          "non_null_bot": 0
+        },
+        {
+          "day": "2026-10-13",
+          "rows": 285507,
+          "non_null_bot": 0
+        },
+        {
+          "day": "2026-10-14",
+          "rows": 339012,
+          "non_null_bot": 0
+        },
+        {
+          "day": "2026-10-15",
+          "rows": 348196,
+          "non_null_bot": 0
+        },
+        {
+          "day": "2026-10-16",
+          "rows": 276471,
+          "non_null_bot": 0
+        },
+        {
+          "day": "2026-10-17",
+          "rows": 321126,
+          "non_null_bot": 0
+        },
+        {
+          "day": "2026-10-18",
+          "rows": 256559,
+          "non_null_bot": 0
+        },
+        {
+          "day": "2026-10-19",
+          "rows": 260938,
+          "non_null_bot": 0
+        },
+        {
+          "day": "2026-10-20",
+          "rows": 27760,
+          "non_null_bot": 27760
+        }
+      ],
+      "avro_compatibility": {
+        "old_writer_new_reader": {
+          "rows": 10234,
+          "passed": true
+        },
+        "new_writer_old_reader": {
+          "rows": 10234,
+          "passed": true
+        }
+      },
+      "schema_v1": [
+        {
+          "field": "event_key",
+          "type": "string"
+        },
+        {
+          "field": "event_time",
+          "type": "timestamp-millis"
+        },
+        {
+          "field": "received_at",
+          "type": "timestamp-millis"
+        },
+        {
+          "field": "source",
+          "type": "string"
+        },
+        {
+          "field": "wiki",
+          "type": "string"
+        },
+        {
+          "field": "type",
+          "type": "string"
+        },
+        {
+          "field": "title",
+          "type": "null | string"
+        },
+        {
+          "field": "namespace",
+          "type": "null | long"
+        },
+        {
+          "field": "user",
+          "type": "null | string"
+        },
+        {
+          "field": "minor",
+          "type": "null | boolean"
+        },
+        {
+          "field": "timestamp",
+          "type": "null | long"
+        },
+        {
+          "field": "length",
+          "type": "null | PageLength"
+        },
+        {
+          "field": "meta",
+          "type": "EventMeta"
+        }
+      ],
+      "schema_v2": [
+        {
+          "field": "event_key",
+          "type": "string"
+        },
+        {
+          "field": "event_time",
+          "type": "timestamp-millis"
+        },
+        {
+          "field": "received_at",
+          "type": "timestamp-millis"
+        },
+        {
+          "field": "source",
+          "type": "string"
+        },
+        {
+          "field": "wiki",
+          "type": "string"
+        },
+        {
+          "field": "type",
+          "type": "string"
+        },
+        {
+          "field": "title",
+          "type": "null | string"
+        },
+        {
+          "field": "namespace",
+          "type": "null | long"
+        },
+        {
+          "field": "user",
+          "type": "null | string"
+        },
+        {
+          "field": "minor",
+          "type": "null | boolean"
+        },
+        {
+          "field": "timestamp",
+          "type": "null | long"
+        },
+        {
+          "field": "length",
+          "type": "null | PageLength"
+        },
+        {
+          "field": "meta",
+          "type": "EventMeta"
+        },
+        {
+          "field": "bot",
+          "type": "null | boolean"
+        }
+      ],
+      "historical_benchmark": {
+        "live": false,
+        "label": "Сохранённый замер; сейчас не переизмерялся",
+        "source": "reports/lab2/pipeline-final.json: cli_timer_on",
+        "day": "2026-10-18",
+        "raw_median_seconds": 7.027,
+        "parquet_median_seconds": 0.049
+      },
+      "success": true
+    },
+    "3": {
+      "live": true,
+      "raw_objects": 366,
+      "raw_bytes": 383035860,
+      "local_s3_keys_sizes_equal": true,
+      "clean_objects": 8,
+      "clean_bytes": 180087543,
+      "clean_days": [
+        {
+          "day": "2026-10-12",
+          "rows": 323599
+        },
+        {
+          "day": "2026-10-13",
+          "rows": 285507
+        },
+        {
+          "day": "2026-10-14",
+          "rows": 339012
+        },
+        {
+          "day": "2026-10-15",
+          "rows": 348196
+        },
+        {
+          "day": "2026-10-16",
+          "rows": 276471
+        },
+        {
+          "day": "2026-10-17",
+          "rows": 321126
+        },
+        {
+          "day": "2026-10-18",
+          "rows": 256559
+        },
+        {
+          "day": "2026-10-19",
+          "rows": 260938
+        }
+      ],
+      "clean_rows": 2411408,
+      "queries": {
+        "without_partition_filter": {
+          "sql": "SELECT date_trunc('hour',event_time) AS event_hour,type,count(*) AS events FROM read_parquet('s3://lake/clean/events/event_date=*/*.parquet',hive_partitioning=true,union_by_name=true) WHERE event_time>=TIMESTAMPTZ '2026-10-18T00:00:00Z' AND event_time<TIMESTAMPTZ '2026-10-19T00:00:00Z' GROUP BY event_hour,type ORDER BY event_hour,type",
+          "groups": 96,
+          "events": 256559,
+          "files_read": 8,
+          "explain_analyze": "┌─────────────────────────────────────┐\n│┌───────────────────────────────────┐│\n││    Query Profiling Information    ││\n│└───────────────────────────────────┘│\n└─────────────────────────────────────┘\nEXPLAIN ANALYZE SELECT date_trunc('hour',event_time) AS event_hour,type,count(*) AS events FROM read_parquet('s3://lake/clean/events/event_date=*/*.parquet',hive_partitioning=true,union_by_name=true) WHERE event_time>=TIMESTAMPTZ '2026-10-18T00:00:00Z' AND event_time<TIMESTAMPTZ '2026-10-19T00:00:00Z' GROUP BY event_hour,type ORDER BY event_hour,type\n┌─────────────────────────────────────┐\n│┌───────────────────────────────────┐│\n││         HTTPFS HTTP Stats         ││\n││                                   ││\n││            in: 2.1 KiB            ││\n││            out: 0 bytes           ││\n││              #HEAD: 0             ││\n││              #GET: 1              ││\n││              #PUT: 0              ││\n││              #POST: 0             ││\n││             #DELETE: 0            ││\n│└───────────────────────────────────┘│\n└─────────────────────────────────────┘\n┌────────────────────────────────────────────────┐\n│┌──────────────────────────────────────────────┐│\n││              Total Time: 0.0773s             ││\n│└──────────────────────────────────────────────┘│\n└────────────────────────────────────────────────┘\n┌───────────────────────────┐\n│           QUERY           │\n└─────────────┬─────────────┘\n┌─────────────┴─────────────┐\n│      EXPLAIN_ANALYZE      │\n│    ────────────────────   │\n│                           │\n│           0 rows          │\n│           0.00s           │\n└─────────────┬─────────────┘\n┌─────────────┴─────────────┐\n│          ORDER_BY         │\n│    ────────────────────   │\n│     date_trunc('hour',    │\n│  read_parquet.event_time) │\n│             ASC           │\n│  read_parquet.\"type\" ASC  │\n│                           │\n│                           │\n│                           │\n│          96 rows          │\n│           0.00s           │\n└─────────────┬─────────────┘\n┌─────────────┴─────────────┐\n│       HASH_GROUP_BY       │\n│    ────────────────────   │\n│          Groups:          │\n│             #0            │\n│             #1            │\n│                           │\n│        Aggregates:        │\n│        count_star()       │\n│                           │\n│                           │\n│                           │\n│          96 rows          │\n│           0.00s           │\n└─────────────┬─────────────┘\n┌─────────────┴─────────────┐\n│         PROJECTION        │\n│    ────────────────────   │\n│         event_hour        │\n│            type           │\n│                           │\n│                           │\n│                           │\n│        256,559 rows       │\n│           0.05s           │\n└─────────────┬─────────────┘\n┌─────────────┴─────────────┐\n│         TABLE_SCAN        │\n│    ────────────────────   │\n│         Function:         │\n│        READ_PARQUET       │\n│                           │\n│        Projections:       │\n│         event_time        │\n│            type           │\n│                           │\n│          Filters:         │\n│ event_time>='2026-10-18 00│\n│ :00:00+00'::TIMESTAMP WITH│\n│  TIME ZONE AND event_time<│\n│ '2026-10-19 00:00:00+00': │\n│ :TIMESTAMP WITH TIME ZONE │\n│                           │\n│    Total Files Read: 8    │\n│                           │\n│        Filename(s):       │\n│   s3://lake/clean/events  │\n│ /event_date=*/*.parquet, .│\n│             ..            │\n│                           │\n│                           │\n│                           │\n│        256,559 rows       │\n│           0.01s           │\n└───────────────────────────┘\n"
+        },
+        "with_partition_filter": {
+          "sql": "SELECT date_trunc('hour',event_time) AS event_hour,type,count(*) AS events FROM read_parquet('s3://lake/clean/events/event_date=*/*.parquet',hive_partitioning=true,union_by_name=true) WHERE event_date=DATE '2026-10-18' AND event_time>=TIMESTAMPTZ '2026-10-18T00:00:00Z' AND event_time<TIMESTAMPTZ '2026-10-19T00:00:00Z' GROUP BY event_hour,type ORDER BY event_hour,type",
+          "groups": 96,
+          "events": 256559,
+          "files_read": 1,
+          "explain_analyze": "┌─────────────────────────────────────┐\n│┌───────────────────────────────────┐│\n││    Query Profiling Information    ││\n│└───────────────────────────────────┘│\n└─────────────────────────────────────┘\nEXPLAIN ANALYZE SELECT date_trunc('hour',event_time) AS event_hour,type,count(*) AS events FROM read_parquet('s3://lake/clean/events/event_date=*/*.parquet',hive_partitioning=true,union_by_name=true) WHERE event_date=DATE '2026-10-18' AND event_time>=TIMESTAMPTZ '2026-10-18T00:00:00Z' AND event_time<TIMESTAMPTZ '2026-10-19T00:00:00Z' GROUP BY event_hour,type ORDER BY event_hour,type\n┌─────────────────────────────────────┐\n│┌───────────────────────────────────┐│\n││         HTTPFS HTTP Stats         ││\n││                                   ││\n││            in: 2.1 KiB            ││\n││            out: 0 bytes           ││\n││              #HEAD: 0             ││\n││              #GET: 1              ││\n││              #PUT: 0              ││\n││              #POST: 0             ││\n││             #DELETE: 0            ││\n│└───────────────────────────────────┘│\n└─────────────────────────────────────┘\n┌────────────────────────────────────────────────┐\n│┌──────────────────────────────────────────────┐│\n││              Total Time: 0.0751s             ││\n│└──────────────────────────────────────────────┘│\n└────────────────────────────────────────────────┘\n┌───────────────────────────┐\n│           QUERY           │\n└─────────────┬─────────────┘\n┌─────────────┴─────────────┐\n│      EXPLAIN_ANALYZE      │\n│    ────────────────────   │\n│                           │\n│           0 rows          │\n│           0.00s           │\n└─────────────┬─────────────┘\n┌─────────────┴─────────────┐\n│          ORDER_BY         │\n│    ────────────────────   │\n│     date_trunc('hour',    │\n│  read_parquet.event_time) │\n│             ASC           │\n│  read_parquet.\"type\" ASC  │\n│                           │\n│                           │\n│                           │\n│          96 rows          │\n│           0.00s           │\n└─────────────┬─────────────┘\n┌─────────────┴─────────────┐\n│       HASH_GROUP_BY       │\n│    ────────────────────   │\n│          Groups:          │\n│             #0            │\n│             #1            │\n│                           │\n│        Aggregates:        │\n│        count_star()       │\n│                           │\n│                           │\n│                           │\n│          96 rows          │\n│           0.00s           │\n└─────────────┬─────────────┘\n┌─────────────┴─────────────┐\n│         PROJECTION        │\n│    ────────────────────   │\n│         event_hour        │\n│            type           │\n│                           │\n│                           │\n│                           │\n│        256,559 rows       │\n│           0.05s           │\n└─────────────┬─────────────┘\n┌─────────────┴─────────────┐\n│         TABLE_SCAN        │\n│    ────────────────────   │\n│         Function:         │\n│        READ_PARQUET       │\n│                           │\n│        Projections:       │\n│         event_time        │\n│            type           │\n│                           │\n│          Filters:         │\n│ event_time>='2026-10-18 00│\n│ :00:00+00'::TIMESTAMP WITH│\n│  TIME ZONE AND event_time<│\n│ '2026-10-19 00:00:00+00': │\n│ :TIMESTAMP WITH TIME ZONE │\n│                           │\n│       File Filters:       │\n│ (event_date = '2026-10-18'│\n│          ::DATE)          │\n│                           │\n│    Scanning Files: 1/8    │\n│    Total Files Read: 1    │\n│                           │\n│        Filename(s):       │\n│   s3://lake/clean/events  │\n│   /event_date=2026-10-18  │\n│      /events.parquet      │\n│                           │\n│                           │\n│                           │\n│        256,559 rows       │\n│           0.01s           │\n└───────────────────────────┘\n"
+        }
+      },
+      "same_query_results": true,
+      "idempotence_proof": {
+        "live": false,
+        "label": "Сохранённая проверка повтора; сейчас очистка не запускалась",
+        "source": "reports/lab3/lab3-idempotence.json",
+        "days": 8,
+        "all_same_sha256": true
+      },
+      "retention": {
+        "dry_run": true,
+        "as_of": "2026-10-20",
+        "retention_days": 2,
+        "cutoff_exclusive": "2026-10-18",
+        "selected_objects": 6,
+        "selected_bytes": 140990341,
+        "deleted_objects": 0
+      },
+      "success": true
+    }
+  },
+  "success": true
+}

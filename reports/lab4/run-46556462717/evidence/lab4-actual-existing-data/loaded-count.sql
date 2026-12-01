@@ -1,0 +1,1 @@
+SELECT count(*) AS rows, count(DISTINCT event_key) AS unique_keys FROM lake.clean.events;

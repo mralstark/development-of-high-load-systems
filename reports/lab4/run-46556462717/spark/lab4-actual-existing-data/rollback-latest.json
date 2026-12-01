@@ -1,0 +1,9 @@
+{
+  "sql": "CALL lake.system.rollback_to_snapshot('clean.events', 23860555237180570)",
+  "rows": [
+    {
+      "previous_snapshot_id": 5778426642713070553,
+      "current_snapshot_id": 23860555237180570
+    }
+  ]
+}

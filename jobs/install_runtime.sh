@@ -3,6 +3,11 @@
 set -eu
 if [ "$(id -u)" != 0 ]; then echo 'Run this script as root' >&2; exit 2; fi
 root=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+# A delayed bootstrap/backup started by systemd takes its own lock.
+if [ -z "${LR1_MAINTENANCE_FD:-}" ]; then
+  exec python3 "$root/jobs/maintenance_lr1.py" -- /bin/sh "$0" "$@"
+fi
+python3 "$root/jobs/maintenance_lr1.py" --check-inherited
 owner=$(stat -c %U "$root")
 test "$owner" != root
 test -f "$root/.env"
@@ -12,6 +17,7 @@ Description=Variant 025 LR1 history and record bootstrap
 Requires=docker.service
 After=docker.service network-online.target
 Wants=network-online.target
+StartLimitIntervalSec=0
 
 [Service]
 Type=oneshot
@@ -20,6 +26,8 @@ WorkingDirectory=$root
 ExecStart=/usr/bin/python3 $root/jobs/bootstrap_lr1.py
 TimeoutStartSec=infinity
 RemainAfterExit=yes
+Restart=on-failure
+RestartSec=60
 
 [Install]
 WantedBy=multi-user.target

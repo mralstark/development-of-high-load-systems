@@ -39,10 +39,17 @@ def digest(path: Path) -> str:
 
 
 class Store:
-    def __init__(self, raw: Path, mode: str, checkpoint: str, max_bytes: int, log):
+    def __init__(self, raw: Path, mode: str, checkpoint: str, max_bytes: int, log, *, out_dir=None, before_delete=None):
         self.raw, self.mode, self.checkpoint = raw, mode, checkpoint
         self.max_bytes, self.log = max_bytes, log
+        self.before_delete = before_delete
         self.state = raw / "state"
+        output = Path(out_dir if out_dir is not None else ("stream" if mode == "record" else "history"))
+        output = (output if output.is_absolute() else raw / output).resolve()
+        if (output == raw.resolve() or not output.is_relative_to(raw.resolve()) or
+                output.is_relative_to(self.state.resolve())):
+            raise ValueError("output directory must be inside raw and outside state")
+        self.output_prefix = output.relative_to(raw.resolve()).as_posix()
         self.journal = self.state / "intents"
         self.journal.mkdir(parents=True, exist_ok=True)
         self.db = sqlite3.connect(self.state / "collector.sqlite3")
@@ -92,8 +99,8 @@ class Store:
     def partition(self, event: dict) -> str:
         if self.mode == "record":
             t = datetime.fromisoformat(event["received_at"].replace("Z", "+00:00"))
-            return t.strftime("stream/dt=%Y-%m-%d/hour=%H")
-        return "history/dt=" + event["event_time"][:10]
+            return self.output_prefix + t.strftime("/dt=%Y-%m-%d/hour=%H")
+        return self.output_prefix + "/dt=" + event["event_time"][:10]
 
     def needs_rotation(self, event, segment_bytes):
         return self.path is not None and (
@@ -162,11 +169,10 @@ class Store:
             manifest.unlink()
             self.log("info", "recovered", file=intent["path"], rows=intent["rows"])
         # No manifest means the interrupted gzip wasn't published or acknowledged.
-        for prefix in ("stream", "history"):
-            if (self.raw / prefix).exists():
-                for p in (self.raw / prefix).rglob("*.part"):
-                    p.unlink()
-                    self.log("warn", "discarded_unpublished", file=str(p.relative_to(self.raw)))
+        for p in self.raw.rglob("*.jsonl.gz.part"):
+            if p.is_file() and not p.resolve().is_relative_to(self.state.resolve()):
+                self.safe_path(p.relative_to(self.raw).as_posix()).unlink()
+                self.log("warn", "discarded_unpublished", file=str(p.relative_to(self.raw)))
         with self.db:
             for (relative,) in self.db.execute("SELECT path FROM files").fetchall():
                 if not self.safe_path(relative).exists():
@@ -213,15 +219,19 @@ class Store:
 
     def rotate(self, reserve=0):
         files = []
-        for prefix in ("stream", "history"):
-            for path in (self.raw / prefix).rglob("*.jsonl.gz"):
-                stat = path.stat()
-                files.append((stat.st_mtime_ns, path, stat.st_size))
+        for path in self.raw.rglob("*.jsonl.gz"):
+            if not path.is_file() or path.resolve().is_relative_to(self.state.resolve()):
+                continue
+            self.safe_path(path.relative_to(self.raw).as_posix())
+            stat = path.stat()
+            files.append((stat.st_mtime_ns, path, stat.st_size))
         size = sum(x[2] for x in files)
         removed = 0
         for _, path, nbytes in sorted(files):
             if size <= self.max_bytes - reserve:
                 break
+            if self.before_delete is not None:
+                self.before_delete(path)
             path.unlink()
             with self.db:
                 self.db.execute("DELETE FROM files WHERE path=?", (path.relative_to(self.raw).as_posix(),))

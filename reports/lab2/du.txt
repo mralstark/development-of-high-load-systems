@@ -1,0 +1,2 @@
+367M	data/raw
+178M	data/duckdb/parquet/events

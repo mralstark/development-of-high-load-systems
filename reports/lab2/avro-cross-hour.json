@@ -1,0 +1,20 @@
+{
+  "hour_utc": "2026-10-19T02",
+  "source_contacts": 0,
+  "directions": [
+    {
+      "writer": "v1",
+      "reader": "v2",
+      "rows": 10234,
+      "new_field_default_null": true,
+      "new_field_skipped": null
+    },
+    {
+      "writer": "v2",
+      "reader": "v1",
+      "rows": 10234,
+      "new_field_default_null": null,
+      "new_field_skipped": true
+    }
+  ]
+}

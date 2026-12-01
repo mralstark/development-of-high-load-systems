@@ -1,0 +1,91 @@
+name: LR4 saved-data integration
+on:
+  push:
+    branches: [lab1-wikimedia-enwiki]
+    paths:
+      - .github/workflows/lab4-integration.yml
+      - jobs/lab4*
+      - jobs/lab3_common.py
+      - collector/src/lake.py
+      - requirements-labs.txt
+      - jobs/iceberg_load.sql
+      - jobs/maintenance.sql
+      - conf/spark/spark-defaults.conf
+      - reports/lab4-input.json
+      - compose*.yaml
+      - services/**
+  workflow_dispatch:
+    inputs:
+      input_mode:
+        description: Saved clean input or a clearly separate synthetic software test
+        type: choice
+        options: [actual-existing-data, synthetic]
+        default: actual-existing-data
+permissions:
+  contents: read
+jobs:
+  lakehouse:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Select existing-data manifest or manual synthetic test
+        id: input
+        env:
+          REQUESTED_MODE: ${{ inputs.input_mode }}
+        run: |
+          if [ "$REQUESTED_MODE" = synthetic ]; then
+            echo 'mode=synthetic' >> "$GITHUB_OUTPUT"
+          elif [ -f reports/lab4-input.json ]; then
+            echo 'mode=actual-existing-data' >> "$GITHUB_OUTPUT"
+          else
+            echo 'mode=waiting-for-manifest' >> "$GITHUB_OUTPUT"
+            echo 'Saved clean manifest is not present; no stand or source will be started.'
+          fi
+      - name: Install pinned host upload dependency
+        if: steps.input.outputs.mode == 'actual-existing-data'
+        run: |
+          python3 -m venv "$RUNNER_TEMP/lab4-venv"
+          "$RUNNER_TEMP/lab4-venv/bin/pip" install "$(sed -n '/^boto3==/p' requirements-labs.txt)"
+      - name: Download SHA-pinned private clean archive
+        if: steps.input.outputs.mode == 'actual-existing-data'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 jobs/lab4_input.py --download --archive "$RUNNER_TEMP/lab4-clean.tar"
+      - name: Pinned SeaweedFS, Lakekeeper, DuckDB and Spark on existing clean data
+        if: steps.input.outputs.mode == 'actual-existing-data'
+        run: sudo -E env "PATH=$RUNNER_TEMP/lab4-venv/bin:$PATH" sh jobs/lab4_smoke.sh --saved-clean "$RUNNER_TEMP/lab4-clean.tar"
+      - name: Optional synthetic software test
+        if: steps.input.outputs.mode == 'synthetic'
+        run: sudo -E sh jobs/lab4_smoke.sh
+      - name: Save real existing-data aggregate and plan evidence
+        if: always() && steps.input.outputs.mode == 'actual-existing-data'
+        uses: actions/upload-artifact@v4
+        with:
+          name: lab4-actual-existing-data
+          path: |
+            data/evidence/lab4-input.json
+            data/evidence/lab4-actual-existing-data
+            data/spark/lab4-actual-existing-data
+          if-no-files-found: warn
+      - name: Save private final Iceberg data and catalog checkpoint
+        if: success() && steps.input.outputs.mode == 'actual-existing-data'
+        uses: actions/upload-artifact@v4
+        with:
+          name: lab4-runtime-checkpoint
+          path: |
+            data/checkpoint/lab4-runtime-checkpoint.tar.gz
+            data/checkpoint/lab4-runtime-checkpoint.tar.gz.sha256
+          retention-days: 14
+          if-no-files-found: error
+      - name: Save clearly labeled synthetic-only integration evidence
+        if: always() && steps.input.outputs.mode == 'synthetic'
+        uses: actions/upload-artifact@v4
+        with:
+          name: lab4-synthetic-only
+          path: |
+            data/evidence/lab4-synthetic
+            data/spark/lab4-synthetic
+          if-no-files-found: warn

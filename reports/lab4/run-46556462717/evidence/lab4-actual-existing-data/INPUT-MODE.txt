@@ -1,0 +1,1 @@
+Real LR4 run over the eight previously saved clean Parquet objects. No new source collection.

@@ -1,0 +1,14 @@
+{
+  "checked_at_utc": "2026-12-01T01:05:07.7635129Z",
+  "path": "E:\\CodexLabs\\variant025\\backups\\raw-for-labs2-4-2026-12-01.tar",
+  "bytes": 1050040320,
+  "sha256": "e804cf877994589ce47b8a8117f6a1f6cb622145930e158894b64910718ab0c8",
+  "file_created_utc": "2026-12-01T00:59:38.9304030Z",
+  "source_snapshot": "2026-10-20T020347Z",
+  "new_source_contacts": 0,
+  "matching_original_archive": true,
+  "wsl_checkpoint": "E:/CodexLabs/variant025/restore-points/stand-lr1-2026-10-20T134232Z.tar",
+  "current_wsl_export": "blocked_by_hypervisor",
+  "host_total_memory_mib": 8039.0,
+  "host_free_memory_mib": 944.0
+}

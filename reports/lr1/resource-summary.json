@@ -1,0 +1,13 @@
+{
+  "observation_from": "2026-10-19T01:45:53.871Z",
+  "observation_to": "2026-10-20T02:00:36.770Z",
+  "samples": 288,
+  "cpu_mean_percent": 1.486423611111111,
+  "cpu_median_percent": 1.295,
+  "cpu_p95_percent": 2.23,
+  "cpu_max_percent": 41.13,
+  "memory_min_mib": 20.45,
+  "memory_max_mib": 82.52,
+  "source": "data/evidence/resources.jsonl; docker stats, about every 5 minutes",
+  "caveat": "CPU values are instantaneous samples; their mean is not a CPU-time integral. No capacity benchmark or NIC/disk saturation was run."
+}

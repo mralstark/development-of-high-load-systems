@@ -1,0 +1,4 @@
+{
+  "sql": "ALTER TABLE lake.clean.events ADD COLUMN bot BOOLEAN",
+  "rows": []
+}

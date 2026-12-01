@@ -1,0 +1,22 @@
+{
+  "variant": 25,
+  "source": "wiki",
+  "source_filter": "enwiki",
+  "original_measurement": "reports/lr1/measurement-24h.json",
+  "history_manifest": "reports/lr1/revision-2026-11-29/history-at-record-start.json",
+  "historical_raw_modified": false,
+  "new_source_contacts": 0,
+  "history_from": "2026-10-12T01:45:53.871Z",
+  "history_to": "2026-10-19T01:45:53.871Z",
+  "history_rows": 2135838,
+  "history_gzip_bytes": 334410084,
+  "stream_gzip_bytes_per_day": 46239966.87369423,
+  "forecast_56_days_plus_derived_history_bytes": 2923848228.926877,
+  "raw_limit_bytes": 20000000000,
+  "retention_budget_multiplier": 6.8403003282220585,
+  "input_jsonl_bytes_before_filter": null,
+  "input_gzip_bytes_before_filter": null,
+  "input_byte_measurement_status": "not_measured_in_original_run",
+  "hardware_requirement_status": "unresolved: 7.9 GB host vs 16 GB required",
+  "current_runtime": "not started for this revision; host watch disabled"
+}

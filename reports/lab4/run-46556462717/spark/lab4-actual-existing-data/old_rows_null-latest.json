@@ -1,0 +1,9 @@
+{
+  "sql": "SELECT count(*) AS rows, count(bot) AS non_null_bot FROM lake.clean.events",
+  "rows": [
+    {
+      "rows": 2411408,
+      "non_null_bot": 0
+    }
+  ]
+}

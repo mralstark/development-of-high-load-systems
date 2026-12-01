@@ -1,0 +1,22 @@
+{
+  "basis": "linear extrapolation from original LR1 byte rate and measured retained layers; not a new experiment",
+  "raw_56_days_plus_history_bytes": 2925761523.926877,
+  "local_raw_bytes": 2925761523.926877,
+  "s3_raw_bytes": 2925761523.926877,
+  "local_parquet_bytes": 1417795453.6572938,
+  "s3_clean_bytes": 1391851667.812532,
+  "iceberg_data_and_history_reserve_bytes": 4037904220.060722,
+  "temporary_matrix_reserve_bytes": 1000000000,
+  "system_reserve_bytes": 5000000000,
+  "container_images_reserve_bytes": 30000000000,
+  "other_state_and_metadata_reserve_bytes": 10000000000,
+  "projected_total_bytes": 58699074389.3843,
+  "disk_budget_bytes": 100000000000,
+  "fits_disk_budget": true,
+  "data_only_x1000_bytes": 12699074389384.303,
+  "clean_ready_raw_bytes": 378555572,
+  "platform_disk_rate_factor_with_fixed_reserves": 4.252278421578576,
+  "iceberg_measured_active_bytes": 261226202,
+  "iceberg_measurement_run": 46556462717,
+  "iceberg_projected_active_bytes": 2018952110.030361
+}

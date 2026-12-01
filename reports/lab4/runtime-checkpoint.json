@@ -1,0 +1,22 @@
+{
+  "kind": "private Iceberg table objects plus PostgreSQL catalog dump; not a whole WSL export",
+  "ci_run": 46556462717,
+  "tested_commit": "6af99d1bcd003434e750b952d59a5972bf69d3cc",
+  "path": "E:\\CodexLabs\\variant025\\restore-points\\labs2-4-runtime-2026-12-01.tar.gz",
+  "bytes": 202298567,
+  "sha256": "0a420239cf91ec397efb441220f051f5ea587ca757fbf847f8260e8ff93de5d2",
+  "object_count": 82,
+  "object_bytes": 261643394,
+  "metadata_location": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/metadata/00037-01a22f4e-b2ac-73c2-a9ba-5a2f6fcb12fb.gz.metadata.json",
+  "table_state": {
+    "metadata_location": "s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/metadata/00037-01a22f4e-b2ac-73c2-a9ba-5a2f6fcb12fb.gz.metadata.json",
+    "snapshot_id": 1400978547670015061,
+    "snapshot_count": 1,
+    "rows": 2411408,
+    "unique_keys": 2411408,
+    "non_null_bot": 0
+  },
+  "no_new_source": true,
+  "native_copy_verified": true,
+  "restore_is_not_executed_for_catalog": true
+}

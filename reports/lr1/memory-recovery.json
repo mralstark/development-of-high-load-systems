@@ -1,0 +1,14 @@
+{
+  "checked_at": "2026-10-19T00:44:24.742006+00:00",
+  "kind": "controlled_injection_of_critical_memory_flag_not_actual_oom",
+  "pause_action": "paused_history_for_host_memory",
+  "resumed_containers": [
+    {
+      "id": "1d813fdd2013",
+      "mode": "backfill",
+      "started_at": "2026-10-19T00:44:17.748369801Z",
+      "oom_killed": false
+    }
+  ],
+  "passed": true
+}

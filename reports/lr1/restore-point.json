@@ -1,0 +1,29 @@
+{
+  "created_at": "2026-10-20T13:42:32Z",
+  "checked_at": "2026-10-20T13:47:19.697397+00:00",
+  "archive": "/mnt/e/CodexLabs/variant025/restore-points/stand-lr1-2026-10-20T134232Z.tar",
+  "windows_path": "E:/CodexLabs/variant025/restore-points/stand-lr1-2026-10-20T134232Z.tar",
+  "archive_bytes": 1125335040,
+  "sha256": "127f58a4686928eba1389640e3b46f76ad6ca19fa66318d9ee762c5bbff2a4e6",
+  "method": "Private stopped stand archive with owners, git, env and raw; before defence",
+  "sqlite_integrity": "ok",
+  "indexed_gzip_files_verified": 438,
+  "all_gzip_hashes_match": true,
+  "rows": [
+    [
+      "backfill",
+      2151487,
+      186
+    ],
+    [
+      "record",
+      459752,
+      252
+    ]
+  ],
+  "elapsed_seconds": 103.809,
+  "archived_commit": "974a0d17ee12cdcab698504804842c1784fd7837",
+  "includes_credentials": true,
+  "credentials_read": false,
+  "uploaded": false
+}

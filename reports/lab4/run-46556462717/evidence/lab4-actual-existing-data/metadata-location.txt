@@ -1,0 +1,13 @@
+┌─────────┐
+│ Success │
+│ boolean │
+├─────────┤
+│ true    │
+└─────────┘
+┌─────────┐
+│ Success │
+│ boolean │
+├─────────┤
+│ true    │
+└─────────┘
+[{"metadata_location":"s3://lake/01a22f4d-065d-7322-85e1-c3de3ef870b8/metadata/00032-01a22f4e-0851-7171-91b4-1a7adb106b05.gz.metadata.json"}]

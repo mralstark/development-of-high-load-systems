@@ -1,0 +1,8 @@
+{
+  "sql": "SELECT count(*) AS n FROM lake.clean.events\nWHERE event_time >= TIMESTAMP '2026-10-19 00:00:00' AND event_time < TIMESTAMP '2026-10-20 00:00:00'",
+  "rows": [
+    {
+      "n": 260938
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+test_buffered_growth_is_not_reconnection (test_acceptance.AcceptanceTests.test_buffered_growth_is_not_reconnection) ... ok
+test_old_restart_audit_cannot_validate_new_outage (test_acceptance.AcceptanceTests.test_old_restart_audit_cannot_validate_new_outage) ... ok
+test_real_postconnection_growth_and_full_minute_required (test_acceptance.AcceptanceTests.test_real_postconnection_growth_and_full_minute_required) ... ok
+test_canary_other_project_and_non_edit_events (test_collector.SemanticsTests.test_canary_other_project_and_non_edit_events) ... ok
+test_history_waits_for_every_partition_and_excludes_upper_boundary (test_collector.SemanticsTests.test_history_waits_for_every_partition_and_excludes_upper_boundary) ... {"ts":"2026-10-19T02:30:25.915Z","level":"info","msg":"history_complete","start":"2026-10-16T00:00:00.000Z","end":"2026-10-18T00:00:00.000Z","partition_frontier":1792281600.0,"kept_this_process":1,"settle_seconds":0}
+ok
+test_malformed_event_does_not_advance_cursor (test_collector.SemanticsTests.test_malformed_event_does_not_advance_cursor) ... ok
+test_missing_history_never_silently_succeeds (test_collector.SemanticsTests.test_missing_history_never_silently_succeeds) ... ok
+test_retry_after_and_metrics (test_collector.SemanticsTests.test_retry_after_and_metrics) ... ok
+test_sse_cursor_is_not_event_key_and_duplicate_is_rejected (test_collector.SemanticsTests.test_sse_cursor_is_not_event_key_and_duplicate_is_rejected) ... ok
+test_sse_multiline_comments_and_inherited_id (test_collector.SemanticsTests.test_sse_multiline_comments_and_inherited_id) ... ok
+test_crash_after_rename_before_database_recovers_without_duplicates (test_collector.StorageTests.test_crash_after_rename_before_database_recovers_without_duplicates) ... ok
+test_crash_before_rename_recovers_durable_intent (test_collector.StorageTests.test_crash_before_rename_recovers_durable_intent) ... ok
+test_history_is_by_event_date_stream_by_received_hour (test_collector.StorageTests.test_history_is_by_event_date_stream_by_received_hour) ... ok
+test_published_segment_and_checkpoint_survive_restart (test_collector.StorageTests.test_published_segment_and_checkpoint_survive_restart) ... ok
+test_retention_counts_both_layers_and_preserves_state (test_collector.StorageTests.test_retention_counts_both_layers_and_preserves_state) ... ok
+test_unpublished_partial_is_not_acknowledged (test_collector.StorageTests.test_unpublished_partial_is_not_acknowledged) ... ok
+test_source_failure_and_replay (test_http_recovery.HTTPRecoveryTests.test_source_failure_and_replay) ... {"ts":"2026-10-19T02:30:26.482Z","level":"info","msg":"start","mode":"record","source":"wiki","filters":["enwiki"],"checkpoint_available":false,"raw_limit_bytes":1000000}
+{"ts":"2026-10-19T02:30:26.510Z","level":"warn","msg":"http","status":503}
+{"ts":"2026-10-19T02:30:26.515Z","level":"warn","msg":"retry","attempt":1,"pause":0.001}
+{"ts":"2026-10-19T02:30:26.520Z","level":"warn","msg":"network","error":"ConnectionError"}
+{"ts":"2026-10-19T02:30:26.545Z","level":"info","msg":"closed","file":"stream/dt=2026-10-19/hour=02/events-20261019T023026-31e100e755e9.jsonl.gz","lines":1,"json_bytes":177,"gzip_bytes":141}
+{"ts":"2026-10-19T02:30:26.545Z","level":"warn","msg":"retry","attempt":1,"pause":0.001}
+{"ts":"2026-10-19T02:30:26.571Z","level":"info","msg":"closed","file":"stream/dt=2026-10-19/hour=02/events-20261019T023026-26914e44f051.jsonl.gz","lines":1,"json_bytes":177,"gzip_bytes":141}
+{"ts":"2026-10-19T02:30:26.575Z","level":"info","msg":"poll","mode":"record","got":3,"kept":2,"canary":0,"filtered":0,"duplicates":1,"errors":2,"elapsed_seconds":0.124,"counters":"cumulative_since_process_start"}
+{"ts":"2026-10-19T02:30:26.579Z","level":"info","msg":"stopped","mode":"record"}
+ok
+test_counts_survive_reopen_including_filtered_only_interval (test_measurement.MeasurementTests.test_counts_survive_reopen_including_filtered_only_interval) ... ok
+test_middle_gap_rejects_history_despite_valid_edges (test_measurement.MeasurementTests.test_middle_gap_rejects_history_despite_valid_edges) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 1.284s
+
+OK

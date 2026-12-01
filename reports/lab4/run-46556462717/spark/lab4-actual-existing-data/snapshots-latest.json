@@ -1,0 +1,10 @@
+{
+  "sql": "SELECT snapshot_id, committed_at, operation FROM lake.clean.events.snapshots ORDER BY committed_at",
+  "rows": [
+    {
+      "snapshot_id": 1400978547670015061,
+      "committed_at": "2026-12-01 01:53:30.226000",
+      "operation": "replace"
+    }
+  ]
+}
