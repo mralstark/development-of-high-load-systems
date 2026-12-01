@@ -83,7 +83,7 @@ Bucket — `lake`. Имена и даты ниже относятся к UTC. В
 | raw.history, копия | `raw/history/dt=YYYY-MM-DD/<исходное-имя>.jsonl.gz` | событие | то же правило закрытого файла |
 | parquet.events | `data/duckdb/parquet/events/event_date=YYYY-MM-DD/*.parquet` | событие | SQL заменяет производный набор; V2 заменяет только новые сутки |
 | clean.events | `clean/events/event_date=YYYY-MM-DD/events.parquet` | событие | один определённый ключ на сутки, замена всей партиции |
-| lake.clean.events | расположение из REST-каталога, `warehouse/...` | скрытый `day(event_time)` | транзакционный DELETE периода + INSERT; файлы и снимки управляются Iceberg |
+| lake.clean.events | URI из REST-каталога, фактически `<UUID>/data/...` и `<UUID>/metadata/...` | скрытый `day(event_time)` | транзакционный DELETE периода + INSERT; файлы и снимки управляются Iceberg |
 
 Ключ S3 — строка; `/` задаёт префикс, а не каталог файловой системы.
 Объект не редактируется по частям. У S3 нет атомарного переименования каталога:

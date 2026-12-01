@@ -70,6 +70,16 @@ jobs:
             data/evidence/lab4-actual-existing-data
             data/spark/lab4-actual-existing-data
           if-no-files-found: warn
+      - name: Save private final Iceberg data and catalog checkpoint
+        if: success() && steps.input.outputs.mode == 'actual-existing-data'
+        uses: actions/upload-artifact@v4
+        with:
+          name: lab4-runtime-checkpoint
+          path: |
+            data/checkpoint/lab4-runtime-checkpoint.tar.gz
+            data/checkpoint/lab4-runtime-checkpoint.tar.gz.sha256
+          retention-days: 14
+          if-no-files-found: error
       - name: Save clearly labeled synthetic-only integration evidence
         if: always() && steps.input.outputs.mode == 'synthetic'
         uses: actions/upload-artifact@v4

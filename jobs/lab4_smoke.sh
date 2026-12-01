@@ -96,6 +96,17 @@ fi
 python3 jobs/lab4_run.py --days "$days" --query-day "$query_day" --action all --evidence-dir "data/evidence/lab4-$mode"
 docker compose run --rm -T spark /opt/spark/bin/spark-submit /opt/jobs/lab4_maintenance.py \
   --last-day "$last_day" --stage all --evidence-dir "/home/spark/work/lab4-$mode"
+if test "$mode" = actual-existing-data; then
+  # Every writer has exited. Preserve the final V2 table and REST catalog,
+  # separately from the aggregate-only evidence artifact.
+  python3 jobs/lab4_checkpoint.py
+  if test -n "${SUDO_UID:-}" && test -n "${SUDO_GID:-}"; then
+    # upload-artifact runs as the runner, while the smoke script uses sudo.
+    # Keep private mode 0600 and give only these finished files to that owner.
+    chown "$SUDO_UID:$SUDO_GID" data/checkpoint/lab4-runtime-checkpoint.tar.gz \
+      data/checkpoint/lab4-runtime-checkpoint.tar.gz.sha256
+  fi
+fi
 python3 - "$mode" <<'PY'
 from pathlib import Path
 import sys
