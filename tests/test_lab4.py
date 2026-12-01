@@ -90,6 +90,16 @@ class LoadingTests(unittest.TestCase):
 
 
 class MaintenanceTests(unittest.TestCase):
+    def test_spark_sql_api_receives_call_without_script_semicolon(self):
+        exercise = Exercise.__new__(Exercise)
+        exercise.spark = Mock()
+        exercise.spark.sql.return_value.collect.return_value = []
+        exercise.params = {}
+        exercise.sections = {"rollback":"CALL lake.system.rollback_to_snapshot('clean.events', ${before_snapshot});\n"}
+        exercise.save = Mock()
+        exercise.sql("rollback", before_snapshot=111)
+        exercise.spark.sql.assert_called_once_with("CALL lake.system.rollback_to_snapshot('clean.events', 111)")
+
     def test_partition_mapping_accepts_date_and_epoch_day(self):
         self.assertEqual(partition_day({"event_time_day": date(1970,1,2)}), "1970-01-02")
         self.assertEqual(partition_day({"event_time_day": 1}), "1970-01-02")

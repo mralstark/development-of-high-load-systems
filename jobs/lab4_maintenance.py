@@ -50,6 +50,11 @@ class Exercise:
     def sql(self, name, **values):
         params = dict(self.params, **values)
         statement = re.sub(r"\$\{([a-z_]+)\}", lambda m: str(params[m[1]]), self.sections[name])
+        # Spark's Iceberg CALL parser accepts one statement without the script
+        # delimiter. Keep semicolons in maintenance.sql for interactive use.
+        statement = statement.strip()
+        if statement.endswith(";"):
+            statement = statement[:-1].rstrip()
         rows = [r.asDict(recursive=True) for r in self.spark.sql(statement).collect()]
         self.save(name+"-latest", dict(sql=statement, rows=rows))
         return rows
